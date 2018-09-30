@@ -27,7 +27,7 @@ user to promote financial inclusion and democratization.
 Contents
 ========
 
-[1 Introduction 4](#introduction)
+[1 Introduction ](#introduction)
 
 [1.1 Issues with Current Financial System
 4](#issues-with-current-financial-system)
@@ -36,48 +36,48 @@ Contents
 4](#the-next-generation-decentralized-financial-system)
 
 [1.3 DeFiner: Define the Future of Digital Lending
-4](#definer-define-the-future-of-digital-lending)
+](#definer-define-the-future-of-digital-lending)
 
 [1.4 Existing works and Issues with current Decentralized Lending
 platforms
-5](#existing-works-and-issues-with-current-decentralized-lending-platforms)
+](#existing-works-and-issues-with-current-decentralized-lending-platforms)
 
 [1.4.1 Existing works of Decentralized Lending Platform
-5](#existing-works-of-decentralized-lending-platform)
+](#existing-works-of-decentralized-lending-platform)
 
 [1.4.2 DeFiner's Competitive Advantages
-5](#definers-competitive-advantages)
+](#definers-competitive-advantages)
 
 [2 Background: The Next Generation Decentralized Financial System
-7](#background-the-next-generation-decentralized-financial-system)
+](#background-the-next-generation-decentralized-financial-system)
 
-[2.1 Introduction of Blockchain: 7](#introduction-of-blockchain)
+[2.1 Introduction of Blockchain: ](#introduction-of-blockchain)
 
 [2.2 Introduction of First Generation Blockchain
-7](#introduction-of-first-generation-blockchain)
+](#introduction-of-first-generation-blockchain)
 
 [2.3 Introduction of Second Generation Blockchain
-9](#introduction-of-second-generation-blockchain)
+](#introduction-of-second-generation-blockchain)
 
-[2.3.1 Smart Contract 9](#smart-contract)
+[2.3.1 Smart Contract ](#smart-contract)
 
 [2.3.2 Decentralized Application (DApp)
-9](#decentralized-application-dapp)
+](#decentralized-application-dapp)
 
-[2.4 Introduction of Digital Assets 10](#introduction-of-digital-assets)
+[2.4 Introduction of Digital Assets ](#introduction-of-digital-assets)
 
-[2.4.1 Categories of Digital Assets 10](#categories-of-digital-assets)
+[2.4.1 Categories of Digital Assets ](#categories-of-digital-assets)
 
 [2.4.2 Digital Asset is the Future of Value Storing Medium
-11](#digital-asset-is-the-future-of-value-storing-medium)
+](#digital-asset-is-the-future-of-value-storing-medium)
 
-[3 DeFiner Lending 13](#definer-lending)
+[3 DeFiner Lending ](#definer-lending)
 
-[3.1 DeFiner Business Ecosystem 13](#definer-business-ecosystem)
+[3.1 DeFiner Business Ecosystem ](#definer-business-ecosystem)
 
-[3.1.1 DeFiner Community 13](#definer-community)
+[3.1.1 DeFiner Community ](#definer-community)
 
-[3.1.2 Digital Assets 13](#digital-assets)
+[3.1.2 Digital Assets ](#digital-assets)
 
 [3.1.3 Blockchain Digital Identity Providers
 13](#blockchain-digital-identity-providers)

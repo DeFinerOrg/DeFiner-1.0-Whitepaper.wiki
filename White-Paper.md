@@ -920,6 +920,8 @@ without even running their own smart contract generator.
 
 ### General Loan Process
 
+![Figure 4](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image1.png?raw=true "Figure 4")
+
 *Figure. 4.* The DeFiner lending platform general loan creating process.
 
 Lenders and borrowers will submit their lending or borrowing proposal on
@@ -939,8 +941,7 @@ will release the collateral back to lenders and close the contract.
 Phases of Product Development
 -----------------------------
 
-![C:\\Users\\mk817\\Downloads\\Phase Diagram
-(1).jpeg](media/image5.jpeg){width="7.5in" height="4.934767060367454in"}
+![Figure 5](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image5.jpg?raw=true "Figure 5")
 
 *Figure. 5.* The development phases of DeFiner lending platform.
 

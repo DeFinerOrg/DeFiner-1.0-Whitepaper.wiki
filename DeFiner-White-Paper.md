@@ -24,7 +24,7 @@ be the first both architecture and governance decentralized digital
 lending ecosystem. we intend to return the power of finance to the end
 user to promote financial inclusion and democratization.
 
-Contents {#contents .TOCHeading}
+Contents
 ========
 
 [1 Introduction 4](#introduction)

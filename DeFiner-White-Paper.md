@@ -1471,8 +1471,7 @@ Proof of Premium (POP) mechanism. It will be managed through the smart
 contract and operates autonomously through a decay algorithm over about
 72-year period to lenders and borrowers of the DeFiner platform.
 
-![](media/image7.emf){width="5.421312335958005in"
-height="4.30034230096238in"}
+![Figure 7](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image2.gif?raw=true "Figure 7")
 
 *Figure. 7.* The DeFiner token FIN Proof of Premium distribution
 mechanism.

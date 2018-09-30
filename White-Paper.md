@@ -436,7 +436,7 @@ Federal Reserve's noncash payment and settlement services are typically
 categorized as retail or wholesale payment services (Federal Reserve
 Bank, 2018).
 
-![](media/image1.png){width="7.5in" height="4.461111111111111in"}
+![Figure 1](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image3.png?raw=true "Figure 1")
 
 *Figure. 1.* Total noncash payments (Federal Reserve and private
 sector), 2014.

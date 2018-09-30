@@ -847,8 +847,7 @@ increase the loan funding pool and liquidity for the DeFiner community.
 Introduction of the DeFiner Platform
 ------------------------------------
 
-![C:\\Users\\mk817\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.Word\\dapp\_diagram\_1.png](media/image3.png){width="7.5in"
-height="4.224762685914261in"}
+![Figure 3](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image4.png?raw=true "Figure 3")
 
 *Figure. 3.* The DeFiner Dapp architecture.
 

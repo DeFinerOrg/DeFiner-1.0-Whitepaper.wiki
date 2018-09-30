@@ -731,7 +731,7 @@ DeFiner Lending
 DeFiner Business Ecosystem
 --------------------------
 
-![Figure 2](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure2.png?raw=true "Figure 2")
+![Figure 2](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure2.jpeg?raw=true "Figure 2")
 
 *Figure. 2.* The DeFiner Business Ecosystem.
 

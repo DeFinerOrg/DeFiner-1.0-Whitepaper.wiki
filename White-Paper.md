@@ -345,29 +345,14 @@ Table 1
 
 *Properties of Different Digital Assets Lending Platform*
 
-+-------------+-------------+-------------+-------------+-------------+
-| Digital     | Cross Chain | Decentraliz | Decentraliz | Off Chain   |
-| Assets      | Lending     | ed          | ed          | Agreement   |
-| Lending     |             | Governance  | Architectur | Matching    |
-| Provider    |             |             | e           |             |
-|             |             |             |             | On Chain    |
-|             |             |             |             | Settlement  |
-+=============+=============+=============+=============+=============+
-| DeFiner     |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| SALT        |             |             |             |             |
-| Lending     |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| NEXO        |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| ETHlend     |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Lending     |             |             |             |             |
-| Block       |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Libra       |             |             |             |             |
-| Credit      |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
+| Digital Assets<br/>Lending Provider  | Cross Chain<br/>Lending |Decentralized<br/>Governance|Decentralized<br/>Architecture|Off Chain Agreement Matching <br/>On Chain Settlement|
+| ------------- | :-------------: | :-------------: | :-------------: | :-------------: |
+| DeFiner  | X | X | X | X | 
+| SALT Lending  | X |   |   |   | 
+| NEXO  | X |   |   |   | 
+| ETHlend  |   |   | X |   | 
+| Lending Block  | X |   |   | X | 
+| Libra Credit  |   |   | X |   | 
 
 Background: The Next Generation Decentralized Financial System
 ==============================================================

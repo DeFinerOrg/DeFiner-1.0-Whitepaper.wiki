@@ -1349,14 +1349,13 @@ Table 3
 
 *DeFiner Community Rewarding Mechanism and Medium of Value Exchange *
 
-  ---------------------------- ---------------------------- --------------------------------------------------------------- ---------------------
-  **Entity**                   **Service**                  **Reward**                                                      **Value EX Medium**
-  Lenders                      Provide Assets for lending   Premium/ access to lending crypto assets, FIN                   Crypto Assets/FIN
-  Borrowers                    Generate premium             Lower premium fees and access to borrowing crypto assets, FIN   Crypto Assets/FIN
-  Distributed Ledger Network   Book Keeping                 Transaction fees                                                GAS
-  DeFiner.org Layer 2          Off-Chain Matching           None                                                            None
-  DeFiner.org Layer 1          On-Chain Settlement          Transaction fees                                                FIN
-  ---------------------------- ---------------------------- --------------------------------------------------------------- ---------------------
+| Entity                     | Service                    | Reward                                                        | Value EX Medium   |
+|----------------------------|----------------------------|---------------------------------------------------------------|-------------------|
+| Lenders                    | Provide Assets for lending | Premium/ access to lending crypto assets, FIN                 | Crypto Assets/FIN |
+| Borrowers                  | Generate premium           | Lower premium fees and access to borrowing crypto assets, FIN | Crypto Assets/FIN |
+| Distributed Ledger Network | Book Keeping               | Book Keeping                                                  | GAS               |
+| DeFiner.org Layer 2        | Off-Chain Matching         | None                                                          | None              |
+| DeFiner.org Layer 1        | On-Chain Settlement        | Transaction fees                                              | FIN               |
 
 ### Miners (Lenders and Borrowers)
 

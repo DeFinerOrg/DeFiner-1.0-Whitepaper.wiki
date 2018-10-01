@@ -27,18 +27,14 @@ Contents
 
 [1 Introduction ](#introduction)
 
-[1.1 Issues with Current Financial System
-4](#issues-with-current-financial-system)
+[1.1 Issues with Current Financial System](#issues-with-current-financial-system)
 
-[1.2 The Next Generation Decentralized Financial System
-4](#the-next-generation-decentralized-financial-system)
+[1.2 The Next Generation Decentralized Financial System](#the-next-generation-decentralized-financial-system)
 
-[1.3 DeFiner: Define the Future of Digital Lending
-](#definer-define-the-future-of-digital-lending)
+[1.3 DeFiner: Define the Future of Digital Lending](#definer-define-the-future-of-digital-lending)
 
 [1.4 Existing works and Issues with current Decentralized Lending
-platforms
-](#existing-works-and-issues-with-current-decentralized-lending-platforms)
+platforms](#existing-works-and-issues-with-current-decentralized-lending-platforms)
 
 [1.4.1 Existing works of Decentralized Lending Platform
 ](#existing-works-of-decentralized-lending-platform)
@@ -77,94 +73,89 @@ platforms
 
 [3.1.2 Digital Assets ](#digital-assets)
 
-[3.1.3 Blockchain Digital Identity Providers
-13](#blockchain-digital-identity-providers)
+[3.1.3 Blockchain Digital Identity Providers](#blockchain-digital-identity-providers)
 
-[3.1.4 Blockchain Credit Score Providers
-14](#blockchain-credit-score-providers)
+[3.1.4 Blockchain Credit Score Providers](#blockchain-credit-score-providers)
 
-[3.1.5 DApp Interface 14](#dapp-interface)
+[3.1.5 DApp Interface](#dapp-interface)
 
-[3.1.6 Crypto Digital Insurance Marketplace
-14](#crypto-digital-insurance-marketplace)
+[3.1.6 Crypto Digital Insurance Marketplace](#crypto-digital-insurance-marketplace)
 
-[3.1.7 Crypto Digital Secondary Loan Marketplace
-14](#crypto-digital-secondary-loan-marketplace)
+[3.1.7 Crypto Digital Secondary Loan Marketplace](#crypto-digital-secondary-loan-marketplace)
 
-[3.2 Introduction of the DeFiner Platform
-15](#introduction-of-the-definer-platform)
+[3.2 Introduction of the DeFiner Platform](#introduction-of-the-definer-platform)
 
 [3.2.1 Off-Chain Loan Agreement Matching
-15](#off-chain-loan-agreement-matching)
+](#off-chain-loan-agreement-matching)
 
 [3.2.2 On-Chain Loan Agreement Settlement
-16](#on-chain-loan-agreement-settlement)
+](#on-chain-loan-agreement-settlement)
 
-[3.2.3 General Loan Process 16](#general-loan-process)
+[3.2.3 General Loan Process ](#general-loan-process)
 
-[3.3 Phases of Product Development 17](#phases-of-product-development)
+[3.3 Phases of Product Development ](#phases-of-product-development)
 
 [3.3.1 Term Loan with a Fixed Personal Interest Rate
-17](#term-loan-with-a-fixed-personal-interest-rate)
+](#term-loan-with-a-fixed-personal-interest-rate)
 
 [3.3.2 Demand Loan with a Floating Standard Interest Rate
-18](#demand-loan-with-a-floating-standard-interest-rate)
+](#demand-loan-with-a-floating-standard-interest-rate)
 
 [3.3.3 Term Loan with a Floating or Fixed Standard Interest Rate
-18](#term-loan-with-a-floating-or-fixed-standard-interest-rate)
+](#term-loan-with-a-floating-or-fixed-standard-interest-rate)
 
-[4 Applications 19](#applications)
+[4 Applications ](#applications)
 
-[4.1 Margin Trading Enabler 19](#margin-trading-enabler)
+[4.1 Margin Trading Enabler ](#margin-trading-enabler)
 
 [4.2 Digital Assets Debit Marketplace to Finance
-20](#digital-assets-debit-marketplace-to-finance)
+](#digital-assets-debit-marketplace-to-finance)
 
 [4.3 Earning Passive Income with Digital Assets
-20](#earning-passive-income-with-digital-assets)
+](#earning-passive-income-with-digital-assets)
 
-[5 DeFiner Token (FIN) economy 21](#definer-token-fin-economy)
+[5 DeFiner Token (FIN) economy ](#definer-token-fin-economy)
 
-[5.1 DeFiner Token (FIN) 21](#definer-token-fin)
+[5.1 DeFiner Token (FIN) ](#definer-token-fin)
 
-[5.1.1 FIN Introduction 21](#fin-introduction)
+[5.1.1 FIN Introduction ](#fin-introduction)
 
-[5.1.2 FIN token holders 21](#fin-token-holders)
+[5.1.2 FIN token holders ](#fin-token-holders)
 
-[5.2 Proof of Premium (POP) 23](#proof-of-premium-pop)
+[5.2 Proof of Premium (POP) ](#proof-of-premium-pop)
 
 [5.3 Rewarding Mechanism and Medium of Exchange for Other Participants
 24](#rewarding-mechanism-and-medium-of-exchange-for-other-participants)
 
-[5.3.1 Miners (Lenders and Borrowers) 24](#miners-lenders-and-borrowers)
+[5.3.1 Miners (Lenders and Borrowers) ](#miners-lenders-and-borrowers)
 
 [5.3.2 Blockchain, DLT Book Keeping, Transactions fees, and Gas
-24](#blockchain-dlt-book-keeping-transactions-fees-and-gas)
+](#blockchain-dlt-book-keeping-transactions-fees-and-gas)
 
-[5.3.3 DeFiner organization 24](#definer-organization)
+[5.3.3 DeFiner organization ](#definer-organization)
 
 [5.4 FIN Issuance and Supply Mechanism
-25](#fin-issuance-and-supply-mechanism)
+](#fin-issuance-and-supply-mechanism)
 
-[5.4.1 Pre-Mined FIN Allocation 25](#pre-mined-fin-allocation)
+[5.4.1 Pre-Mined FIN Allocation ](#pre-mined-fin-allocation)
 
 [5.4.2 Proof of Premium FIN Distribution Mechanism
-26](#proof-of-premium-fin-distribution-mechanism)
+](#proof-of-premium-fin-distribution-mechanism)
 
 [5.4.3 Lock-down period and Vesting Plan
-27](#lock-down-period-and-vesting-plan)
+](#lock-down-period-and-vesting-plan)
 
-[5.5 FIN Demand Mechanism 27](#fin-demand-mechanism)
+[5.5 FIN Demand Mechanism ](#fin-demand-mechanism)
 
 [5.5.1 Distribution of collected FIN: to FIN holders or to POP Pool
-27](#distribution-of-collected-fin-to-fin-holders-or-to-pop-pool)
+](#distribution-of-collected-fin-to-fin-holders-or-to-pop-pool)
 
-[5.5.2 Voting Rights 28](#voting-rights)
+[5.5.2 Voting Rights ](#voting-rights)
 
 [5.5.3 Savings and Investment Instrument
-28](#savings-and-investment-instrument)
+](#savings-and-investment-instrument)
 
-[6 References 29](#_Toc526004673)
+[6 References ](#_Toc526004673)
 
 Introduction
 ============

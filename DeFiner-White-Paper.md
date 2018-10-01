@@ -1202,16 +1202,15 @@ Table 2
 
 *Value of DeFiner FIN Token Breakdown*
 
-  ------------------- ----------------------------- ---------------------------------- --------------------------
-  **Category**        **Functionality**             **Service Charges**                **Value Capture Entity**
-  Lending/Borrowing   Off-Chain Matching            None                               None
-                      **On-Chain Settlement**       **Smart Contract Creation Fees**   **FIN **
-                      On-Chain Settlement           Premium difference                 DeFiner.Org
-                      Proof of Premium Mining       FIN Reward from POP                Miner
-                      Medium of Lending             None                               Digital Assets
-  Value Storage       **Medium of Value Storing**   **None**                           **FIN**
-  Governance          **Platform Voting Right**     **None**                           **FIN**
-  ------------------- ----------------------------- ---------------------------------- --------------------------
+ |      Category     |      Functionality      |        Service Charges       | Value Capture Entity |
+|:-----------------:|:-----------------------:|:----------------------------:|:--------------------:|
+| Lending/Borrowing |    Off-Chain Matching   |             None             |         None         |
+|                   |   On-Chain Settlement   | Smart Contract Creation Fees |          FIN         |
+|                   |   On-Chain Settlement   |      Premium difference      |      DeFiner.Org     |
+|                   | Proof of Premium Mining |      FIN Reward from POP     |         Miner        |
+|                   |    Medium of Lending    |             None             |    Digital Assets    |
+|   Value Storage   | Medium of Value Storing |             None             |          FIN         |
+|     Governance    |  Platform Voting Right  |             None             |          FIN         |
 
 #### Sharing the profit of Lending
 

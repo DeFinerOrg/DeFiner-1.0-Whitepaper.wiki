@@ -348,7 +348,6 @@ Background: The Next Generation Decentralized Financial System
 
 Introduction of Blockchain: 
 ----------------------------
-
 The Blockchain, also called distributed ledger technology (DLT) is an
 open, distributed database that can record transactions among parties
 efficiently and in a verifiable and permanent way (Lansiti & Lakhani,
@@ -381,7 +380,6 @@ settlement and clearing processes (Schneider, et al., 2016).
 
 Introduction of First Generation Blockchain
 -------------------------------------------
-
 Bitcoin is the first widely adopted global distributed public
 transaction ledger. It is an electronic payment system based on
 cryptographic proof instead of trust, allowing any two willing parties

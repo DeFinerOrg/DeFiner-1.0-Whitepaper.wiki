@@ -907,7 +907,7 @@ without even running their own smart contract generator.
 
 ### General Loan Process
 
-![Figure 4](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image1.png?raw=true "Figure 4")
+![Figure 4](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%204.%20Lending%20General%20Process.jpg?raw=true "Figure 4")
 
 *Figure. 4.* The DeFiner lending platform general loan creating process.
 
@@ -1419,7 +1419,7 @@ salaries and bounties to developers and invested into various for-profit
 and non-profit projects in the DeFiner lending and crypto financial
 ecosystem.
 
-![](media/image6.png){width="7.5in" height="4.509722222222222in"}
+![Figure 6](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image1.png?raw=true "Figure 6")
 
 *Figure. 6.* The DeFiner token FIN issuance and supply mechanism.
 
@@ -1456,8 +1456,7 @@ Proof of Premium (POP) mechanism. It will be managed through the smart
 contract and operates autonomously through a decay algorithm over about
 72-year period to lenders and borrowers of the DeFiner platform.
 
-![Figure 7](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image2.gif?raw=true "Figure 7")
-
+![Figure 7](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%207%20FIN%20Token%20Supply.png?raw=true "Figure 7")
 *Figure. 7.* The DeFiner token FIN Proof of Premium distribution
 mechanism.
 

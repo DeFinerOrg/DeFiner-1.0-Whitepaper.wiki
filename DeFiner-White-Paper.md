@@ -1142,40 +1142,18 @@ projects can also get the digital assets.
 
 DeFiner Token (FIN) economy
 ===========================
-
-The DeFiner token economy is designed as a simple concept: every
-participant's meaningful contribution to the DeFiner platform should be
-recognized for the value it adds. When people are recognized for their
-meaningful contributions, they continue contributing the platform and
-the ecosystem grows. There are 4 categories of contributors in the
-DeFiner ecosystem: FIN token holders, Proof of Premium (POP) Miners (the
-Lenders and Borrowers), the DeFiner Organization, and the Distributed
-Ledger Network.
+The DeFiner token economy is designed as a simple concept: every participant’s meaningful contribution to the DeFiner platform should be recognized for the value it adds. When people are recognized for their meaningful contributions, they continue contributing the platform and the ecosystem grows. There are 4 categories of contributors in the DeFiner ecosystem:  FIN token holders, Proof of Premium (POP) Miners (the Lenders and Borrowers), the DeFiner Organization, and the Distributed Ledger Network.
 
 DeFiner Token (FIN) 
 --------------------
-
 ### FIN Introduction
-
-The DeFiner token FIN is both the native currency and a self-governance
-mechanism of the DeFiner platform. FIN, with a total of 168 million
-tokens, allows users to access the platform to create their loan smart
-contract agreement. It also represents management rights, expressed
-through proposals and voting rights to guide the evolution of the
-DeFiner platform. Management rights include voting for DeFiner platform
-parameter changes, protocol change and so on. Furthermore, FIN holders
-will share the value created by the platform and be rewarded
-periodically with FIN which is collected as the smart contract creation
-fees.
+The DeFiner token FIN is both the native currency and a self-governance mechanism of the DeFiner platform. FIN, a total of 168 million tokens, allows users to access the platform to create their loan smart contract agreement.  It also represents management rights, expressed through proposals and voting rights to guide the evolution of the DeFiner platform. Management rights include voting for DeFiner platform parameter changes, protocol change and so on. Furthermore, FIN holders will share the value created by the platform and be rewarded periodically with FIN which is collected as the smart contract creation fees. 
 
 The minimum unit of FIN is DFIN, which 10^6^ DFIN equals 1 FIN and DFIN
 cannot be subdivided. For convenience and to avoid future argument, the
 denominations will be pre-labeled:
-
 1: DFIN
-
 10^6^: FIN
-
 This should be taken as an expanded version of the concept of
 \"dollars\" and \"cents\" or \"BTC\" and \"satoshi\". In the near
 future, we expect \"FIN\" to be used for ordinary platform transactions,
@@ -1183,16 +1161,7 @@ future, we expect \"FIN\" to be used for ordinary platform transactions,
 platform parameter and protocol implementation etc.
 
 ### FIN token holders
-
-FIN token holders provide capital to support the development of the
-platform. Also, they will be the marketers and crucial part of the
-DeFiner community to help promote the platform. In return, they will be
-rewarded by the appreciation of FIN as more and more people use the
-DeFiner platform. Also, 100% of the transaction fees collected by using
-the DeFiner platform to generate loan smart contract will be distributed
-proportionally to the FIN holders periodically. Furthermore, as FIN
-token holders, they will be granted the voting rights to manage and
-govern the platform through voting.
+FIN token holders provide capital to support the development of the platform. They will be the marketers and crucial part of the DeFiner community to help promote the platform. In return, they will be rewarded by the appreciation of FIN as more and more people use the DeFiner platform. Moreover, 100% of the transaction fees collected by the DeFiner platform to generate loan smart contract will be distributed proportionally to the FIN holders periodically. Furthermore, as FIN token holders, they will be granted the voting rights to manage and govern the platform through voting.
 
 #### Value of DeFiner Token FIN
 
@@ -1211,123 +1180,38 @@ Table 2
 |     Governance    |  Platform Voting Right  |             None             |          FIN         |
 
 #### Sharing the profit of Lending
+DeFiner redistributes the transaction fees collected back to the FIN holders. FIN token holders are 100% entitled to the contract creation fees collected on the platform.  Collected FIN will be distributed proportionally in accordance with the FIN holding ratio, recorded in the corresponding addresses. The more FIN a holder owns, the more fees they will earn. There are 2 options for distributing collected fees back to FIN token holders; distributed proportionally to FIN holders or return to the Proof of Premium mining pool.
 
-DeFiner redistributes the transaction fees collected back to the FIN
-holders. FIN token holders are 100% entitled to the contract creation
-fees collected on the platform. Collected FIN will be distributed
-proportionally in accordance with the FIN holding ratio, recorded in the
-corresponding addresses. The more FIN a holder owns, the more fees they
-will earn. There are 2 options for distributing collected fees back to
-FIN token holders; distributed proportionally to FIN holders or return
-to the Proof of Premium mining pool.
-
-There are two ways people can get involved with a crypto-currency
-community: they can buy in, or they can work in (Steem, 2018). To become
-a FIN token holder, they can either buy FIN from the market or
-participate in the Proof of Premium (POP) mining process. To mine FIN
-from the platform, people either need to commit capital to lend out for
-a certain of period or borrow capital to finance their projects and
-contribute premium to the platform.
+There are two ways people can get involved with a crypto-currency community: they can buy in, or they can work in (Steem, 2018). To become a FIN token holder, they can either buy FIN from the market or participate in the Proof of Premium (POP) mining process. To mine FIN from the platform, people either need to commit capital to lend out for a certain period or borrow capital to finance their projects and contribute premium to the platform. 
 
 #### Medium of Value Storage
+FIN is a crypto currency based on a peer to peer system for electronic transactions without relying on trust.
+This makes it accessible, easy to transport, securely held, fast payment transaction, as well as the ease of forming it into different denominations. More importantly, without the 3rd party custodian, no one else can touch the value you have but yourself. Whereas in the traditional financial services market, custodians generate billions in profit from their customer’s money.  Since FIN is backed by its lending service, it will provide a relatively stable value with less volatility. More importantly, the fixed supply and low inflation rate make it a perfect medium of value storage to help token holders to keep their saving in as safe and secure way, and to guard against inflation.
 
-FIN is a crypto currency which is based on a peer to peer system for
-electronic transactions without relying on trust.
-
-This makes it accessible, easy to transport, securely held, fast payment
-transaction, as well as the ease of forming it into different
-denominations. More importantly, without the 3rd party custodian, no one
-else can touch the value you have but yourself. Whereas in the
-traditional financial services market, custodians generate billions in
-profit from their customer's money. Also, FIN is backed by its lending
-service, therefore, FIN will provide a relatively stable value with less
-volatility. More importantly, the fixed supply and low inflation rate
-make it a perfect medium of value storage to help token holders to keep
-their saving in as safe and secure way as well to guard against
-inflation.
-
-As with other crypto digital assets, FIN entitles the holder the right
-to lend out their assets to generate cash flow as well as to be used as
-collateral for financing. Also, as mentioned, by holding FIN, it will
-automatically earn passive income generated by the DeFiner platform.
-Therefore, FIN is a good medium for value storing for the future use and
-investment.
+Like other crypto digital assets, FIN also entitles the holder the right to lend out their assets to generate cash flow as well as to be used as collateral for financing.  As mentioned before, holding FIN will automatically earn passive income generated by the DeFiner platform. Therefore, FIN is a great medium for value storing for the future use and investment.
 
 #### Governance and Voting Rights
+When individuals join a community, they buy into a particular set of beliefs and can vote to reinforce the community values or purpose (Steem, 2018). One of the most important value of Definer is to put community first. FIN token holders are the owner and manager, who are managing the DeFiner platform and community via voting. 
 
-When individuals join a community, they buy into a particular set of
-beliefs and can vote to reinforce the community values or purpose
-(Steem, 2018). One of the most important value of Definer is to put
-community first. FIN token holders are the owner and manager, managing
-the DeFiner platform and community through voting.
+Here are 4 categories of voting right: 
+1: Electing the board of directors for the DeFiner Organization to govern the operation and ensure the mission is well conducted. 
+2: Choosing the Definer lending platform parameters: loan to collateral value ratio, transaction fees structure and platform distribution schedule.
+3: Deciding the distribution plan for the FIN collected as transaction fees. For example, determining the percentage of FIN to return to the FIN holders and the percentage of FIN return to the POP mechanism. 
+4: Deciding Proof of Premium released and distribution schedule. 
+	
+Voting rules: 
+Each FIN token will represent 1 voting right. The more FIN you own, the more influence you will have in the decision voting process, to keep the platform secure, evolving and prosperous for the community.
 
-Here are 4 categories of voting right:
-
-1: Electing the board of directors for the DeFiner Organization to
-govern the operation and ensure the mission is well conducted.
-
-2: Choosing the Definer lending platform parameters: loan to collateral
-value ratio, transaction fees structure and distribution schedule for
-the platform.
-
-3: Deciding the distribution plan for the FIN collected as transaction
-fees. For example, determining the percentage of FIN to return to the
-FIN holders and the percentage of FIN return to the POP mechanism.
-
-4: Proof of Premium released and distribution schedule
-
-Voting rules:
-
-Each 1 FIN token will represent 1 voting right, the more FIN you own the
-more influence you will have in the decision voting process, to keep the
-platform secure, evolving and prosperous for the community.
-
-DeFiner lending follows "Majority Rule" decision making. This means that
-51% of current circulating FIN is required to approve any proposal
-change; 20% of current circulating FIN is required to propose a rule
-change.
+DeFiner lending follows “Majority Rule” decision making. This means that 51% of current circulating FIN is required to approve any proposal change; 20% of current circulating FIN is required to propose a rule change.
 
 Proof of Premium (POP)
 ----------------------
+Proof of work (POW) is a protocol in which a prover demonstrates to a verifier that she has performed a certain amount of computational work in a specified interval of time (Jakobsson & Juels, 1999). In the same spirit, we’ve defined a Proof of Premium protocol (POP). POP is introduced as part of the DeFiner lending platform to encourage lenders and borrowers to continuously contribute to the platform, and thus earned reward. Whereas the traditional POW is based on verification of computational work, POP is based on verification of the premium the prover (lenders and borrowers) generated in a specified time interval, which is 24 hours after the launch of the POP. 
 
-Proof of work (POW) is a protocol in which a prover demonstrates to a
-verifier that she has performed a certain amount of computational work
-in a specified interval of time (Jakobsson & Juels, 1999). In the same
-spirit, we've defined a Proof of Premium protocol (POP). POP is
-introduced as part of the DeFiner lending platform to encourage lenders
-and borrowers to continuously contribute to the platform, and thus get
-an earned reward. Whereas the traditional POW is based on verification
-of computational work, POP is based on verification of the premium the
-prover (lenders and borrowers) generated in a specified time interval,
-which is 24 hours after the launch of the POP.
+By using FIN to participate in lending or borrowing on the platform, miners are entitled to a portion of the newly created FIN on the platform. After a loan contract is paid, the premium generated for that contract will be used to calculate how much FIN the lender and borrower will get.  A fixed amount of FIN will be mined in a specified time interval and distributed proportionally to the lenders and borrowers based on the premium that was produced during that time. This adds an incentive for lenders and borrowers to support the platform, and provides a way to initially distribute tokens into circulation and to the target users, since there is no central authority to issue them. The steady growth of a constant of number of new tokens is analogous to gold miners expending resources to add gold to circulation. In our case, it is the loan time and digital assets that is used to generate premium. 
 
-By using FIN to participate in lending or borrowing on the platform,
-miners are entitled to a portion of the new created FIN on the platform.
-After a loan contract paid, the generated premium for that contract will
-be used to calculate how much FIN the lender and borrower will get. A
-fixed amount of FIN will be mined in a specified time interval and
-distributed proportionally to the lenders and borrowers based on the
-premium that was produced during that time. This adds an incentive for
-lenders and borrowers to support the platform, and provides a way to
-initially distribute tokens into circulation and to the target users,
-since there is no central authority to issue them. The steady addition
-of a constant of number of new tokens is analogous to gold miners
-expending resources to add gold to circulation. In our case, it is the
-loan time and digital assets that is used to generate premium.
+Since the proof of premium is a fixed amount of FIN generated per hour and the premium created per hour on the platform is fluctuating, expected POP rewards will vary according to the current total amount of premium generated. The POP difficulty is introduced to monitor the difficulty to mine a certain amount of FIN within 1 hr. The POP mining difficulty is determined by a moving average targeting an average amount of premium generated from the DeFiner platform per hour in terms of Bitcoin. The more premium generated per hour, the more difficulty the POP mining level. Premium created for a loan contract is determined by loan period, the amount of capital committed and agreed APR between lenders and borrowers. Therefore, more capital committed, longer period and higher interest rate will result in more FIN tokens be rewarded through the POP mining mechanism.  
 
-Since the proof of premium is a fixed amount of FIN generated per hour
-and the premium created per hour on the platform is fluctuating,
-expected POP rewards will vary according to the current total amount of
-premium generated. The POP difficulty is introduced to monitor the
-difficulty to mine a certain amount of FIN within 1 hr. The POP mining
-difficulty is determined by a moving average targeting an average amount
-of premium generated from the DeFiner platform per hour in terms of
-Bitcoin. The more premium generated per hour, the more difficulty the
-POP mining level. Premium created for a loan contract is determined by
-loan period, amount of capital committed and agreed APR between lenders
-and borrowers. Therefore, the more capital committed, the longer period
-and the higher interest rate, the more FIN tokens will be rewarded
-through the POP mining mechanism.
 
 Payments for a standard day for active lenders and borrowers can be
 calculated by using the following formula:
@@ -1356,79 +1240,31 @@ Table 3
 | DeFiner.org Layer 1        | On-Chain Settlement        | Transaction fees                                              | FIN               |
 
 ### Miners (Lenders and Borrowers)
+Lenders and borrowers are miners for DeFiner platform. Lenders provide assets for lending, they give up the opportunity cost of their financial assets and give borrowers the access to crypto assets. In return, lenders will get paid by the premium from the loan(s), and earn passive income as well. Furthermore, they will also get FIN tokens from the POP mechanism as an incentive to discount certain transaction fees in the future.
 
-Lenders and borrowers are miners for DeFiner platform. Lenders provide
-assets for lending, they give up the opportunity cost of their financial
-assets and give borrowers the access to crypto assets. In return,
-lenders will get paid by the premium from the loan(s), and earn passive
-income as well. Furthermore, they will also get FIN tokens from the POP
-mechanism as an incentive to discount certain transaction fees in the
-future.
-
-Borrowers use the borrowed assets to fund their projects and get return
-in reward, and they contribute the premium to the platform. In return,
-borrowers get the access to the digital assets and fund their projects.
-Furthermore, they will also get the FIN token from the POP mechanism as
-an incentive to discount certain transaction fees in the future.
+Borrowers use the borrowed assets to fund their projects and get reward in return, and they contribute the premium to the platform. In return, borrowers get the access to the digital assets and fund their projects. Furthermore, they will also get the FIN token from the POP mechanism as an incentive to discount certain transaction fees in the future.
 
 ### Blockchain, DLT Book Keeping, Transactions fees, and Gas
 
-Distributed public ledger network like Ethereum, Stellar, Hyperledger,
-EOS etc. will provide book keeping service for DeFiner lending platform
-to ensure all loan contracts are executed as agreed, and in a
-transparent way. In return they will be rewarded with a gas fees.
+Distributed public ledger network like Ethereum, Stellar, Hyperledger, EOS etc. will provide book keeping service for DeFiner lending platform to ensure all loan contracts are executed in a transparent way as agreed. In return they will be rewarded with a gas fees. 
 
 ### DeFiner organization 
+The DeFiner organization is a non-profit entity, whose mission is to develop, support, promote and grow the DeFiner lending platform and community to bring decentralized lending solutions and tools to the world, and together build a more globally accessible, more affordable and more trustworthy financial internet. The DeFiner organization accepts donations from the community to cover the expenses for maintaining the operation of the platform.
 
-The DeFiner organization is a non-profit entity, whose mission is to
-develop, support, promote and grow the DeFiner lending platform and
-community to bring decentralized lending solutions and tools to the
-world, and together build a more globally accessible, more affordable
-and more trustworthy financial internet. The DeFiner organization
-accepts donations from the community to cover the expenses for
-maintaining the operation of the platform.
+“Off-Chain Loan Agreement Matching” is the pre-agreement layer 2 and serves as the communication channel and facilitates the formation of loan agreements. It will not directly charge any fees from the platform. All the database and server operations and related expenses will be covered by the DeFiner organization. Eventually, as the blockchain technology develops and can economically support more traditional application servicing, Layer 2 will migrate to a decentralized platform to run in a self-operated model.
 
-"Off-Chain Loan Agreement Matching" is the pre-agreement layer 2 and
-serves as the communication channel and facilitates the formation of
-loan agreements. It will not directly charge any fees from the platform.
-All the database and server operations and related expenses will be
-covered by the DeFiner organization. Eventually, as the blockchain
-technology develops and can economically support more traditional
-application servicing, Layer 2 will migrate to a decentralized platform
-to run in a self-operated model.
-
-"On-Chain Loan Agreement Settlement Layer" is the smart contract and
-agreement enforcement layer 1 to ensure the loan contract written and
-executed on a distributed public ledger network correctly. Every time a
-smart contract is created or generated, users need to pay by FIN to
-generate the smart loan contract. Early on, to provide an incentive for
-user adoption of the platform, the transaction fees may not be charged
-or charged in other crypto digital assets. No matter what form of
-transaction fees are collected at beginning, the fees will all be
-exchanged to FIN token to ensure all the transaction fees be paid in
-medium of FIN.
+“On-Chain Loan Agreement Settlement Layer” is the smart contract and agreement enforcement layer 1 to ensure the loan contract is written and executed on a distributed public ledger network correctly. Every time a smart contract is created or generated, users need to pay by FIN to generate the smart loan contract. Early on, to provide an incentive for user adoption of the platform, the transaction fees may not be charged or charged in other crypto digital assets. No matter what form of transaction fees are collected at beginning, the fees will all be exchanged to FIN token to ensure all the transaction fees be paid in medium of FIN.
 
 FIN Issuance and Supply Mechanism
 ---------------------------------
-
-FIN will be released in a currency sale at the price of 10,000-20,000
-FIN per BTC, a mechanism intended to fund the DeFiner organization and
-pay for development. Earlier purchasers will benefit from larger
-discounts. The BTC received from the sale will be used entirely to pay
-salaries and bounties to developers and invested into various for-profit
-and non-profit projects in the DeFiner lending and crypto financial
-ecosystem.
+FIN will be released in a currency sale at the price of 10,000-20,000 FIN per BTC, a mechanism intended to fund the DeFiner organization and pay for development. Earlier purchasers will benefit from larger discounts. The BTC received from the sale will be used entirely to pay salaries and bounties to developers and invested into various for-profit and non-profit projects in the DeFiner lending and crypto financial ecosystem.
 
 ![Figure 6](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image1.png?raw=true "Figure 6")
 
 *Figure. 6.* The DeFiner token FIN issuance and supply mechanism.
 
 ### Pre-Mined FIN Allocation
-
-The first portion which is 84 million pre-mined tokens is distributed
-proportionally to the supporters of DeFiner during crowdfunding. The
-distribution of this portion will be completed upon the conduction of an
-ICO. The distribution breakdown is shown below:
+The first portion which is 84 million pre-mined tokens is distributed proportionally to the supporters of DeFiner during crowdfunding. The distribution of this portion will be completed upon the conduction of an ICO. The distribution breakdown is shown below: 
 
 -   8.4 million tokens (5% total) are allocated to the DeFiner founder's
     team used to motivate members of the DeFiner founder's team
@@ -1450,135 +1286,45 @@ ICO. The distribution breakdown is shown below:
     initial coin offering
 
 ### Proof of Premium FIN Distribution Mechanism
-
-The second portion is 84 million FIN which will be released through the
-Proof of Premium (POP) mechanism. It will be managed through the smart
-contract and operates autonomously through a decay algorithm over about
-72-year period to lenders and borrowers of the DeFiner platform.
+The second portion is 84 million FIN which will be released through the Proof of Premium (POP) mechanism. It will be managed through the smart contract and operates autonomously through a decay algorithm over about 72-year period to lenders and borrowers of the DeFiner platform. 
 
 ![Figure 7](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%207%20FIN%20Token%20Supply.png?raw=true "Figure 7")
 *Figure. 7.* The DeFiner token FIN Proof of Premium distribution
 mechanism.
 
-The DeFiner platform will start with a supply of 84 million FIN upon the
-completion of ICO and begin to release FIN via Proof of Premium at a
-rate of 2 FIN per minute to the miners (borrowers and lenders). After
-208 weeks, which is approximately 4 years, the rate will be adjusted to
-4 FINs per minute to miners. After another 208 weeks, the rate will be
-adjusted to 8 FINs per minute to the miners and run at this rate until
-another 416 weeks. Then it the rate will be adjusted back to 4 FINs per
-minute for another 208 weeks and adjusted to 2 FINs per minutes. After
-another 208 weeks, FIN will be released at a rate of 1 per minute and
-this rate will be kept until the exhaustion of the FIN token in the POP
-pool. When the release rate equals to 1 per minute, every 52 weeks,
-524160 FINs will be released to the system, which is 0.312% of total
-supply. According to this release curve, 0.624% of the total FIN supply
-will be created in the first year, 2.5% of the FIN will be created in
-the first four years, and 27.5% of the FIN will be created in the first
-16 years. At year 50, approximate 93.1% which is 156.3 Million FINs will
-be in circulating. At year 72, FIN will reach maximum 168 Million total
-supply in circulating.
+The DeFiner platform will start with a supply of 84 million FIN upon the completion of ICO and begin to release FIN via Proof of Premium at a rate of 2 FIN per minute to the miners (borrowers and lenders). After 208 weeks, which is approximately 4 years, the rate will be adjusted to 4 FINs per minute to miners. After another 208 weeks, the rate will be adjusted to 8 FINs per minute to the miners and run at this rate until another 416 weeks. Then it the rate will be adjusted back to 4 FINs per minute for another 208 weeks and adjusted to 2 FINs per minutes. After another 208 weeks, FIN will be released at a rate of 1 per minute and this rate will be kept until FIN token exhaustion in the POP pool. When the release rate equals to 1 per minute, every 52 weeks, 524160 FINs will be released into the system, which is 0.312% of total supply. According to this release curve, 0.624% of the total FIN supply will be created in the first year, 2.5% of the FIN will be created in the first four years, and 27.5% of the FIN will be created in the first 16 years. At year 50, approximate 93.1% which is 156.3 Million FINs will be in circulating. At year 72, FIN will reach maximum 168 Million total supply in circulating. 
 
-The Inflation rate will range from 0.312% to 4.16%. Starting from the
-completion of the ICO, POP will begin to release new FIN tokens at an
-annual inflation rate of 1.46% and will reach its peak at 4.16% in year
-9. The inflation rate will start to decrease and reach an approximately
-minimum level of 0.366% at year 25. After year 25, the inflation will
-continue decreasing at pace of 0.001% per year until the overall
-inflation rate reaches 0.312%. This will take about 47 years from the
-time the 1 FIN per minute release rate through the POP mechanism went
-into effect.
+The Inflation rate will range from 0.312% to 4.16%. After the ICO completion, POP will begin to release new FIN tokens at an annual inflation rate of 1.46% and will reach its peak at 4.16% in year 9. The inflation rate will start to decrease and reach an approximately minimum level of 0.366% at year 25. After year 25, the inflation will continue decreasing at pace of 0.001% per year until the overall inflation rate reaches 0.312%. This will take about 47 years from the time the 1 FIN per minute release rate through the POP mechanism went into effect.
 
-The supply growth model reduces the risk of excessive wealth
-concentration in Bitcoin and Ethereum and gives people living in the
-present and future eras a fairer chance to acquire FIN. At the same time
-this model provides strong incentives to obtain and hold FIN because the
-fixed total maximum number of FIN and circulating supply growth rate as
-a percentage still tends to zero over time.
+The supply growth model reduces the risk of excessive wealth concentration in Bitcoin and Ethereum and gives people living in the present and future a fairer chance to acquire FIN. At the same time, this model provides strong incentives to obtain and hold FIN because the fixed total maximum number of FIN and circulating supply growth rate as a percentage still tends to zero over time.
 
 ### Lock-down period and Vesting Plan 
+The lock-down mechanism is designed to keep a constrained supply of FIN at begging and to align developers financial reward tied to the success of the platform. This will help to better align FIN supply with the usage growth of the platform and keep founder’s team motivated.
 
-The lock-down mechanism is designed to keep a constrained supply of FIN
-at begging and to align developers financial reward tied to the success
-of the platform. This will help to better align FIN supply with the
-usage growth of the platform and keep founder's team motivated.
+The vesting schedule of the FIN held by the founder’s team is 5 years. After the ICO is completed, founder’s team will vest 20% of their allocated portion, which is 5% of the total supply. The rest of the FIN in this portion has a lockdown period of 4 years and is unlocked at a rate of 20% per year. During the lockdown period, this locked FIN cannot enter the exchanges and can only be used for voting purposes.
 
-The vesting schedule of the FIN held by the founder's team is 5 years.
-The moment after the ICO completed, founder's team will vest 20% of
-their allocated portion, which is 5% of the total supply. The rest of
-the FIN in this portion has a lockdown period of 4 years and is unlocked
-at a rate of 20% per year. During the lockdown period, this locked FIN
-cannot enter the exchanges and can only be used for voting purposes.
-
-The vesting schedule for investors who received the pre-mind FIN token
-before the ICO, is a 2-year vesting schedule. The moment after the ICO
-is completed, these FIN holders will vest 50% of their allocated
-portion, which is 20% of total supply. The rest of the FIN in this
-portion will be unlocked 1 year after the ICO. During the lockdown
-period, this locked FIN cannot enter the exchanges and can only be used
-for voting purposes.
+The vesting schedule for investors who received the pre-mind FIN token before the ICO, is a 2-year vesting schedule. The moment after the ICO is completed, these FIN holders will vest 50% of their allocated portion, which is 20% of total supply. The rest of the FIN in this portion will be unlocked 1 year after the ICO. During the lockdown period, this locked FIN cannot enter the exchanges and can only be used for voting purposes.
 
 FIN Demand Mechanism
 --------------------
-
-Demand of FIN will come from 3 perspectives: paying the contract
-creation fees to generate loan contract, voting to influence the
-development and parameters of the platform, and finally from obtaining
-FIN as a savings and investments instrument.
+Demand of FIN will come from 3 perspectives: paying the contract creation fees to generate loan contract, voting to influence the development and parameters of the platform, and finally from obtaining FIN as a savings and investments instrument. 
 
 ### Distribution of collected FIN: to FIN holders or to POP Pool
+Major demand of FIN will come from the transaction fee needed to create a loan smart contract. This is driven by usage of the platform and the total loan amount the platform generates per day. The more people that use the platform the more FIN that is needed to pay the transaction fees, and the more the demand of FIN increases.
 
-Major demand of FIN will come from the transaction fee needed to create
-a loan smart contract. This is driven by usage of the platform and the
-total loan amount the platform generates per day. The more people that
-use the platform the more FIN that is needed to pay the transaction
-fees, and the more the demand of FIN increases.
+FIN holders are 100% entitled to all FIN collected as transaction fees. There are 2 ways to distribute these to FIN holders: Option 1 is to distribute back to FIN holders proportionally based on the FIN amount held in each users’ wallet address; Option 2 is to return FIN back to the POP pool reserved for the future release. Either option will accomplish the same purpose, which is to return the transaction fee value back to FIN holders. 
 
-FIN holders are 100% entitled to all FIN collected as transaction fees.
-There are 2 ways to distribute these to FIN holders: Option 1 is to
-distribute back to FIN holders proportionally based on the FIN amount
-held in each user wallet address; Option 2 is to return FIN back to the
-POP pool reserved for the future release. Either option will accomplish
-the same purpose, which is to return the transaction fee value back to
-FIN holders.
+The drawback for Option 1 is this will consume tremendous amount of GAS to distribute the tokens to FIN holders. This is a cost that cannot be waived and paid to the blockchain bookkeeping provider, which is ethereum at beginning. The cost can be significant at the early stage of the ethereum blockchain. The positive thing about Option 1 is that it keeps a sufficient supply of FIN and the scheduled inflation rate unchanged. 
 
-The drawback for Option 1 is this will consume tremendous amount of GAS
-to distribute the tokens to FIN holders. This is a cost that cannot be
-waived and paid to the blockchain bookkeeping provider, which is
-ethereum at beginning. The cost can be significant at the early stage of
-the ethereum blockchain. The positive thing about Option 1 is that it
-keeps a sufficient supply of FIN and the scheduled inflation rate
-unchanged.
+The drawback for Option 2 is this will cause the shortage of supply and drive up the token price and put the future buyers at a disadvantaged position. The positive thing with this option is it will help remove the excessive supply if the platform does not have the expected number of users involved and reduce the operation cost significantly, without paying GAS to conduct the payback.  
 
-The drawback for Option 2 is this will cause the shortage of supply and
-drive up the token price and put the future buyers at a disadvantaged
-position. The positive thing with this option is it will help remove the
-excessive supply if the platform does not have the expected number of
-users involved and reduce the operation cost significantly, without
-paying GAS to conduct the payback.
-
-There is no overwhelmingly clear option that is superior to the other.
-Therefore, we will leave it to the community to judge based on the
-future evolution of the blockchain and platform usage. The community can
-decide the percentage between Option 1 and 2 for collected FIN. This is
-a parameter which will be voted on by the community. At the launch of
-the platform, the default percentage is 100% for Option 2. This is
-mainly because of the blockchain distribution transaction cost.
+There is no overwhelmingly clear option that is superior to the other. Therefore, we will leave it to the community to judge based on the future evolution of the blockchain and platform usage. The community can decide the percentage between Option 1 and 2 for collected FIN. This is a parameter which will be voted on by the community. At the launch of the platform, the default percentage is 100% for Option 2. This is mainly because of the blockchain distribution transaction cost.
 
 ### Voting Rights
-
-All FIN holders will have equal voting right to decide the future of the
-platform, this will also drive up the demand of FIN, as people try to
-gain more influence on the development of the platform.
+All FIN holders will have equal voting rights to decide the future of the platform. This will also drive up the demand of FIN, as people try to gain more influence on the development of the platform. 
 
 ### Savings and Investment Instrument
-
-Furthermore, as FIN tokens are backed by its service value and with all
-advantages of as a crypto digital asset, this will motivate people to
-use FIN as a savings and investment instrument. This will also drive the
-speculation behavior. Eventually, all these factors will drive up the
-demand of FIN. This demand portion is hard to estimate and would change
-based on economic conditions.
+Furthermore, as FIN tokens are backed by its service value and with all advantages of as a crypto digital asset, this will motivate people to use FIN as a saving and investment instrument. This will also drive the speculation behavior. Eventually, all these factors will drive up the demand of FIN. This demand portion is hard to estimate and would change based on economic conditions.
 
 References
 ==========

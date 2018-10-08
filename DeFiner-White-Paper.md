@@ -6,21 +6,7 @@ Jason Wu   ( <jason.wu@DeFiner.org> )
 
 **Abstract**
 
-This whitepaper introduces a both architecture and governance
-decentralized digital lending platform, DeFiner. DeFiner is designed to
-develop a self-governed digital lending ecosystem for users worldwide to
-easily access new financial opportunities, secured by blockchain
-technology. Using an innovative cross-chain application that simplifies
-user experience through "Off-Chain Agreement Matching with On-Chain
-Settlement", DeFiner provides a trustworthy platform for lending and
-borrowing digital assets without any intermediaries' interference. By
-providing 24/7 global accessibility with significantly lower than
-traditional lending costs, our platform offers crypto holders the unique
-ability to unlock instant value from their digital capital. Proof of
-Premium(POP) mining token economy is introduced to help DeFiner grow to
-be the first both architecture and governance decentralized digital
-lending ecosystem. we intend to return the power of finance to the end
-user to promote financial inclusion and democratization.
+This whitepaper introduces a both architecture and governance decentralized digital lending platform, DeFiner.  DeFiner is designed to develop a self-governed digital lending ecosystem for users worldwide to easily access new financial opportunities, secured by blockchain technology. Using an innovative cross-chain application that simplifies user experience through “Off-Chain Agreement Matching with On-Chain Settlement”, DeFiner provides a trustworthy platform for lending and borrowing digital assets without any intermediaries’ interference. By providing 24/7 global accessibility with significantly lower than traditional lending costs, our platform offers crypto holders the unique ability to unlock instant value from their digital capital. Proof of Premium(POP) mining token economy is introduced to help DeFiner grow to be the first both architecture and governance decentralized digital lending ecosystem. we intend to return the power of finance to the end user to promote financial inclusion and democratization. 
 
 Contents
 ========
@@ -162,173 +148,36 @@ Introduction
 
 Issues with Current Financial System
 ------------------------------------
-
-Historically, financial infrastructure for payment, saving and lending
-is a closed, centralized and capital intense system. Capital movement
-and allocation between different systems usually associated with high
-transaction cost and low efficiency, especially for across border and
-geographic movement (CGAP, 2008). The centralized system design makes
-financial institutions the ideal target for cyber-attacks and cyber risk
-has emerged as a key threat to financial stability, following recent
-attacks on financial institutions (Lagarde, 2018). More importantly,
-capital intensive nature creates high barriers to entry and power
-concentration, which result in huge systematic risks and "too big to
-fail" problems' (\"Too big to fail,\" n.d.). This also curtailed the
-accessibility of financial services, leaving billions of people
-underserved financially, especially for people in remote area
-(Demirguc-Kunt, Klapper, Singer, & Oudheusden, 2015). Also, labor
-intensive nature in post-transaction settlement and reconciliation makes
-lots of financial services cannot be provided during off working hours,
-such as weekends and holidays.
+Historically, financial infrastructure for payment, saving and lending is a closed, centralized and capital intense system. Capital movement and allocation between different systems usually associated with high transaction cost and low efficiency, especially for across border and geographic movement (CGAP, 2008). The centralized system design makes financial institutions the ideal target for cyber-attacks and cyber risk has emerged as a key threat to financial stability, following recent attacks on financial institutions (Lagarde, 2018). More importantly, capital intensive nature creates high barriers to entry and power concentration, which result in huge systematic risks and “too big to fail” problems’ ("Too big to fail," n.d.). This also curtailed the accessibility of financial services, leaving billions of people underserved financially, especially for people in remote area (Demirguc-Kunt, Klapper, Singer, & Oudheusden, 2015). Also, labor intensive nature in post-transaction settlement and reconciliation makes lots of financial services cannot be provided during off working hours, such as weekends and holidays. 
 
 The Next Generation Decentralized Financial System
 --------------------------------------------------
-
-To solve these problems, we need an open, decentralized financial system
-that can perform financial transactions automatically without a
-custodian involvement, and still ensure the security, integrity and
-trust. We believe blockchain will be a catalyst for transforming
-traditional financial system as it allows for a compelling alternative
-decentralized system with greater efficiency, security, transparency and
-accessibility as well as much lower cost. A lot work and progress has
-been done to create an open, decentralized, trustless, peer to peer
-payment network like Bitcoin, Monero, Lighting Network etc. However, the
-innovation and exploration of automatically decentralized lending
-network is lagged as it requires much higher complexed decentralized
-infrastructure and technology. With the revolution of [second generation
-blockchain](#introduction-of-second-generation-blockchain), such as
-ethereum, stellar etc. the friction of developing and implementing
-[smart contract](#smart-contract), decentralized application and [assets
-digitalization](#introduction-of-digital-assets) becomes much lower and
-cost effective. Therefore, a big opportunity lies in to develop an open,
-automatically decentralized lending and investing network to achieve a
-low borrowing and lending transaction cost, improve service performance,
-security and promote financial inclusion as well as to solve the power
-concentration and "too big to fail" (\"Too big to fail,\" n.d.) problem.
+To solve these problems, we need an open, decentralized financial system that can perform financial transactions automatically without a custodian involvement, and still ensure the security, integrity and trust. We believe blockchain will be a catalyst for transforming traditional financial system as it allows for a compelling alternative decentralized system with greater efficiency, security, transparency and accessibility as well as much lower cost.  Lots of work and progress has been done to create an open, decentralized, trustless, peer to peer payment network like Bitcoin, Monero, Lighting Network etc. However, the innovation and exploration of automatically decentralized lending network is lagged as it requires much higher complexed decentralized infrastructure and technology. With the revolution of second generation blockchain, such as ethereum, stellar etc. the friction of developing and implementing smart contract, decentralized application and assets digitalization becomes much lower and cost effective. Therefore, a big opportunity lies in to develop an open, automatically decentralized lending and investing network to achieve a low borrowing and lending transaction cost, improve service performance, security and promote financial inclusion as well as to solve the power concentration and “too big to fail” ("Too big to fail," n.d.) problem.  
 
 DeFiner: Define the Future of Digital Lending 
 ----------------------------------------------
+DeFiner aims to develop a fully decentralized financial ecosystem to promote financial inclusion and efficiency with autonomous lending agreements secured through blockchain and smart contract technology. Using an innovative cross-chain decentralized application(DApp) that simplifies user experience with “off-chain loan agreement matching with on-chain settlement”, the DeFiner platform provides a trustworthy ecosystem for users worldwide to securely lend and borrow digital assets. Unlike conventional lending, DeFiner platform eliminates custodial risk and a trusted intermediary interference by utilizing smart contracts to execute all lending agreements on a highly decentralized blockchain. DeFiner token(FIN) economy is introduced to recognize, reward and incentivize all participants within the DeFiner ecosystem. Furthermore, all the value created through the DeFiner ecosystem will be distributed back to the community. 
 
-DeFiner aims to develop a fully decentralized financial ecosystem to
-promote financial inclusion and efficiency with autonomous lending
-agreements secured through [blockchain](#introduction-of-blockchain) and
-[smart contract](#smart-contract) technology. Using an innovative
-cross-chain [decentralized
-application(DApp)](#decentralized-application-dapp) that simplifies user
-experience with "[off-chain loan agreement
-matching](#off-chain-loan-agreement-matching) with [on-chain
-settlement](#on-chain-loan-agreement-settlement)", the DeFiner platform
-provides a trustworthy ecosystem for users worldwide to securely lend
-and borrow [digital assets](#introduction-of-digital-assets). Unlike
-conventional lending, DeFiner platform eliminates custodial risk and a
-trusted intermediary interference by utilizing smart contracts to
-execute all lending agreements on a highly decentralized blockchain.
-[DeFiner token(FIN) economy](#definer-token-fin-economy) is introduced
-to recognize, reward and incentivize all participants within the DeFiner
-ecosystem. Furthermore, all the value created through the DeFiner
-ecosystem will be distributed back to the community.
+Loan contracts on the DeFiner platform are automatically created and executed: once they’re deployed, the DeFiner team neither has the ability to spend funds that are held in the smart contract, nor does the team control how to resolve, approve or reject loan offer and request, nor can they undo, modify or cancel loan agreement etc. The only role of the DeFiner platform is to facilitate users to reach loan agreement and publish loan smart contracts to the blockchain such as Ethereum, Stellar, Hyperledger etc. DeFiner’s decentralized architect design will also effectively avoid the single point failure problem, improve the reliability and accessibility of the network and significantly increase the difficulty of cyber-attacks. In order to return the authorization and power back to the community, the DeFiner token holders will also perform the governance role automatically through smart contract based voting mechanism. DeFiner’s smart lending ecosystem will offer digital assets holders the unique ability to unlock instant value from their digital assets with better performance in accessibility, speed, reliability and security as well as much lower cost. 
 
-Loan contracts on the DeFiner platform are automatically created and
-executed: once they're deployed, the DeFiner team neither has the
-ability to spend funds that are held in the smart contract, nor does the
-team control how to resolve, approve or reject loan offer and request,
-nor can they undo, modify or cancel loan agreement etc. The only role of
-the DeFiner platform is to facilitate users to reach loan agreement and
-publish loan smart contracts to the blockchain such as Ethereum,
-Stellar, Hyperledger etc. DeFiner's decentralized architect design will
-also effectively avoid the single point failure problem, improve the
-reliability and accessibility of the network and significantly increase
-the difficulty of cyber-attacks. In order to return the authorization
-and power back to the community, the DeFiner token holders will also
-perform the governance role automatically through smart contract based
-voting mechanism. DeFiner's smart lending ecosystem will offer digital
-assets holders the unique ability to unlock instant value from their
-digital assets with better performance in accessibility, speed,
-reliability and security as well as much lower cost.
 
 Existing works and Issues with current Decentralized Lending platforms
 ----------------------------------------------------------------------
+### Existing Works of Decentralized Lending Platform 
+Decentralized lending platforms with Ethereum blockchain implementation have failed to generate significant volume because of designing inefficiencies which impose high friction costs on borrowers and lenders. Particularly, these implementations ask users to create and market their loan demand records on the blockchain (ETHLend, 2018) (Libra Credit, 2018), which requires lenders and borrowers to spend gas each time they post, modify or cancel a loan. In most cases, lenders and borrowers cannot even modify, pause or cancel a loan before finding and reaching an agreement with counterparties. Modifying loan frequently in response to evolving market conditions is prohibitively expensive and time consuming. In addition to imposing high costs on borrowers and lenders, maintaining an on-chain loan ledger causes transactions that consume network bandwidth and bloat the blockchain without necessarily reaching a successful loan agreement.
 
-### Existing works of Decentralized Lending Platform 
+Most decentralized lending platform can only provide lending marketplace for digital assets within 1 blockchain (ETHLend, 2018) (Libra Credit, 2018), the most popular blockchain is Ethereum. The lack of cross-chain lending functionality limits the use case and market size for the platform. Some implementations tried providing cross-chain digital assets lending service; however, they position themselves as a trusted custodian between lenders and borrowers. This centralized approach fails to address the custodian risks and expose users fund in a high-risk environment for theft or cyber-attacks.  
 
-Decentralized lending platforms with Ethereum blockchain implementation
-have failed to generate significant volume because of designing
-inefficiencies which impose high friction costs on borrowers and
-lenders. Particularly, these implementations ask users to create and
-market their loan demand records on the blockchain (ETHLend, 2018)
-(Libra Credit, 2018), which requires lenders and borrowers to spend gas
-each time they post, modify or cancel a loan. In most cases, lenders and
-borrowers cannot even modify, pause or cancel a loan before finding and
-reaching an agreement with counterparties. Modifying loan frequently in
-response to evolving market conditions is prohibitively expensive and
-time consuming. In addition to imposing high costs on borrowers and
-lenders, maintaining an on-chain loan ledger causes transactions that
-consume network bandwidth and bloat the blockchain without necessarily
-reaching a successful loan agreement.
-
-Most decentralized lending platform can only provide lending marketplace
-for digital assets within 1 blockchain (ETHLend, 2018) (Libra Credit,
-2018), the most popular blockchain is Ethereum. The lack of cross-chain
-lending functionality limits the use case and market size for the
-platform. Some implementations tried providing cross-chain digital
-assets lending service; however, they position themselves as a trusted
-custodian between lenders and borrowers. This centralized approach fails
-to address the custodian risks and expose users fund in a high-risk
-environment for theft or cyber-attacks.
-
-Most decentralized lending platforms failed to return the power of the
-platform the end users by not having a decentralized governance
-structure (Lendingblock, 2018) (ETHLend, 2018) (SALT Lending, 2017)
-(NEXO.io, 2017). Although blockchain technology is used as their backend
-service to generate and deploy the loan smart contract from technical
-perspective, their governance structure and business model are no
-different from conventional centralized entities. Value distribution and
-critical parameters of the platform is controlled by the development
-team, which contradicts to the core value of decentralization to release
-the seized profit and control from intermediaries to the end users to
-achieve democratization of finance. Therefore, those decentralized
-lending platforms failed to actively involve and incentivize end users
-to take the ownership and play a crucial role to help develop, promote
-and govern the of the lending ecosystem.
+Most decentralized lending platforms failed to return the power of the platform the end users by not having a decentralized governance structure (Lendingblock, 2018) (ETHLend, 2018) (SALT Lending, 2017) (NEXO.io, 2017). Although blockchain technology is used as their backend service to generate and deploy the loan smart contract from technical perspective, their governance structure and business model are no different from conventional centralized entities. Value distribution and critical parameters of the platform is controlled by the development team, which contradicts to the core value of decentralization to release the seized profit and control from intermediaries to the end users to achieve democratization of finance. Therefore, those decentralized lending platforms failed to actively involve and incentivize end users to take the ownership and play a crucial role to help develop, promote and govern the of the lending ecosystem. 
 
 ### DeFiner's Competitive Advantages
 
-"Off-chain agreement matching with on-chain settlement" is a hybrid
-solution, which combines the efficiency of centralized communication
-channels of agreement reaching with the near instant settlement of
-on-chain loan agreement implementation. In this approach, loan demands,
-either lending or borrowing, are broadcasted through our off-chain
-platform. An interested counterparty may submit one or more of these
-similar counter offers off-chain and the loan requester can also modify,
-change, pause or cancel the loan request seamlessly. Once two parties
-agreed on the loan contract term, the settlement will happen on the
-blockchain instantly. Friction costs are minimized for loan requesters
-because they can signal intent off-chain and smart contract based
-transaction only occur when loan agreement is finalized.
+“Off-chain agreement matching with on-chain settlement” is a hybrid solution, which combines the efficiency of centralized communication channels of agreement reaching with the near instant settlement of on-chain loan agreement implementation. In this approach, loan demands, either lending or borrowing, are broadcasted through our off-chain platform. An interested counterparty may submit one or more of these similar counter offers off-chain and the loan requester can also modify, change, pause or cancel the loan request seamlessly. Once two parties agreed on the loan contract term, the settlement will happen on the blockchain instantly. Friction costs are minimized for loan requesters because they can signal intent off-chain and smart contract based transaction only occur when loan agreement is finalized. 
 
-Cross-chain compatibility which allows different blockchains integration
-through smart contract technology is another key competitive advantage
-of the DeFiner platform. This is important because it provides us the
-ability to offer a more diverse range of crypto assets for lending (as
-opposed to only one cryptocurrency like Ethereum). Moreover, the DeFiner
-platform will not be a custodian for users, their assets will be stored
-on blockchain with smart contract. This means no one has the authority
-to touch those assets until certain pre-agreed condition were met which
-leads to eliminate the custodian risks, avoid cyber-attacks and reduce
-the transaction cost.
+Cross-chain compatibility which allows different blockchains integration through smart contract technology is another key competitive advantage of the DeFiner platform. This is important because it provides us the ability to offer a more diverse range of crypto assets for lending (as opposed to only one cryptocurrency like Ethereum). Moreover, the DeFiner platform will not be a custodian for users, their assets will be stored on blockchain with smart contract. This means no one has the authority to touch those assets until certain pre-agreed condition were met which leads to eliminate the custodian risks, avoid cyber-attacks and reduce the transaction cost.  
 
-[Proof of Premium(POP)](#proof-of-premium-pop) is introduced for the
-DeFiner community as a reward and wealth redistribution mechanism. This
-is a competitive advantage of our platform to better incentivize and
-engage users to participate more in DeFiner ecosystem as they will be
-rewarded in native [DeFiner token FIN](#definer-token-fin) based on the
-value of premium generated. FIN token holders will also be granted the
-governance power to decide the key parameters for the lending network
-and wealth redistribution mechanism to cultivate the ownership culture
-of FIN token holders. The DeFiner platform targets to be the first truly
-architectural and political decentralized (Buterin, Vitalik, 2017)
-lending platform and to make its own contribution to capital market
-automation achievement to better serve the future digital economy.
+Proof of Premium(POP) is introduced for the DeFiner community as a reward and wealth redistribution mechanism. This is a competitive advantage of our platform to better incentivize and engage users to participate more in DeFiner ecosystem as they will be rewarded in native DeFiner token FIN based on the value of premium generated. FIN token holders will also be granted the governance power to decide the key parameters for the lending network and wealth redistribution mechanism to cultivate the ownership culture of FIN token holders. The DeFiner platform targets to be the first truly architectural and political decentralized (Buterin, Vitalik, 2017)  lending platform and to make its own contribution to capital market automation achievement to better serve the future digital economy. 
+
 
 Table 1
 
@@ -345,372 +194,76 @@ Table 1
 
 Background: The Next Generation Decentralized Financial System
 ==============================================================
-
 Introduction of Blockchain: 
 ----------------------------
-The Blockchain, also called distributed ledger technology (DLT) is an
-open, distributed database that can record transactions among parties
-efficiently and in a verifiable and permanent way (Lansiti & Lakhani,
-2017). Many studies (Nakamoto, 2009) (Schneider, et al., 2016) (
-Brainard, 2018) (Lansiti & Lakhani, 2017) (Bank of International
-Settlements, 2017) (Payments Canada, Bank of Canada & R3, 2017) prove
-that blockchain is a revolutionary technology with great potential to
-increase the transparency, efficiency, speed and security of a
-transaction as well as lower transaction costs by eliminating the
-traditional trusted custodian. The cost of mediation increases
-transaction costs, limiting the minimum practical transaction size and
-cutting off the possibility for small casual transactions, and there is
-a broader cost in the loss of ability to make non-reversible payments
-for nonreversible services (Nakamoto, 2009).
+The Blockchain, also called distributed ledger technology (DLT) is an open, distributed database that can record transactions among parties efficiently and in a verifiable and permanent way (Lansiti & Lakhani, 2017). Many studies (Nakamoto, 2009) (Schneider, et al., 2016) ( Brainard, 2018) (Lansiti & Lakhani, 2017) (Bank of International Settlements, 2017) (Payments Canada, Bank of Canada & R3, 2017) prove that blockchain is a revolutionary technology with great potential to increase the transparency, efficiency, speed and security of a transaction as well as lower transaction costs by eliminating the traditional trusted custodian. The cost of mediation increases transaction costs, limiting the minimum practical transaction size and cutting off the possibility for small casual transactions, and there is a broader cost in the loss of ability to make non-reversible payments for nonreversible services (Nakamoto, 2009).
 
-For example, a study (Schneider, et al., 2016) estimated by applying
-blockchain to the clearing and settlement of cash securities --
-specifically, equities, repo, and leveraged loans -- the industry could
-save \$11 - \$12 billion in fees, OpEx, and capital charges globally by
-moving to a shorter, and potentially customized, settlement window.
-Blockchain could also potentially eliminate significant additional costs
-across FX, commodities, and OTC derivatives by shortening settlement
-times and reduce reconciliation costs. Despite the relatively low
-transaction costs for securities such as equities, up to 10% of trades
-are subject to various errors, leading to manual intervention and
-extending the time required to settle trades (Schneider, et al., 2016).
-The blockchain could help to drive greater efficiencies in the US cash
-equities market, primarily through streamlining the post-trade
-settlement and clearing processes (Schneider, et al., 2016).
+For example, a study (Schneider, et al., 2016) estimated by applying blockchain to the clearing and settlement of cash securities – specifically, equities, repo, and leveraged loans – the industry could save $11 - $12 billion in fees, OpEx, and capital charges globally by moving to a shorter, and potentially customized, settlement window. Blockchain could also potentially eliminate significant additional costs across FX, commodities, and OTC derivatives by shortening settlement times and reduce reconciliation costs. Despite the relatively low transaction costs for securities such as equities, up to 10% of trades are subject to various errors, leading to manual intervention and extending the time required to settle trades (Schneider, et al., 2016). The blockchain could help to drive greater efficiencies in the US cash equities market, primarily through streamlining the post-trade settlement and clearing processes (Schneider, et al., 2016).
 
 Introduction of First Generation Blockchain
 -------------------------------------------
-Bitcoin is the first widely adopted global distributed public
-transaction ledger. It is an electronic payment system based on
-cryptographic proof instead of trust, allowing any two willing parties
-to transact directly with each other without the need for a trusted
-third party (Nakamoto, 2009). After the launch in 2009, Bitcoin proved
-its stability, reliability, efficiency, simplicity and security to keep
-ownership records and transfer ownership from one user to another
-directly.
+Bitcoin is the first widely adopted global distributed public transaction ledger. It is an electronic payment system based on cryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted third party (Nakamoto, 2009). After the launch in 2009, Bitcoin proved its stability, reliability, efficiency, simplicity and security to keep ownership records and transfer ownership from one user to another directly. 
 
-The application of the blockchain is being explored, especially in
-payment, clearing and settlement activities because of potential
-efficiency gains arising from the technology, as in the case of
-cross-border payments. Other protocols like litecoin (Litecoin
-Foundation, 2012), Bitcoin Cash (Bitcoin Cash, 2017), Dash ( Duffield &
-Diaz, 2018), Monero (GetMonero.org, 2014) etc. are trying to improve the
-functional scalability, speed and privacy. However, in order to gain
-scalability and improve transactions per seconds, the security level and
-decentralization have been sacrificed.
+The application of the blockchain is being explored, especially in payment, clearing and settlement activities because of potential efficiency gains arising from the technology, as in the case of cross-border payments. Other protocols like litecoin (Litecoin Foundation, 2012), Bitcoin Cash (Bitcoin Cash, 2017), Dash ( Duffield & Diaz, 2018), Monero (GetMonero.org, 2014) etc. are trying to improve the functional scalability, speed and privacy. However, in order to gain scalability and improve transactions per seconds, the security level and decentralization have been sacrificed. 
 
-To have a blockchain based secure, decentralized, scalable payment
-system to better serve the economy, one blockchain protocol alone cannot
-really achieve this goal, but an ecosystem composed of different
-blockchains and sidechains can. Within the new blockchain based digital
-payment system, different blockchains and sidechains will have different
-scalability, decentralization and security levels and their own
-specialized features and functionality to meet the different demand of
-payments respectively for individuals and business. Different
-blockchains and sidechains need to interact with each other
-automatically or seamlessly without any human or trusted 3rd party
-involvement.
+To have a blockchain based secure, decentralized, scalable payment system to better serve the economy, one blockchain protocol alone cannot really achieve this goal, but an ecosystem composed of different blockchains and sidechains can. Within the new blockchain based digital payment system, different blockchains and sidechains will have different scalability, decentralization and security levels and their own specialized features and functionality to meet the different demand of payments respectively for individuals and business. Different blockchains and sidechains need to interact with each other automatically or seamlessly without any human or trusted 3rd party involvement.  
 
-In the current payment system, debit card, credit card, check and ACH
-services generally provide retail payment services, while the Fedwire
-Funds and Securities Services and the National Settlement Ser­vice (NSS)
-generally provide wholesale services. As showed in figure 1, measured by
-annual aggregate value, wire transfers, automated clearinghouse (ACH)
-payments, and checks were the leading payment methods in the United
-States. Measured by annual aggregate number, however, debit cards,
-credit cards, and ACH payments were the leading payment methods. The
-Federal Reserve's noncash payment and settlement services are typically
-categorized as retail or wholesale payment services (Federal Reserve
-Bank, 2018).
+In the current payment system, debit card, credit card, check and ACH services generally provide retail payment services, while the Fedwire Funds and Securities Services and the National Settlement Service (NSS) generally provide wholesale services. As showed in figure 1, measured by annual aggregate value, wire transfers, automated clearinghouse (ACH) payments, and checks were the leading payment methods in the United States. Measured by annual aggregate number, however, debit cards, credit cards, and ACH payments were the leading payment methods. The Federal Reserve’s noncash payment and settlement services are typically categorized as retail or wholesale payment services (Federal Reserve Bank, 2018). 
 
-![Figure 1](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image3.png?raw=true "Figure 1")
+![Figure 1](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%201.%20Total%20noncash%20payments.jpg?raw=true "Figure 1")
 
 *Figure. 1.* Total noncash payments (Federal Reserve and private
 sector), 2014.
 
-High security, high decentralization and low scalability blockchains
-like Bitcoin will function more like the current wire transfer service
-(Fedwire, SWIFT and CHIPS) to handle high value payments or transfers,
-but a low volume of transactions. The relative low security, low
-decentralization and high scalability blockchains or sidechains will
-function more like the current retail payment service (debit cards,
-credit cards, checks and ACH) to handle low value payments or transfers
-with a high volume of transactions. With the developed digital payment
-ecosystem, this opens the door for micropayments. People can pay for
-their newspaper subscription per article read, pay for their TV show per
-minutes watched or their cellphone data per Megabyte used instantly and
-close to zero cost.
+High security, high decentralization and low scalability blockchains like Bitcoin will function more like the current wire transfer service (Fedwire, SWIFT and CHIPS) to handle high value payments or transfers, but a low volume of transactions. The relative low security, low decentralization and high scalability blockchains or sidechains will function more like the current retail payment service (debit cards, credit cards, checks and ACH) to handle low value payments or transfers with a high volume of transactions. With the developed digital payment ecosystem, this opens the door for micropayments. People can pay for their newspaper subscription per article read, pay for their TV show per minutes watched or their cellphone data per Megabyte used instantly and close to zero cost.  
 
-The technology challenge now is how to connect different blockchains and
-sidechains simultaneously and smoothly without a trusted 3rd party to
-form a digital ecosystem. With evolving technology like lightning
-network (Poon & Dryja, 2016), smart contract ( Szabo, 1997),
-meta-protocols, crypto identity and other atomic cross chain swap
-(Atomic cross-chain trading, 2018) etc., simultaneous automatic cross
-blockchain interactions become possible. For example, cross-chain atomic
-swaps can occur off-chain instantly with heterogeneous blockchain
-consensus rules. As long as the chains can support the same
-cryptographic hash function, it is possible to make transactions across
-blockchain without trust in 3rd party custodians (Poon & Dryja, 2016).
-Transactions can execute off-chain with no third party which collects
-all funds before disbursing them -- only transactions with uncooperative
-channel counterparties become automatically adjudicated on the
-blockchain (Poon & Dryja, 2016).
+The technology challenge now is how to connect different blockchains and sidechains simultaneously and smoothly without a trusted 3rd party to form a digital ecosystem. With evolving technology like lightning network (Poon & Dryja, 2016), smart contract ( Szabo, 1997), meta-protocols, crypto identity and other atomic cross chain swap (Atomic cross-chain trading, 2018) etc., simultaneous automatic cross blockchain interactions become possible. For example, cross-chain atomic swaps can occur off-chain instantly with heterogeneous blockchain consensus rules. As long as the chains can support the same cryptographic hash function, it is possible to make transactions across blockchain without trust in 3rd party custodians (Poon & Dryja, 2016). Transactions can execute off-chain with no third party which collects all funds before disbursing them – only transactions with uncooperative channel counterparties become automatically adjudicated on the blockchain (Poon & Dryja, 2016). 
 
-The blockchain based digital payment system will bring low cost, high
-efficiency solution to serve the future digital economy to ensure people
-can exchange value in a secure, instant way without the need of trusted
-custodial clearinghouses or escrow services. With cheap fees and fast
-transactions, it will be possible to build scalable micropayments, even
-amongst high-frequency systems such as Internet of Things applications
-or per-unit micro-billing (Poon & Dryja, 2016). The another very
-important pillar of traditional financial systems is capital savings and
-investment. However, compared with current achievement of crypto digital
-payments and transactions, the progress of decentralized digital
-investment system is lagging far behind. There is a lot of work that
-needs to be done to build an auto managed crypto digital assets
-investment system. With a payment transaction and investment system
-build up, crypto digital assets will be a much more attractive assets
-class and function as a great medium of value storage.
+The blockchain based digital payment system will bring low cost, high efficiency solution to serve the future digital economy to ensure people can exchange value in a secure, instant way without the need of trusted custodial clearinghouses or escrow services. With cheap fees and fast transactions, it will be possible to build scalable micropayments, even amongst high-frequency systems such as Internet of Things applications or per-unit micro-billing (Poon & Dryja, 2016). The another very important pillar of traditional financial systems is capital savings and investment. However, compared with current achievement of crypto digital payments and transactions, the progress of decentralized digital investment system is lagging far behind. There is a lot of work that needs to be done to build an auto managed crypto digital assets investment system. With a payment transaction and investment system build up, crypto digital assets will be a much more attractive assets class and function as a great medium of value storage.  
 
 Introduction of Second Generation Blockchain
 --------------------------------------------
-
-A distributed ledger network with built in functionality to support
-complex smart contracts that are written, deployed and executed is
-generally considered 2^nd^ generation blockchains such as Ethereum
-(Buterin, 2015), NEO (NEO, 2016), ICON (ICON Foundation, 2017) etc.
-Typically, many different decentralized applications are built on top of
-the 2^nd^ generation blockchain to form an ecosystem to provide better
-services like predicting, voting, lending etc. Smart contracts and
-decentralized applications are the two most distinct characteristics of
-a 2^nd^ generation blockchain and the reason why the blockchain is such
-a revolutionary technology with great potential to transform and improve
-people's quality of life.
+A distributed ledger network with built in functionality to support complex smart contracts that are written, deployed and executed is generally considered 2nd generation blockchains such as Ethereum (Buterin, 2015), NEO (NEO, 2016), ICON (ICON Foundation, 2017) etc. Typically, many different decentralized applications are built on top of the 2nd generation blockchain to form an ecosystem to provide better services like predicting, voting, lending etc. Smart contracts and decentralized applications are the two most distinct characteristics of a 2nd generation blockchain and the reason why the blockchain is such a revolutionary technology with great potential to transform and improve people’s quality of life. 
 
 ### Smart Contract
 
-With the development of 1^st^ generation of blockchain technology,
-people are expecting more complex transactions that can be performed on
-the blockchain like business contracts, future agreements, conditional
-agreements etc., where a smart contract can play a huge role. A smart
-contract is a set of promises, specified in digital form, including
-protocols within which the parties perform on these promises ( Szabo,
-1997). Blockchain technology provides a decentralized, secure, immutable
-and reliable computing system to write, deploy and execute smart
-contracts. With the development of 2^nd^ generation blockchain
-technology like Ethereum, Stellar, Hyper ledger, NEO etc., contract
-terms can be written in a computer language instead of legal language,
-deployed in a computing network and will be automatically executed by a
-suitable distributed ledger system.
+With the development of 1st generation of blockchain technology, people are expecting more complex transactions that can be performed on the blockchain like business contracts, future agreements, conditional agreements etc., where a smart contract can play a huge role.  A smart contract is a set of promises, specified in digital form, including protocols within which the parties perform on these promises ( Szabo, 1997). Blockchain technology provides a decentralized, secure, immutable and reliable computing system to write, deploy and execute smart contracts. With the development of 2nd generation blockchain technology like Ethereum, Stellar, Hyper ledger, NEO etc., contract terms can be written in a computer language instead of legal language, deployed in a computing network and will be automatically executed by a suitable distributed ledger system.
 
-Ethereum is the first widely adopted blockchain with which smart
-contract functionality can be built on top of it, with vastly more power
-than that offered by Bitcoin scripting because of the added powers of
-Turing-completeness, value-awareness, blockchain-awareness and state
-(Buterin, 2015). The intent of Ethereum is to create an alternative
-protocol for building decentralized applications. Ethereum provides a
-different set of tradeoffs, compared with 1st generation blockchains
-like Bitcoin, that are very useful for a large class of decentralized
-applications, with particular emphasis on situations where rapid
-development time, security for small and rarely used applications, and
-the ability of different applications to very efficiently interact, are
-important (Buterin, 2015).
-
- 
+Ethereum is the first widely adopted blockchain with which smart contract functionality can be built on top of it, with vastly more power than that offered by Bitcoin scripting because of the added powers of Turing-completeness, value-awareness, blockchain-awareness and state (Buterin, 2015).  The intent of Ethereum is to create an alternative protocol for building decentralized applications. Ethereum provides a different set of tradeoffs, compared with 1st generation blockchains like Bitcoin, that are very useful for a large class of decentralized applications, with particular emphasis on situations where rapid development time, security for small and rarely used applications, and the ability of different applications to very efficiently interact, are important (Buterin, 2015). 
 
 ### Decentralized Application (DApp) 
 
-2nd generation blockchain technologies build the ultimate abstract
-foundational layer, where a decentralized application can be built on
-it, that can challenge the existing non-blockchain software and
-application systems. With the development of the 2nd generation
-blockchain, it is very easy to write smart contracts and decentralized
-applications where arbitrary rules for ownership, transaction formats
-and state transition functions can be easily created.
+2nd generation blockchain technologies build the ultimate abstract foundational layer, where a decentralized application can be built on it, that can challenge the existing non-blockchain software and application systems. With the development of the 2nd generation blockchain, it is very easy to write smart contracts and decentralized applications where arbitrary rules for ownership, transaction formats and state transition functions can be easily created. 
 
-A decentralized application (Dapp, dApp or DApp) is an application,
-which has its backend code running on a decentralized peer-to-peer
-network, contrasted with a conventional application where the backend
-code is running on centralized servers (What is a DApp?, 2017).
-Typically, a DApp has tokens to reward users for providing computing
-power or other services (\"Decentralized application,\" n.d.). Like a
-conventional web application, the front end of a DApp uses the
-same technology such as HTML, CSS and JavaScript to render the page. The
-frontend code and user interfaces of a DApp can be written in any
-language like an app that can make calls to its backend. Furthermore,
-its frontend can be hosted on decentralized storage such
-as [Swarm](https://github.com/ethersphere/swarm-guide/blob/master/contents/introduction.rst)
-(SWARM-GUIDE, 2018) or [IPFS](https://github.com/ipfs/ipfs) (IPFS: the
-Distributed Web, 2018). The one critical difference between a DApp and
-an App is that instead of using APIs, which many APPs use to connect to
-a Database, a DApp has a Smart Contract to connect and interact with a
-blockchain. DApp will play a crucial role as the bridge between users
-and blockchain technology, to build a decentralized society and make
-people's life easier and better.
+A decentralized application (Dapp, dApp or DApp) is an application, which has its backend code running on a decentralized peer-to-peer network, contrasted with a conventional application where the backend code is running on centralized servers (What is a DApp?, 2017). Typically, a DApp has tokens to reward users for providing computing power or other services ("Decentralized application," n.d.). Like a conventional web application, the front end of a DApp uses the same technology such as HTML, CSS and JavaScript to render the page. The frontend code and user interfaces of a DApp can be written in any language like an app that can make calls to its backend. Furthermore, its frontend can be hosted on decentralized storage such as Swarm (SWARM-GUIDE, 2018) or IPFS (IPFS: the Distributed Web, 2018). The one critical difference between a DApp and an App is that instead of using APIs, which many APPs use to connect to a Database, a DApp has a Smart Contract to connect and interact with a blockchain. DApp will play a crucial role as the bridge between users and blockchain technology, to build a decentralized society and make people’s life easier and better.
 
 Introduction of Digital Assets
 ------------------------------
-
-With the introduction and development of the revolutionary second
-generation blockchain, smart contracts and DApp, the friction of issuing
-and managing digital assets is reduced significantly. Digital assets are
-programmable assets that exist in the form of electronic data. With
-blockchain technology, the digitization of assets can be decentralized,
-trustful, traceable, highly transparent, and free of intermediaries
-(NEO, 2016). The formation of digital assets may be different from the
-traditional assets, but the heart of any crypto digital asset is no
-different than traditional assets which are entities for capturing and
-storing value.
+With the introduction and development of the revolutionary second generation blockchain, smart contracts and DApp, the friction of issuing and managing digital assets is reduced significantly. Digital assets are programmable assets that exist in the form of electronic data. With blockchain technology, the digitization of assets can be decentralized, trustful, traceable, highly transparent, and free of intermediaries (NEO, 2016). The formation of digital assets may be different from the traditional assets, but the heart of any crypto digital asset is no different than traditional assets which are entities for capturing and storing value. 
 
 ### Categories of Digital Assets
+Generally, crypto digital assets can be classified into 6 different categories based on the difficulty of adoption of the blockchain technology.  They are cryptocurrency, digitalized traditional financial assets, digitalized fiat currencies, digitalized intangible assets, digitalized tangible assets and digitalized conventional service and products.
 
-Generally, crypto digital assets can be classified into 6 different
-categories based on the difficulty of adoption of the blockchain
-technology. They are cryptocurrency, digitalized traditional financial
-assets, digitalized fiat currencies, digitalized intangible assets,
-digitalized tangible assets and digitalized conventional service and
-products.
+Cryptocurrency is a type of digital asset issued by entrepreneurs to fund venture startup costs of a blockchain related platform. Typically, an initial coin offering (ICO) is used to issue cryptocurrency and commits to accept only that cryptocurrency as payment for future access to a digital platform. Other forms of issuing cryptocurrencies like proof of work mining and pre-mining, proof of stake mining and pre-mining etc. are also commonly used by startups. At the heart of cryptocurrency, it is a new type of asset which represents the value and rights for a promised service to be developed by utilizing blockchain technology. The ICO mechanism allows entrepreneurs to generate buyer competition for the token, which, in turn, reveals consumer value without the entrepreneurs having to know, ex ante, consumer willingness to pay. Furthermore, by revealing key aspects of consumer demand, crypto tokens may increase entrepreneurial returns beyond what can be achieved through traditional equity financing (Catalini & Gans, 2018).   
 
-Cryptocurrency is a type of digital asset issued by entrepreneurs to
-fund venture startup costs of a blockchain related platform. Typically,
-an initial coin offering (ICO) is used to issue cryptocurrency and
-commits to accept only that cryptocurrency as payment for future access
-to a digital platform. Other forms of issuing cryptocurrencies like
-proof of work mining and pre-mining, proof of stake mining and
-pre-mining etc. are also commonly used by startups. At the heart of
-cryptocurrency, it is a new type of asset which represents the value and
-rights for a promised service to be developed by utilizing blockchain
-technology. The ICO mechanism allows entrepreneurs to generate buyer
-competition for the token, which, in turn, reveals consumer value
-without the entrepreneurs having to know, ex ante, consumer willingness
-to pay. Furthermore, by revealing key aspects of consumer demand, crypto
-tokens may increase entrepreneurial returns beyond what can be achieved
-through traditional equity financing (Catalini & Gans, 2018).
+Digitalized traditional financial assets are a digital form of conventional financial assets like equities, fixed income, ETF, REITs, derivatives etc. Digitalized financial assets allow anyone to own and transfer financial assets across an open financial network without the need for a trusted third party, which will streamline the financial asset creation, exchange, clearing, settlement and governance. For example, throughout the lifecycle of an equity trade many financial intermediaries are required: stock exchanges and trading venues (NASDAQ, NYSE), broker-dealers, custody banks and the Depository Trust Company. Blockchain could further streamline the post-trade part of the trade cycle by eliminating duplicative confirmation or affirmation steps, shrinking the settlement cycle, and reducing trading risk, which in turn should lower the industry’s cost and capital needs.
 
-Digitalized traditional financial assets are a digital form of
-conventional financial assets like equities, fixed income, ETF, REITs,
-derivatives etc. Digitalized financial assets allow anyone to own and
-transfer financial assets across an open financial network without the
-need for a trusted third party, which will streamline the financial
-asset creation, exchange, clearing, settlement and governance. For
-example, throughout the lifecycle of an equity trade many financial
-intermediaries are required: stock exchanges and trading venues (NASDAQ,
-NYSE), broker-dealers, custody banks and the Depository Trust Company.
-Blockchain could further streamline the post-trade part of the trade
-cycle by eliminating duplicative confirmation or affirmation steps,
-shrinking the settlement cycle, and reducing trading risk, which in turn
-should lower the industry's cost and capital needs.
+Digitalized fiat currencies are a digital form of fiat currencies like the US dollar, the Euro, the Japanese Yen etc., which exists on a distributed ledger network; and can be owned, transferred and exchanged without the involvement of a trusted custodian like a retail bank. Several central banks have been actively researching how to use blockchain technology to issue central bank digital currency ( Brainard, 2018) (Bank of Canada, 2016). Meanwhile, other private entities like Tether, TrustToken, and Gemini etc. are providing custodian service to issue digitalized fiat currencies like USDT, TUSD, GUSD etc. With a progressing regulatory regime and the development of blockchain identification technology, digitalized fiat currencies are growing exponentially and becoming a very crucial type of fiat currency.  
 
-Digitalized fiat currencies are a digital form of fiat currencies like
-the US dollar, the Euro, the Japanese Yen etc., which exists on a
-distributed ledger network; and can be owned, transferred and exchanged
-without the involvement of a trusted custodian like a retail bank.
-Several central banks have been actively researching how to use
-blockchain technology to issue central bank digital currency ( Brainard,
-2018) (Bank of Canada, 2016). Meanwhile, other private entities like
-[Tether](https://tether.to/), [TrustToken](https://www.trusttoken.com/),
-[and Gemini](https://gemini.com/) etc. are providing custodian service
-to issue digitalized fiat currencies like USDT, TUSD, GUSD etc. With a
-progressing regulatory regime and the development of blockchain
-identification technology, digitalized fiat currencies are growing
-exponentially and becoming a very crucial type of fiat currency.
+Digitalized intangible assets are a digital form of intangible assets which are issued and managed through blockchain. Intangible assets like reward cards, royalty, copyrights, patents, trademarks, gaming points, credit scores etc. can be easily digitalized with blockchain technology. Nowadays, enforcing intellectual property is always a challenge for IP owners because of the difficulty of ownership tracking, and high cost of IP exchange and payment systems. Given the proliferation of content and easy of distribution on the web, intangible properties like software, music, images etc. are invariably used without being licensed. Blockchain has its native advantages like immutability, transparency, traceability, instant and low cost of exchange and transfer of ownership. It’s much easier to track ownership, rights and license transactions with blockchain to protect the intellectual property and give creators more control over licensing and enforce copyrights.
 
-Digitalized intangible assets are a digital form of intangible assets
-which are issued and managed through blockchain. Intangible assets like
-reward cards, royalty, copyrights, patents, trademarks, gaming points,
-credit scores etc. can be easily digitalized with blockchain technology.
-Nowadays, enforcing intellectual property is always a challenge for IP
-owners because of the difficulty of ownership tracking, and high cost of
-IP exchange and payment systems. Given the proliferation of content and
-easy of distribution on the web, intangible properties like software,
-music, images etc. are invariably used without being licensed.
-Blockchain has its native advantages like immutability, transparency,
-traceability, instant and low cost of exchange and transfer of
-ownership. It's much easier to track ownership, rights and license
-transactions with blockchain to protect the intellectual property and
-give creators more control over licensing and enforce copyrights.
+Digitalized tangible assets are a digital form of tangible assets of which the ownership and rights are digitalized, issued, distributed and managed through the blockchain. Tangible assets like real estate, commodities, lumber lands etc. can be used as underlying assets to back a digital token issued by a trusted custodian. The price of these tokens will be pegged to the underlying asset and the token can be traded, cleared and settled on the blockchain to eliminate the intermediaries like an exchange venue, a dealer and a broker etc. Also, the high divisibility of digitalized tangible assets makes it easily broken down to smaller units that can be used in exchange and transparently transfer ownership, which will increase the liquidity and efficiency of raising capital for high value assets. The popularity of stable-coins like petrol coin, gold coin etc. prove the huge potential growth of digitalized tangible assets. 
 
-Digitalized tangible assets are a digital form of tangible assets of
-which the ownership and rights are digitalized, issued, distributed and
-managed through the blockchain. Tangible assets like real estate,
-commodities, lumber lands etc. can be used as underlying assets to back
-a digital token issued by a trusted custodian. The price of these tokens
-will be pegged to the underlying asset and the token can be traded,
-cleared and settled on the blockchain to eliminate the intermediaries
-like an exchange venue, a dealer and a broker etc. Also, the high
-divisibility of digitalized tangible assets makes it easily broken down
-to smaller units that can be used in exchange and transparently transfer
-ownership, which will increase the liquidity and efficiency of raising
-capital for high value assets. The popularity of stable-coins like
-petrol coin, gold coin etc. prove the huge potential growth of
-digitalized tangible assets.
-
-Digitalized conventional service and products are a digital form of
-service and products which are issued by companies or individuals on the
-blockchain to represent their products or service. Once the products and
-service are digitalized, it's very easy to trade and settle payment
-instantly on blockchain to significantly reduce the transaction cost and
-trade settlement cycle of the point of sale. Also, the traceability and
-transparency of the blockchain can help to solve the counterfeit product
-issues. More important, the high accessibility of the blockchain will
-help service and product owners reach out to a much broader population
-and customers to expand their market.
+Digitalized conventional service and products are a digital form of service and products which are issued by companies or individuals on the blockchain to represent their products or service. Once the products and service are digitalized, it’s very easy to trade and settle payment instantly on blockchain to significantly reduce the transaction cost and trade settlement cycle of the point of sale.  Also, the traceability and transparency of the blockchain can help to solve the counterfeit product issues. More important, the high accessibility of the blockchain will help service and product owners reach out to a much broader population and customers to expand their market. 
 
 ### Digital Asset is the Future of Value Storing Medium 
+We believe blockchain’s transparency, accessibility, traceability, divisibility, instant payment, low cost, security, reliability and decentralization architect make it a particularly good choice for reshaping conventional business such as financial service, retailing, and supply chain. 
 
-We believe blockchain's transparency, accessibility, traceability,
-divisibility, instant payment, low cost, security, reliability and
-decentralization architect make it a particularly good choice for
-reshaping conventional business such as financial service, retailing,
-and supply chain.
+Transactions that happen on blockchain can be easily monitored and traced through an open network, this level of transparency and traceability between participants will revolutionize the manufacture and retailing supply chain. High accessibility is another innovation of blockchain, which makes it a perfect technology to promote the financial inclusion and democratization as well as a borderless society. Digital assets are a programmable asset in the form of electronic data, which makes it highly divisible and instantly transferrable with low settlement costs. This will revolutionize financial services in value exchanges, clearance and settlement; capital raising and allocation; and payment systems, etc. With its distributed network architectural design, it solves the single point of failure problem and significantly increases the network security level and reliability. 
 
-Transactions that happen on blockchain can be easily monitored and
-traced through an open network, this level of transparency and
-traceability between participants will revolutionize the manufacture and
-retailing supply chain. High accessibility is another innovation of
-blockchain, which makes it a perfect technology to promote the financial
-inclusion and democratization as well as a borderless society. Digital
-assets are a programmable asset in the form of electronic data, which
-makes it highly divisible and instantly transferrable with low
-settlement costs. This will revolutionize financial services in value
-exchanges, clearance and settlement; capital raising and allocation; and
-payment systems, etc. With its distributed network architectural design,
-it solves the single point of failure problem and significantly
-increases the network security level and reliability.
+Digital assets are a cornerstone of the future digital and intelligent economy. With the development of the Intelligence revolution with technologies like artificial intelligence, machine learning, and the internet of things, the blockchain will play a critical role as a value exchange channel without any human involvement. Digitalized assets are the secret key to streamline, automate and speed up goods, services and value trade and settlement process. However, In the very early stages of blockchain development, there have been many challenges waiting for people to solve such as network scalability, a confusing and complicated user interface, lack of legal status, poor social awareness and recognition, and extreme price volatility. These challenges eventually will be solved through technology development, capital investment, a mature ecosystem, education, a strong regulatory regime, and broad adoption and awareness. 
 
-Digital assets are a cornerstone of the future digital and intelligent
-economy. With the development of the Intelligence revolution with
-technologies like artificial intelligence, machine learning, and the
-internet of things, the blockchain will play a critical role as a value
-exchange channel without any human involvement. Digitalized assets are
-the secret key to streamline, automate and speed up goods, services and
-value trade and settlement process. However, In the very early stages of
-blockchain development, there have been many challenges waiting for
-people to solve such as network scalability, a confusing and complicated
-user interface, lack of legal status, poor social awareness and
-recognition, and extreme price volatility. These challenges eventually
-will be solved through technology development, capital investment, a
-mature ecosystem, education, a strong regulatory regime, and broad
-adoption and awareness.
-
-The popularity of the blockchain and Dapp development triggers a new
-wave of financial revolution, like the surging of cryptocurrencies, the
-initial coin offering (ICO) mania and the evolvement of token economy.
-Crypto digital assets are now becoming an emerging new type of assets
-and are growing exponentially. There are thousands of crypto digital
-assets (CoinMarketCap, 2018) issued and managed by utilizing blockchain
-technology, and more are being added every day. Meanwhile, digital
-assets capital market is immature and some people argues that If a
-successful central bank digital currency were to become widely used, it
-could become a substitute for retail banking deposits. This could
-restrict banks' ability to make loans for productive economic activities
-and have broader macroeconomic consequences ( Brainard, 2018).
-Therefore, the need to develop a next generation decentralized lending
-platform to facilitate digital asset utilization and allocation is
-compounding. This higher level of efficiency will increase liquidity in
-the market, decrease counterparty risk, and optimize capital utilization
-(Schneider, et al., 2016).
+The popularity of the blockchain and Dapp development triggers a new wave of financial revolution, like the surging of cryptocurrencies, the initial coin offering (ICO) mania and the evolvement of token economy. Crypto digital assets are now becoming an emerging new type of assets and are growing exponentially. There are thousands of crypto digital assets (CoinMarketCap, 2018) issued and managed by utilizing blockchain technology, and more are being added every day. Meanwhile, digital assets capital market is immature and some people argues that If a successful central bank digital currency were to become widely used, it could become a substitute for retail banking deposits. This could restrict banks’ ability to make loans for productive economic activities and have broader macroeconomic consequences ( Brainard, 2018). Therefore, the need to develop a next generation decentralized lending platform to facilitate digital asset utilization and allocation is compounding. This higher level of efficiency will increase liquidity in the market, decrease counterparty risk, and optimize capital utilization (Schneider, et al., 2016). 
 
 DeFiner Lending 
 ================
@@ -724,112 +277,28 @@ DeFiner Business Ecosystem
 
 ### DeFiner Community
 
-The DeFiner community includes borrowers, lenders and FIN token holders
-all interacting through the DeFiner platform. Lenders provide assets for
-lending, they give up the opportunity cost of their financial assets and
-give borrowers the access to crypto assets. Borrowers use the borrowed
-assets to fund their projects and get return in reward, and they
-contribute the premium to the platform. The DeFiner platform facilitates
-the loan negation process to reach loan agreements, writes and deploys
-the loan smart contract on the blockchain. FIN token holders provide
-capital to support the development of the platform. Also, they will be
-the marketers and crucial part of the DeFiner community to help promote
-the platform. The blockchain provides the service as the digital
-infrastructure of trust to ensure the integrity of transactions and
-immutability for all involved parties. For more details, please refer to
-Section 5 DeFiner Token Economics.
+The DeFiner community includes borrowers, lenders and FIN token holders all interacting through the DeFiner platform. Lenders provide assets for lending. They give up the opportunity cost of their financial assets and give borrowers the access to crypto assets. Borrowers use the borrowed assets to fund their projects and get return in reward and contribute the premium to the platform. The DeFiner platform facilitates the loan negation process to reach loan agreements, writes and deploys the loan smart contract on the blockchain. FIN token holders provide capital to support the development of the platform. They also will be the marketers and crucial parts of the DeFiner community to help promote the DeFiner platform. The blockchain provides the service as the digital infrastructure of trust to ensure the integrity of transactions and immutability for all involved parties. For more details, please refer to Section 5 DeFiner Token Economics. 
 
 ### Digital Assets
-
-Digital assets are the "meat and potatoes" for the DeFiner community.
-There are many blockchain startups working on the asset digitalization.
-Once the assets become digitalized, users can own, trade, transfer,
-borrow and lend their digital assets in a secure, instant and low-cost
-method without relying on any 3^rd^ party. The DeFiner community
-provides an autonomous borrowing and lending solutions for digital
-assets. This will speed up the adoption and revolution of digital
-assets. Meanwhile, with the development of digital assets, the DeFiner
-platform will provide a broader spectrum of services and make the
-platform much more valuable and accessible for its users.
+Digital assets are the “meat and potatoes” for the DeFiner community. There are many blockchain startups working on the asset digitalization. Once the assets become digitalized, users can own, trade, transfer, borrow and lend their digital assets in a secure, instant and low-cost method without relying on any third party.  The DeFiner community provides an autonomous borrowing and lending solutions for digital assets, which will speed up digital assets adoption and revolution. Meanwhile, with the development of digital assets, the DeFiner platform will provide a broader spectrum of services and make the platform much more valuable and accessible for all users.
 
 ### Blockchain Digital Identity Providers
-
-Blockchain digital identity providers present a decentralized and
-autonomous approach to identity management and regulatory compliance,
-which allows digital asset lenders to issue compliant loans globally on
-blockchain and without forcing borrowers to expose personal information.
-This will lead to a secure and transparent digital identity management
-system with better privacy protection and global accessibility, as well
-as reduce the risk of identity theft significantly. Moreover,
-decentralized identity management eliminates the redundant identity
-compliance checks in multiple systems, lower costs and creates a
-seamless customer experiences. The DeFiner community needs digital
-identity services to verify the identity of individuals. Identity
-verification provides more reliable regulatory compliance like Know Your
-Customer (KYC), Anti Money Laundering (AML) and data privacy rules etc.
-At the same time the DeFiner community will provide feedback data to
-decentralized identity management providers.
+Blockchain digital identity providers present a decentralized and autonomous approach to identity management and regulatory compliance, which allows digital asset lenders to issue compliant loans globally on blockchain without forcing borrowers to expose personal information. This will lead to a secure and transparent digital identity management system with better privacy protection and global accessibility, as well as reduce the risk of identity theft significantly. Moreover, decentralized identity management eliminates the redundant identity compliance checks in multiple systems, lower costs and creates a seamless customer experiences. The DeFiner community needs digital identity services to verify the identity of individuals. Identity verification provides more reliable regulatory compliance like Know Your Customer (KYC), Anti Money Laundering (AML) and data privacy rules etc. At the same time the DeFiner community will provide feedback data to decentralized identity management providers. 
 
 ### Blockchain Credit Score Providers
 
-Blockchain credit score providers present a decentralized and autonomous
-approach to credit risk assessment, which allows digital asset lenders
-to better understand the counterparty risks. This will help solve the
-information asymmetry problems in decentralized lending, lower
-transaction cost and improve user experience at every layer of the
-credit issuance process. More importantly, a decentralized credit
-solution will strengthen user data privacy and security as well as
-increase global accessibility to credit scores. The DeFiner community
-consumes the credit core service for risk assessment to ensure the
-borrowers get the appropriate interest rate and the optimal loan to
-collateral ratio by better understanding a borrowers' credibility. At
-the same time, loan history and transactions produced by the DeFiner
-community will provide feedback to the decentralized credit score
-providers as their credit score data input.
+Blockchain credit score providers present a decentralized and autonomous approach to credit risk assessment, which allows digital asset lenders to better understand the counterparty risks. This will help solve the information asymmetry problems in decentralized lending, reduce transaction cost and improve user experience at every layer of the credit issuance process. More importantly, a decentralized credit solution will strengthen user data privacy and security as well as increasing global accessibility to credit scores. The DeFiner community consumes the credit core service for risk assessment to ensure the borrowers get the appropriate interest rate and the optimal loan to collateral ratio by better understanding a borrowers’ credibility. At the same time, loan history and transactions generated by the DeFiner community will provide feedback to the decentralized credit score providers as their credit score data input.    
 
 ### DApp Interface
-
-A DApp interface is a gateway designed for users to interact with
-decentralized applications that run on blockchain. It provides a user
-interface to hold digital assets, manage identities and sign blockchain
-transactions. DApp interfaces include digital asset wallets, web 3.0
-browsers, centralized and decentralized digital asset exchanges, digital
-assets casinos, etc. Lenders and borrowers can use any DApp interface to
-process and complete transactions on the DeFiner platform to serve their
-needs for accessing the digital assets lending marketplace. Meanwhile,
-the DeFiner community will increase the usability of the DApp interface
-and provide value added financial services.
+A DApp interface is a gateway designed for users to interact with decentralized applications that run on blockchain. It provides a user interface to hold digital assets, manage identities and sign blockchain transactions. DApp interfaces include digital asset wallets, web 3.0 browsers, centralized and decentralized digital asset exchanges, digital assets casinos etc. Lenders and borrowers can use any DApp interface to process and complete transactions on the DeFiner platform to serve their needs for accessing the digital assets lending marketplace. Meanwhile, the DeFiner community will increase the usability of the DApp interface and provide value added financial services. 
 
 ### Crypto Digital Insurance Marketplace
 
-The crypto digital insurance marketplace is formed by digital insurance
-providers to buy and sell insurance products in a decentralized and
-autonomous approach, which allows lenders to mitigate the counterparty
-risks. Decentralized insurance marketplace will provide the digital
-assets insurance products in an open, transparent and low-cost
-marketplace. The DeFiner community can purchase digital insurance to
-mitigate loan default risks in a very convenient and seamless manner.
-Meanwhile, loans generated through the DeFiner community can be used to
-create insurance products sold on insurance marketplaces. Also,
-insurance brokers can be financed through the DeFiner community to
-support their favored insurance products.
+The crypto digital insurance marketplace is formed by digital insurance providers to buy and sell insurance products in a decentralized and autonomous approach, which allows lenders to mitigate the counterparty risks. Decentralized insurance marketplace will provide the digital assets insurance products in an open, transparent and low-cost marketplace. The DeFiner community can purchase digital insurance to mitigate loan default risks in a very convenient and seamless manner. Meanwhile, loans generated through the DeFiner community can be used to create insurance products sold on insurance marketplaces. DeFiner community can also finance insurance brokers to support their favored insurance products.   
 
 ### Crypto Digital Secondary Loan Marketplace
 
-The secondary loan marketplace for digital assets is formed by lending
-communities like the DeFiner community, and digital asset investors such
-those who manage digital pension funds, digital insurance and digital
-hedge funds. Loans produced by the various lending platforms and
-communities need to be standardized. In this way, newly originated loans
-can be packaged into digital asset backed securities (DABS) and resold
-on the secondary loan market to fixed income investors. This will
-increase the liquidity of the digital loan market and enable the
-servicing of long term and high value loans like mortgage, auto loans
-and student loans. The DeFiner community will be the loan originators
-for the secondary loan marketplace to continuously provide the
-individual loans for resell and loan aggregating. At the same time, the
-secondary loan market will enrich the loan service portfolio and
-increase the loan funding pool and liquidity for the DeFiner community.
+The secondary loan marketplace for digital assets is formed by lending communities like the DeFiner and digital asset investors such as those who manage digital pension funds, digital insurance and digital hedge funds. Loans produced by the various lending platforms and communities need to be standardized. In this way, newly originated loans can be packaged into digital asset backed securities (DABS) and resold on the secondary loan market to fixed income investors. This will increase the liquidity of the digital loan market and enable serving the long term and high value loans like mortgage, auto loans and student loans. The DeFiner community will be the loan originators for the secondary loan marketplace to continuously provide the individual loans for resell and loan aggregating. At the same time, the secondary loan market will enrich the loan service portfolio and increase the loan funding pool and liquidity for the DeFiner community. 
 
 Introduction of the DeFiner Platform
 ------------------------------------
@@ -839,91 +308,24 @@ Introduction of the DeFiner Platform
 *Figure. 3.* The DeFiner Dapp architecture.
 
 ### Off-Chain Loan Agreement Matching
+The DeFiner platform provides a pre-agreement service to help users to gather information, facilitate communication, find counter parties, negotiate and reach loan agreements. This is referred as Layer 2 “Off-Chain Loan Agreement Matching” The priority for layer 2 is to ensure the effectiveness of communication and match loan supply and demand. Therefore, Layer 2 will run on a centralized server at the beginning to provide a traditional web based service and keep a low cost before reaching loan agreement. With the development of the blockchain technology, layer 2 will be moved to more decentralized network without sacrificing service level and low cost.  
 
-The DeFiner platform provides a pre-agreement service to help users to
-gather information, facilitate communication, find counter parties,
-negotiate and reach a loan agreement. This is referred as Layer 2
-"Off-Chain Loan Agreement Matching" The priority for layer 2 is to
-ensure the effectiveness of communication and match loan supply and
-demand. Therefore, Layer 2, at beginning, will run on a centralized
-server to provide a traditional web based service and keep a low cost of
-before reaching loan agreement. With the development of the blockchain
-technology, layer 2 will be moved to more decentralized network without
-sacrificing service level and low cost.
+Layer 2 has a modular design and is standardized to easily integrate with other entities like decentralized exchanges, forum, communities etc. In order to provide a liquid loan marketplace and a secondary loan marketplace in the future, it is necessary to have a public platform where all the digital loan providers can broadcast loan requests and offers. Also, building and operating a loan marketplace is costly and broadcasting loans can help solve this issue by allowing anyone to act as a loan market place and keep loan records, without building and maintaining the full function of a trust settlement layer. Other entities can build their customized layer 2 based on DeFiner’s Layer 2 modular and standardized platform, easily plugging into the DeFiner platform to integrate with their own platform. In this way, an entity can very easily create its own liquidity pools and provided value added service for its platform.   
 
-Layer 2 is designed modularly and standardized to make it easy to
-integrate with other entities like decentralized exchanges, forum,
-communities etc. In order to provide a liquid loan marketplace, and a
-secondary loan marketplace in the future, there is a need to have a
-public platform where all the digital loan providers can broadcast loan
-requests and offers. Also, building and operating a loan marketplace is
-costly and broadcasting loans can help solve this issue by allowing
-anyone to act as a loan market place and record keep loans, without
-building and maintaining the full function of Layer 2 and trust
-settlement layers. Other entities can build their customized layer 2
-based on DeFiner's Layer 2 modular and standardized platform, easily
-plugging into the DeFiner platform to integrate with their own platform.
-In this way, an entity can very easily create their own liquidity pools
-and provided value added service for their platform.
-
-Lenders and borrowers may post loan requests and offers that are managed
-in Layer 2 of the DeFiner platform and eventually executed and
-implemented on DeFiner Layer 1 as loan agreements. Layer 2 merely
-facilitates interaction between market participants by hosting and
-propagating a loan offers and counter offers and associated messages.
-Therefore, Layer 2 can process information and provide communication
-service for all digital assets based on different blockchain. Layer 2
-does not execute loan agreement on behalf of market participants as this
-would require market participants to trust the Layer.
+Lenders and borrowers may post loan requests and offers that are managed in Layer 2 of the DeFiner platform and eventually executed and implemented on DeFiner Layer 1 as loan agreements. Layer 2 merely facilitates interaction between market participants by hosting and propagating loan offers, counter offers and associated messages. Therefore, Layer 2 can process information and provide communication service for all digital assets based on different blockchain.  Layer 2 does not execute loan agreement on behalf of market participants and therefore this would not require market participants to trust this Layer.
 
 ### On-Chain Loan Agreement Settlement 
+All the reached loan agreement will be translated to smart contract, deployed and implemented on blockchain. This is referred as Layer 1 “On-Chain Loan Agreement Settlement”. Layer 1 is the trust layer to ensure the loan contract is written and executed on the decentralized public ledger network correctly. The priority of Layer 1 is trust. The foundation of the Layer 1 is a Decentralized Trust Virtual Machine (DTVM) ,which is a loan smart contract generator and will create and deploy loan smart contracts on the blockchain after getting input from matched off chain loan agreements on Layer 2.  
 
-All the reached loan agreement will be translated to smart contract,
-deployed and implemented on blockchain. This is referred as Layer 1
-"On-Chain Loan Agreement Settlement". Layer 1 is the trust layer to
-ensure the loan contract is written and executed on the decentralized
-public ledger network correctly. The priority of Layer 1 is trust. The
-foundation of the Layer 1 is a Decentralized Trust Virtual Machine
-(DTVM) which is a loan smart contract generator, which will create and
-deploy loan smart contracts on the blockchain, after getting input from
-matched off chain loan agreements on Layer 2.
+There are many DTVMs within Layer 1. One DTVM is designed to generate smart contracts on one blockchain. The first DTVM is built on top of Ethereum blockchain, as Ethereum has an established decentralized smart contract platform and ecosystem as well as high market capital. In order to provide cross chain lending service for full spectrum of digital assets, the DeFiner platform will also build DTVMs on other blockchain like Bitcoin, EOS, Stellar, Hyper ledger etc.   
 
-Within Layer 1, there are many DTVMs, each designed to generate
-contracts for different blockchain. The first DTVM is built on top of
-Ethereum blockchain, as Ethereum has an established decentralized smart
-contract platform and ecosystem as well as high market capital. In order
-to provide cross chain lending service for full spectrum of digital
-assets, the DeFiner platform will also build DTVMs on other blockchain
-like Bitcoin, EOS, Stellar, Hyper ledger etc.
-
-The DeFiner platform offers a local HTTP proxy API that Apps or command
-line tools can use to interact with DeFiner Layer 1 smart contract
-creator. Some modules
-like [messaging](https://github.com/ethersphere/swarm-guide/blob/master/contents/PSS) are
-only available through RPC-JSON API. The foundation servers are offering
-public gateways, which serve to easily demonstrate functionality and
-allow free access so that people can write loan agreement smart contract
-without even running their own smart contract generator.
+The DeFiner platform offers a local HTTP proxy API that Apps or command line tools can use to interact with DeFiner Layer 1 smart contract creator. Some modules like messaging are only available through RPC-JSON API. The foundation servers are offering public gateways, which serve to easily demonstrate functionality and allow free access so that people can write loan agreement smart contract without even running their own smart contract generator.
 
 ### General Loan Process
-
 ![Figure 4](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%204.%20Lending%20General%20Process.jpg?raw=true "Figure 4")
-
 *Figure. 4.* The DeFiner lending platform general loan creating process.
 
-Lenders and borrowers will submit their lending or borrowing proposal on
-our Layer 1 platform. Based on the available information, lenders and
-borrowers will be free to offer and counter offer, that is negotiate
-until the point they reach an agreement. Once an agreement is reached,
-the loan contract will be submitted to DTVM and deployed on the
-blockchain. Borrowers need to deposit the digital collateral on the
-blockchain through the DTVM, and lenders deposit lending assets or
-principal through the DTVM to the blockchain. Once these two criteria
-are met, the DTVM will execute the contract based on the loan agreement.
-Upon paying back the principal and premium by the borrowers to the
-lenders, the DTVM will release collateral back to the borrowers and
-close the contract. If there are any loan defaults that happen, the DTVM
-will release the collateral back to lenders and close the contract.
+Lenders and borrowers will submit their lending or borrowing proposal to our Layer 2 platform. Based on the available information, lenders and borrowers will be free to offer and counter offer. Once an agreement is reached, the loan contract will be submitted to DTVM and deployed on the blockchain. Through DTVM to the blockchain, borrowers need to deposit the digital collateral and lenders deposit lending assets or principal. Once these two criteria are met, the DTVM will execute the contract based on the loan agreement.  Upon paying back the principal and premium by the borrowers to the lenders, the DTVM will release collateral back to the borrowers and close the contract. If loan defaults happen, DTVM will release the collateral to lenders and close the contract.
 
 Phases of Product Development
 -----------------------------
@@ -931,214 +333,60 @@ Phases of Product Development
 ![Figure 5](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image5.jpg?raw=true "Figure 5")
 
 *Figure. 5.* The development phases of DeFiner lending platform.
-
-Generally, we categorize our product service portfolio being made
-available in 3 different phases. Phase 1 provides for servicing of term
-loans with a fixed, personal interest rate; Phase 2 will service demand
-loans with a floating, standard interest rate; Phase 3 will provide for
-term loans with a floating or fixed standard interest rate.
+Generally, we categorize our product service portfolio being made available in 3 different phases. Phase 1 provides for servicing of term loans with a fixed, personal interest rate; Phase 2 will service demand loans with a floating, standard interest rate; Phase 3 will provide for term loans with a floating or fixed standard interest rate. 
 
 ### Term Loan with a Fixed Personal Interest Rate
+Phase 1 focuses on providing a solution for term loans with a fixed personal interest rate.  This is a type of loan for a set loan amount that has a specified repayment schedule, and a fixed interest rate (Term Loan, 2018). Personal interest rate means lenders and borrowers will decide the loan interest rate as part of a customized or personalized loan agreement.  In this way, it meets the different needs of different types of borrowers and lenders. This is critical in the early stage of the market, as supply and demand are scarce and it’s difficult to establish a standard market rate. 
 
-Phase 1 focuses on providing a solution for term loans with a fixed
-personal interest rate. This is a type of loan for a set loan amount
-that has a specified repayment schedule, and a fixed interest rate.
-\[13\] Personal interest rate means lenders and borrowers will decide
-the loan interest rate as part of a customized or personalized loan
-agreement. In this way, it meets the different needs of different types
-of borrowers and lenders. This is critical in the early stages of the
-market, when supply and demand are scarce and it's difficult to
-establish a standard market rate.
-
-Term loans with fixed personal interest rates are suitable for loans
-with a loan term ranging from one month to one year, and a loan amount
-roughly ranging from \$1, 000 USD to \$10,000 USD. Compared with
-traditional loan products, this type of loan better serves peer to peer
-lending.
+Term loans with fixed personal interest rates are suitable for loans with a loan term ranging from one month to one year, and a loan amount roughly ranging from $1, 000 USD to $10,000 USD. Compared with traditional loan products, this type of loan better serves peer to peer lending. 
 
 ### Demand Loan with a Floating Standard Interest Rate
+Phase 2 focuses on providing a solution for demand loans with a floating standard interest rate. This is a type of loan for a specific amount without a specified repayment schedule and a floating interest rate. Standard interest rate means the interest rate is a market driven rate which borrowers and lenders must accept the rate. 
 
-Phase 2 focuses on providing a solution for demand loans with a floating
-standard interest rate. This is a type of loan for a specific amount
-without a specified repayment schedule and a floating interest rate.
-Standard interest rate means the interest rate is a market driven rate
-borrowers and lenders must accept the rate.
-
-Demand loans with a floating standard interest rate is suitable for loan
-term period for as short as 1 day and as long as 1 year, and the loan
-amount will range from very small amounts like \$100 USD to very large
-amount like millions of dollars. Compared with traditional loan
-products, it is functionality like margin loans, credit card loans,
-saving account deposits, money market accounts, and popular Fintech
-products like Yu'er Bao.
+Demand loans with a floating standard interest rate is suitable for loan term period for as short as 1 day and as long as 1 year, and the loan amount will range from very small amounts like $100 USD to very large amount like millions of dollars. Compared with traditional loan products, it is functionality like margin loans, credit card loans, saving account deposits, money market accounts, and popular Fintech products like Yu’er Bao. 
 
 ### Term Loan with a Floating or Fixed Standard Interest Rate
 
-Phase 3 focuses on providing a solution for term loans with a floating
-or fixed standard interest rate. These are loans for a specific loan
-amount that has a detailed repayment schedule, and a floating or fixed
-standard interest rate. Standard interest rate means the interest rate
-is a market driven rate and borrowers and lenders have to accept the
-rate.
+Phase 3 focuses on providing a solution for term loans with a floating or fixed standard interest rate. These are loans for a specific loan amount that has a detailed repayment schedule, and a floating or fixed standard interest rate. Standard interest rate means the interest rate is a market driven rate and borrowers and lenders have to accept the rate.
 
-Term loans with a floating or fixed standard interest rate are suitable
-for loan periods ranging from 1 year to 30 years and loan amounts
-roughly ranging from \$5000 USD to millions of dollars. Compared with
-traditional loan products, these functionalities equate to auto loans,
-student loans, mortgages, small business loans, commercial loans, and
-SWAPs etc.
+Term loans with a floating or fixed standard interest rate are suitable for loan periods ranging from 1 year to 30 years and loan amounts roughly ranging from $5000 USD to millions of dollars. Compared with traditional loan products, these functionalities equate to auto loans, student loans, mortgages, small business loans, commercial loans, and SWAPs etc.
 
 Applications
 ============
 
-While the DeFiner platform is foundationally a lending platform, it
-serves as the bedrock for a much broader financial ecosystem that allows
-users to execute a bigger investment strategy and financial planning.
-This includes leverage buying, short selling, hedging and portfolio
-diversification. In addition, the platform acts a debit marketplace
-where users can easily borrow digital assets to facilitate their
-financial needs. And of course, the DeFiner platforms provides a passive
-income for user through lending their digital assets.
+While the DeFiner platform is foundationally a lending platform, it serves as the bedrock for a much broader financial ecosystem that allows users to execute a bigger investment strategy and financial planning. This includes leverage buying, short selling, hedging and portfolio diversification. In addition, the platform acts as a debit marketplace where users can easily borrow digital assets to facilitate their financial needs, and of course, the DeFiner platforms provides a passive income for user through lending their digital assets. 
 
 Margin Trading Enabler
 ----------------------
+Through the DeFiner lending marketplace, individuals, crypto currencies exchanges especially decentralized exchanges can carry out margin trading. DeFiner enables traders to do leverage margin buying and short selling.  Currently, margin trading is unavailable in any decentralized crypto exchange platforms. Decentralized exchanges are perfect complement to our DeFiner decentralized lending platform.  
 
-Through the DeFiner lending marketplace, individuals, crypto currencies
-exchanges especially decentralized exchanges can carry out margin
-trading. DeFiner enables traders to do leverage margin buying and short
-selling. Currently, margin trading is unavailable in any decentralized
-crypto exchange platforms. Decentralized exchanges are perfect
-complement to our DeFiner decentralized lending platform.
+A decentralized exchange (DEX) is an important progression from the ecosystem of centralized exchanges for a few key reasons: decentralized exchanges can provide stronger security guarantees to end users since there is no longer a central party which can be hacked, run away with customer funds or be subjected to government regulations (Warren & Bandeali, 2017). More importantly, it avoids the power centralization and abuse and demonstrates the value of blockchain which is to build a more democratized and stable society through decentralization. We believe DEX is the future of the crypto-digital financial system. For decentralized exchanges to compete with the traditional exchanges, DEX must have margin trading functionality.  The DeFiner platform is the funding vehicle that enables margin trading on DEX and allows it to compete with the traditional, centralized exchanges. 
 
-A decentralized exchange (DEX) is an important progression from the
-ecosystem of centralized exchanges for a few key reasons: decentralized
-exchanges can provide stronger security guarantees to end users since
-there is no longer a central party which can be hacked, run away with
-customer funds or be subjected to government regulations.\[2\] More
-importantly, it avoids the power centralization and abuse and
-demonstrates the value of blockchain which is to build a more
-democratized and stable society through decentralization. We believe DEX
-is the future of the crypto-digital financial system. For decentralized
-exchanges to compete with the traditional exchanges, DEX must have
-margin trading functionality. The DeFiner platform is the funding
-vehicle that enables margin trading on DEX and allows it to compete with
-the traditional, centralized exchanges.
+Trading on margin enables users to leverage assets you already own to purchase additional assets, sell assets short, or access a line of credit. Margin trading is a crucial functionality for traditional financial market to increase the liquidity, reduce volatility and improve price efficiency of assets (Seguin, 1990) (Chang, Luo, & Ren, 2014). Evidence suggests that margin eligibility increases the flow of information and enhances trading depth, decrease volatility and noise. Furthermore, study shows that margin eligibility is valuable: increases in value of 2% occur upon the announcement of eligibility (Seguin, 1990). We believe margin trading will play an equally critical role in crypto-digital financial system.
 
-Trading on margin enables users to leverage assets you already own to
-purchase additional assets, sell assets short, or access a line of
-credit. Margin trading is such a crucial functionality for traditional
-financial market to increase the liquidity, reduce volatility and
-improve price efficiency of assets (Seguin, 1990) (Chang, Luo, & Ren,
-2014). Evidence suggests that margin eligibility increases the flow of
-information and enhances trading depth, decrease volatility and noise.
-Further, study shows that margin eligibility is valuable: increases in
-value of 2% occur upon the announcement of eligibility (Seguin, 1990).
-We believe, margin trading will play the same critical role for
-crypto-digital financial system.
+Margin buying in the traditional financial system refers to the buying of securities with cash borrowed from a broker, using the bought securities as collateral (Margin (finance), 2018). In the crypto digital finance world, instead of borrowing from a third-party broker, people borrow directly from whoever owns the asset(s), without relying on the trusted 3rd party. The DeFiner lending platform is not the 3rd party but acts as a facilitator to bridge the demand between lenders and borrowers. This will significantly reduce the cost of margin trading and make it more reliable. In addition, a transaction from traditional margin trading usually take two business days for settlement, whereas via blockchain, this will take minutes or seconds to process the transaction and complete the settlement clearance. 
 
-Margin buying in the traditional financial system refers to the buying
-of securities with cash borrowed from a broker, using the bought
-securities as collateral (Margin (finance), 2018). In the crypto digital
-finance world, instead of borrowing from a third-party broker, people
-borrow directly from whoever owns the asset(s), without relying on the
-trusted 3rd party anymore. The DeFiner lending platform is not the 3rd
-party but acts as a facilitator to bridge the demand between lenders and
-borrowers. This will significantly reduce the cost of margin trading and
-make it more reliable. In addition, where a transaction from traditional
-margin trading usually take two business days for settlement, via the
-blockchain, this will take minutes or seconds to process the transaction
-and complete the settlement clearance.
-
-Short selling in the traditional financial system refers to the selling
-of securities that the trader does not own, borrowing them from a
-broker, and using the cash as collateral (Margin (finance), 2018). Short
-selling is a sophisticated strategy whereby an investor seeks to profit
-from a declining share price. Studies reveal that intensified
-short-selling activities are associated with improved price efficiency.
-Short-sellers trade to eliminate overpricing by selling stocks with
-higher contemporaneous returns following a downward trend, and their
-trades predict future returns (Chang, Luo, & Ren, 2014). However, there
-is no such prevailing decentralized solution available to let users
-easily deploy their short selling strategy. In the down trend of the
-market, investors do not have such option to hedge their systematic
-risks by short selling. The DeFiner platform is aiming to provide such
-solutions for users with their digital assets. Besides leverage buying
-and short selling, margin trading will also help people to take
-advantage of trading opportunities, diversify portfolio and "Carry
-trades" (Margin Trading: The Advantages , 2018).
+Short selling in the traditional financial system refers to the selling of securities that the trader does not own, borrowing them from a broker, and using the cash as collateral (Margin (finance), 2018).   Short selling is a sophisticated strategy whereby an investor seeks to profit from a declining share price. Studies reveal that intensified short-selling activities are associated with improved price efficiency. Short-sellers trade to eliminate overpricing by selling stocks with higher contemporaneous returns following a downward trend, and their trades predict future returns (Chang, Luo, & Ren, 2014). However, there is no such prevailing decentralized solution available to let users easily deploy their short selling strategy. In the down trend of the market, investors do not have such option to hedge their systematic risks by short selling. The DeFiner platform is aiming to provide such solutions for users with their digital assets. Besides leverage buying and short selling, margin trading will also help people to take advantage of trading opportunities, diversify portfolio and “Carry trades” (Margin Trading: The Advantages , 2018).
 
 Digital Assets Debit Marketplace to Finance 
 --------------------------------------------
+With the DeFiner lending marketplace, cryptocurrency miners, cryptocurrency capital, and individuals can use their digital assets as collateral to finance their favorite projects. 
 
-With the DeFiner lending marketplace, cryptocurrency miners,
-cryptocurrency capital, and individuals can use their digital assets as
-collateral to finance their favorite projects.
+Miners must pay electric and maintenance expenses by mining cryptocurrencies. In many cases during a down trend in the market, they are somewhat forced to sell their mined digital assets to cover their expenses.  Now with the DeFiner lending platform, miners can use their digital assets as collateral to finance and pay their expenses, without liquidating their crypto digital assets.  
 
-Miners must pay electric and maintenance expenses by mining
-cryptocurrencies. In many cases during a down trend in the market, they
-are somewhat forced to sell their mined digital assets to cover their
-expenses. Now with the DeFiner lending platform, miners can use their
-digital assets as collateral to finance and pay their expenses, without
-liquidating their crypto digital assets.
+Blockchain startups raise funds in the medium of crypto digital assets like Bitcoin and Ethereum. However, nowadays, in many situations, they need to cover their development expenses in terms of fiat currency. In some bear market conditions, they are forced to liquidate their digital assets at a lower than intrinsic value price. Moreover, this worsens the bear market condition and enforces the downturn, and causes panic in the market. With the DeFiner lending platform, blockchain startups can use their digital assets as collateral to finance and cover their expenses, without being forced to liquidate their crypto digital assets in a bear market. 
 
-Blockchain startups raise funds in the medium of crypto digital assets
-like Bitcoin and Ethereum. However, nowadays, in many situations, they
-need to cover their development expenses in terms of fiat currency. In
-some bear market conditions, they are forced to liquidate their digital
-assets at a lower than intrinsic value price. Moreover, this worsens the
-bear market condition and enforces the downturn, and causes panic in the
-market. With the DeFiner lending platform, blockchain startups can use
-their digital assets as collateral to finance and cover their expenses,
-without being forced to liquidate their crypto digital assets in a bear
-market.
-
-More importantly in the long term, when traditional financial assets
-like equities, fixed income, real estate, commodities, etc. are being
-digitalized, the DeFiner lending platform will play a crucial role as
-the credit and debt market in an automated, self-governed fashion
-without any trusted 3^rd^ parties. By that time, the DeFiner platform
-will provide auto loans, mortgages, money market accounts, fixed income
-investments, credit cards, and a full spectrum debit and credit related
-products and services.
+More importantly in the long term, when traditional financial assets like equities, fixed income, real estate, commodities, etc. are being digitalized, the DeFiner lending platform will play a crucial role as the credit and debt market in an automated, self-governed fashion without any trusted 3rd parties. By that time, the DeFiner platform will provide auto loans, mortgages, money market accounts, fixed income investments, credit cards, and a full spectrum debit and credit related products and services.                                                     
 
 Earning Passive Income with Digital Assets 
 -------------------------------------------
+The DeFiner lending platform provides a secure way to earn interest on crypto digital assets by providing funding to entities like miners, traders, crypto startups, and crypto capital and funds. 
 
-The DeFiner lending platform provides a secure way to earn interest on
-crypto digital assets by providing funding to entities like miners,
-traders, crypto startups, and crypto capital and funds.
+Currently users who hold crypto digital assets, can only put it away in their personal digital wallet, isolated from others. There is no available and secure debt market available for users to lend out their assets to earn passive incomes. With the help of the DeFiner platform, users can offer funding across a wide range of currencies and assets, secured and self-operated through blockchain technology.   
 
-Currently users who hold crypto digital assets, can only put it away in
-their personal digital wallet, isolated from others. There is no
-available and secure debt market available for users to lend out their
-assets to earn passive incomes. With the help of the DeFiner platform,
-users can offer funding across a wide range of currencies and assets,
-secured and self-operated through blockchain technology.
+Miners own a lot of digital assets because of their mining efforts, however, they can only hold their digital assets in their digital wallet as a value storage medium, and cannot fully utilize their digital assets. Assets sitting there that are not “put to work”, are assets declining in value, have lost their opportunity cost. Blockchain startups who raised digital assets to develop their projects, also can only hold their digital assets for the future to use to cover their expenses, but in fact by doing so, they earn nothing from their digital assets. 
 
-Miners own a lot of digital assets because of their mining efforts,
-however, they can only hold their digital assets in their digital wallet
-as a value storage medium, and cannot fully utilize their digital
-assets. Assets sitting there that are not "put to work", are assets
-declining in value, have lost their opportunity cost. Blockchain
-startups who raised digital assets to develop their projects, also can
-only hold their digital assets for the future to use to cover their
-expenses, but in fact by doing so, they earn nothing from their digital
-assets.
-
-A similar situation exists with crypto funds, capital and individual
-investors; they own a wealth of digital assets through investment and
-expect appreciation of their assets. Because of limited choices, they
-tend to put their digital assets in their private vault without fully
-exploiting the value of those assets. In traditional financial systems,
-people who own assets earn passive income by lending it out to others
-who really need it. However, in the word of digital assets, there is no
-such secure, low cost, easy to use existing solution to meet this
-demand. This is the issue that the DeFiner will solve, to fully unlock
-the potential value of digital assets. With the DeFiner lending
-platform, people who hold digital assets can lend it out to finance
-people who really need it. In this way, digital assets holders will earn
-passive income, meanwhile people whoever need the assets for their
-projects can also get the digital assets.
+A similar situation exists with crypto funds, capital and individual investors; they own a wealth of digital assets through investment and expect appreciation of their assets. Because of limited choices, they tend to put their digital assets in their private vault without fully exploiting the value of those assets. In traditional financial systems, people who own assets earn passive income by lending it out to others who really need it. However, in the word of digital assets, there is no such secure, low cost, easy to use existing solution to meet this demand. This is the issue that the DeFiner will solve, to fully unlock the potential value of digital assets. With the DeFiner lending platform, people who hold digital assets can lend it out to finance people who really need it. In this way, digital assets holders will earn passive income, meanwhile people whoever need the assets for their projects can also get the digital assets.    
 
 DeFiner Token (FIN) economy
 ===========================

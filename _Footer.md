@@ -1,0 +1,1 @@
+All copy rights reserved DeFiner Ltd.

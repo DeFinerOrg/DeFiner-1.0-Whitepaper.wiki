@@ -576,114 +576,86 @@ Furthermore, as FIN tokens are backed by its service value and with all advantag
 
 References
 ==========
+Brainard, L. (2018). Cryptocurrencies, Digital Currencies, and Distributed Ledger Technologies: What Are We Learning? Decoding Digital Currency Conference. Federal Reserve Bank of San Francisco. Retrieved from https://www.federalreserve.gov/newsevents/speech/files/brainard20180515a.pdf
 
-Brainard, L. (2018). Cryptocurrencies, Digital Currencies, and
-Distributed Ledger Technologies: What Are We Learning? *Decoding Digital
-Currency Conference.* Federal Reserve Bank of San Francisco. Retrieved
-from
-https://www.federalreserve.gov/newsevents/speech/files/brainard20180515a.pdfDuffield,
-E., & Diaz, D. (2018). *Dash: A Payments-Focused Cryptocurrency.*
-Retrieved August 1, 2018Szabo, N. (1997, January). Formalizing and
-Securing Relationships on Public Networks. *First Monday*, 2(9).
-Retrieved from
-http://ojphi.org/ojs/index.php/fm/article/view/548/469(n.d.).
-*\"Decentralized application,\" n.d.* In Wikipedia. Retrieved Aug 12,
-2018, from
-https://en.wikipedia.org/wiki/Decentralized\_application(n.d.). *\"Too
-big to fail,\" n.d.* In Wikipedia. Retrieved May 25, 2018, from
-https://en.wikipedia.org/wiki/Too\_big\_to\_fail\#cite\_note-N000333-13(2018).
-*Atomic cross-chain trading.* Retrieved August 4, 2018, from
-https://en.bitcoin.it/wiki/Atomic\_cross-chain\_tradingBank of Canada.
-(2016, June 17). *Digital Currencies and Fintech*. Retrieved from Bank
-of Canada :
-https://www.bankofcanada.ca/research/digital-currencies-and-fintech/fintech-experiments-and-projects/Bank
-of International Settlements. (2017). *Distributed ledger technology in
-payment,clearing and settlement.* Bank for International Settlements.
-Retrieved from https://www.bis.org/cpmi/publ/d157.pdfBitcoin Cash.
-(2017). *Bitcoin Cash: Peer-to-Peer Electonic Cash.* Bitcoincash.Org.
-Retrieved August 1, 2018, from https://www.bitcoincash.org/Buterin, V.
-(2015). *A Next-Generation Smart Contract and Decentralized Application
-Platform.* Whitepaper. Retrieved March 5, 2018, from
-https://github.com/ethereum/wiki/wiki/White-PaperButerin, Vitalik.
-(2017). *The Meaning of Decentralization.* Retrieved July 5, 2018, from
-https://medium.com/\@VitalikButerin/the-meaning-of-decentralization-a0c92b76a274Catalini,
-C., & Gans, J. S. (2018). *Initial Coin Offerings and the Value of
-Crypto Tokens*. Retrieved 9 28, 2018, from
-http://nber.org/papers/w24418CGAP. (2008). *Making Money Transfers Work
-for Microfinance Institutions.* Washington, DC: Consultative Group to
-Assist the Poor/The World Bank. Retrieved from
-http://www.cgap.org/sites/default/files/CGAP-Technical-Guide-Making-Money-Transfers-Work-for-Microfinance-Institutions-A-Technical-Guide-to-Developing-and-Delivering-Money-Transfers-Mar-2008.pdfChang,
-E., Luo, Y., & Ren, J. (2014). Short-selling, margin-trading, and price
-efficiency: Evidence from the Chinese market. *Journal of Banking &
-Finance*, 411-424.*CoinMarketCap*. (2018, August 20). Retrieved from
-CoinMarketCap: https://coinmarketcap.com/Demirguc-Kunt, A., Klapper, L.,
-Singer, D., & Oudheusden, P. V. (2015). *The Global Findex Database 2014
-: measuring financial inclusion around the world (English).* Washington,
-D.C.: World Bank Group. Retrieved from
-http://documents.worldbank.org/curated/en/187761468179367706/The-Global-Findex-Database-2014-measuring-financial-inclusion-around-the-worldETHLend.
-(2018). *ETHLend.io White Paper - Democratizing Lending.* Whitepaper.
-Retrieved May 29, 2018, from
-https://github.com/ETHLend/Documentation/blob/master/ETHLendWhitePaper.mdFederal
-Reserve Bank. (2018). *Fostering Payment and Settlement System Safety
-and Efficiency.* Retrieved August 3, 2018, from
-https://www.federalreserve.gov/aboutthefed/files/pf\_6.pdfGetMonero.org.
-(2014). *Monero: Private Digital Currency.* Web: GetMonero.org.
-Retrieved May 06, 2018, from
-https://getmonero.org/resources/research-lab/ICON Foundation. (2017).
-*ICON: Hyperconnect the World.* Retrieved August 10, 2018, from
-https://docs.icon.foundation/ICON-Whitepaper-EN-Draft.pdf(2018). *IPFS:
-the Distributed Web.* Retrieved August 16, 2018, from
-https://ipfs.io/Jakobsson, M., & Juels, A. (1999). Proofs of Work and
-Bread Pudding Protocols. *Communications and Multimedia Security*,
-258-272.Lagarde, C. (2018). *Estimating Cyber Risk for the Financial
-Sector.* Web Log Post: International Monetary Fund . Retrieved June 22,
-2018, from
-https://blogs.imf.org/2018/06/22/estimating-cyber-risk-for-the-financial-sector/Lansiti,
-M., & Lakhani, K. (2017). The Truth About Blockchain. *Harward Business
-Reivew*, 118--127. Retrieved from
-https://hbr.org/2017/01/the-truth-about-blockchainLendingblock. (2018).
-*Lendingblock: Securities Lending for the crypto economy.* Retrieved
-July 2, 2018, from https://whitepaper.lendingblock.com/\#abstractLibra
-Credit. (2018). *Libra Credit Whitepaper .* Retrieved July 20, 2018,
-from https://www.mycred.io/page/Libra%20Credit%20Whitepaper.pdfLitecoin
-Foundation. (2012). *THE CRYPTOCURRENCY FOR PAYMENTS BASED on Blockchain
-Technology.* Retrieved July 30, 2018, from https://litecoin.org/*Margin
-(finance)*. (2018, May 28). Retrieved from Wikipedia:
-https://en.wikipedia.org/wiki/Margin\_(finance)*Margin Trading: The
-Advantages* . (2018, Aug 25). Retrieved from Investopedia:
-https://www.investopedia.com/university/margin/margin3.aspMazieres, D.
-(2016). *The Stellar Consensus Protocol: A Federated Model for
-Internet-level Consensus.* Stellar Development Foundation. Retrieved
-March 20, 2018, from
-https://www.stellar.org/papers/stellar-consensus-protocol.pdfNakamoto,
-S. (2009). *Bitcoin: A Peer-to-Peer Electronic Cash System.* whitepaper.
-Retrieved March 21, 2018, from https://bitcoin.org/bitcoin.pdfNEO.
-(2016). *NEO White Ppaer: A distributed network for the Smart Economy*.
-Retrieved Aug 08, 2018, from
-http://docs.neo.org/en-us/whitepaper.htmlNEXO.io. (2017). *NEXO: The
-World\'s First Instant Crypto-backed Loans.* Retrieved June 2, 2018,
-from https://nexo.io/assets/downloads/Nexo-Whitepaper.pdfPayments
-Canada, Bank of Canada & R3. (2017). *A Canadian Experiment with
-Distributed Ledger Technology for Domestic Interbank Payments
-Settlement.* Retrieved from
-https://www.payments.ca/sites/default/files/29-Sep-17/jasper\_report\_eng.pdfPoon,
-J., & Dryja, T. (2016). *The Bitcoin Lightning Network: Scalable
-Off-Chain Instant Payments.* Retrieved June 20, 2018, from
-https://lightning.network/lightning-network-paper.pdfSALT Lending.
-(2017). *SALT: Blockchain-Backed Loans.* Retrieved May 20, 2018, from
-https://membership.saltlending.com/files/abstract.pdfSchneider, J.,
-Blostein, A., Lee, B., Kent, S., Groer, I., & Beardsley, E. (2016).
-*Blockchain: Putting Theory into Practice.* Goldman Sachs Equity
-Research.Seguin, P. J. (1990). Stock volatility and margin trading.
-*Journal of Monetary Economics, 26*(1), 101-121. Retrieved 9 28, 2018,
-from
-https://sciencedirect.com/science/article/pii/030439329090033z*Steem*.
-(2018, June). Retrieved from
-https://steem.io/steem-whitepaper.pdf(2018). *SWARM-GUIDE.* Retrieved
-August 15, 2018, from
-https://github.com/ethersphere/swarm-guide/blob/master/contents/introduction.rstThe
-Hyperledger . (2018). *An Introduction to Hyperledger.* Retrieved August
-24, 2018, from
-https://www.hyperledger.org/wp-content/uploads/2018/07/HL\_Whitepaper\_IntroductiontoHyperledger.pdf(2017).
-*What is a DApp?* Retrieved Aug 15, 2018, from
-https://ethereum.stackexchange.com/questions/383/what-is-a-dapp
+Duffield, E., & Diaz, D. (2018). Dash: A Payments-Focused Cryptocurrency. Retrieved August 1, 2018
+Szabo, N. (1997, January). Formalizing and Securing Relationships on Public Networks. First Monday, 2(9). Retrieved from http://ojphi.org/ojs/index.php/fm/article/view/548/469
+
+(n.d.). "Decentralized application," n.d. In Wikipedia. Retrieved Aug 12, 2018, from https://en.wikipedia.org/wiki/Decentralized_application
+
+(n.d.). "Too big to fail," n.d. In Wikipedia. Retrieved May 25, 2018, from https://en.wikipedia.org/wiki/Too_big_to_fail#cite_note-N000333-13
+
+(2018). Atomic cross-chain trading. Retrieved August 4, 2018, from https://en.bitcoin.it/wiki/Atomic_cross-chain_trading
+Bank of Canada. (2016, June 17). Digital Currencies and Fintech. Retrieved from Bank of Canada : https://www.bankofcanada.ca/research/digital-currencies-and-fintech/fintech-experiments-and-projects/
+
+Bank of International Settlements. (2017). Distributed ledger technology in payment,clearing and settlement. Bank for International Settlements. Retrieved from https://www.bis.org/cpmi/publ/d157.pdf
+
+Bitcoin Cash. (2017). Bitcoin Cash: Peer-to-Peer Electonic Cash. Bitcoincash.Org. Retrieved August 1, 2018, from https://www.bitcoincash.org/
+
+Buterin, V. (2015). A Next-Generation Smart Contract and Decentralized Application Platform. Whitepaper. Retrieved March 5, 2018, from https://github.com/ethereum/wiki/wiki/White-Paper
+
+Buterin, Vitalik. (2017). The Meaning of Decentralization. Retrieved July 5, 2018, from https://medium.com/@VitalikButerin/the-meaning-of-decentralization-a0c92b76a274
+
+Catalini, C., & Gans, J. S. (2018). Initial Coin Offerings and the Value of Crypto Tokens. Retrieved 9 28, 2018, from http://nber.org/papers/w24418
+
+CGAP. (2008). Making Money Transfers Work for Microfinance Institutions. Washington, DC: Consultative Group to Assist the Poor/The World Bank. Retrieved from http://www.cgap.org/sites/default/files/CGAP-Technical-Guide-Making-Money-Transfers-Work-for-Microfinance-Institutions-A-Technical-Guide-to-Developing-and-Delivering-Money-Transfers-Mar-2008.pdf
+
+Chang, E., Luo, Y., & Ren, J. (2014). Short-selling, margin-trading, and price efficiency: Evidence from the Chinese market. Journal of Banking & Finance, 411-424.
+
+CoinMarketCap. (2018, August 20). Retrieved from CoinMarketCap: https://coinmarketcap.com/
+
+Demirguc-Kunt, A., Klapper, L., Singer, D., & Oudheusden, P. V. (2015). The Global Findex Database 2014 : measuring financial inclusion around the world (English). Washington, D.C.: World Bank Group. Retrieved from http://documents.worldbank.org/curated/en/187761468179367706/The-Global-Findex-Database-2014-measuring-financial-inclusion-around-the-world
+
+ETHLend. (2018). ETHLend.io White Paper - Democratizing Lending. Whitepaper. Retrieved May 29, 2018, from https://github.com/ETHLend/Documentation/blob/master/ETHLendWhitePaper.md
+
+Federal Reserve Bank. (2018). Fostering Payment and Settlement System Safety and Efficiency. Retrieved August 3, 2018, from https://www.federalreserve.gov/aboutthefed/files/pf_6.pdf
+
+GetMonero.org. (2014). Monero: Private Digital Currency. Web: GetMonero.org. Retrieved May 06, 2018, from https://getmonero.org/resources/research-lab/
+
+ICON Foundation. (2017). ICON: Hyperconnect the World. Retrieved August 10, 2018, from https://docs.icon.foundation/ICON-Whitepaper-EN-Draft.pdf
+
+(2018). IPFS: the Distributed Web. Retrieved August 16, 2018, from https://ipfs.io/
+Jakobsson, M., & Juels, A. (1999). Proofs of Work and Bread Pudding Protocols. Communications and Multimedia Security, 258-272.
+
+Lagarde, C. (2018). Estimating Cyber Risk for the Financial Sector. Web Log Post: International Monetary Fund . Retrieved June 22, 2018, from https://blogs.imf.org/2018/06/22/estimating-cyber-risk-for-the-financial-sector/
+
+Lansiti, M., & Lakhani, K. (2017). The Truth About Blockchain. Harward Business Reivew, 118–127. Retrieved from https://hbr.org/2017/01/the-truth-about-blockchain
+
+Lendingblock. (2018). Lendingblock: Securities Lending for the crypto economy. Retrieved July 2, 2018, from https://whitepaper.lendingblock.com/#abstract
+
+Libra Credit. (2018). Libra Credit Whitepaper . Retrieved July 20, 2018, from https://www.mycred.io/page/Libra%20Credit%20Whitepaper.pdf
+
+Litecoin Foundation. (2012). THE CRYPTOCURRENCY FOR PAYMENTS BASED on Blockchain Technology. Retrieved July 30, 2018, from https://litecoin.org/
+
+Margin (finance). (2018, May 28). Retrieved from Wikipedia: https://en.wikipedia.org/wiki/Margin_(finance)
+
+Margin Trading: The Advantages . (2018, Aug 25). Retrieved from Investopedia: https://www.investopedia.com/university/margin/margin3.asp
+
+Mazieres, D. (2016). The Stellar Consensus Protocol: A Federated Model for Internet-level Consensus. Stellar Development Foundation. Retrieved March 20, 2018, from https://www.stellar.org/papers/stellar-consensus-protocol.pdf
+
+Nakamoto, S. (2009). Bitcoin: A Peer-to-Peer Electronic Cash System. whitepaper. Retrieved March 21, 2018, from https://bitcoin.org/bitcoin.pdf
+
+NEO. (2016). NEO White Ppaer: A distributed network for the Smart Economy. Retrieved Aug 08, 2018, from http://docs.neo.org/en-us/whitepaper.html
+
+NEXO.io. (2017). NEXO: The World's First Instant Crypto-backed Loans. Retrieved June 2, 2018, from https://nexo.io/assets/downloads/Nexo-Whitepaper.pdf
+
+Payments Canada, Bank of Canada & R3. (2017). A Canadian Experiment with Distributed Ledger Technology for Domestic Interbank Payments Settlement. Retrieved from https://www.payments.ca/sites/default/files/29-Sep-17/jasper_report_eng.pdf
+
+Poon, J., & Dryja, T. (2016). The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments. Retrieved June 20, 2018, from https://lightning.network/lightning-network-paper.pdf
+
+SALT Lending. (2017). SALT: Blockchain-Backed Loans. Retrieved May 20, 2018, from https://membership.saltlending.com/files/abstract.pdf
+Schneider, J., Blostein, A., Lee, B., Kent, S., Groer, I., & Beardsley, E. (2016). Blockchain: Putting Theory into Practice. Goldman Sachs Equity Research.
+
+Seguin, P. J. (1990). Stock volatility and margin trading. Journal of Monetary Economics, 26(1), 101-121. Retrieved 9 28, 2018, from https://sciencedirect.com/science/article/pii/030439329090033z
+
+Steem. (2018, June). Retrieved from https://steem.io/steem-whitepaper.pdf
+
+(2018). SWARM-GUIDE. Retrieved August 15, 2018, from https://github.com/ethersphere/swarm-guide/blob/master/contents/introduction.rst
+
+Term Loan. (2018, August 20). Retrieved from Investopedia: https://www.investopedia.com/terms/t/termloan.asp
+The Hyperledger . (2018). An Introduction to Hyperledger. Retrieved August 24, 2018, from https://www.hyperledger.org/wp-content/uploads/2018/07/HL_Whitepaper_IntroductiontoHyperledger.pdf
+
+Warren, W., & Bandeali, A. (2017). 0x: An open protocol for decentralized exchange on the Ethereum blockchain. Whitepaper .
+(2017). What is a DApp? Retrieved Aug 15, 2018, from https://ethereum.stackexchange.com/questions/383/what-is-a-dapp
+
+

@@ -193,7 +193,7 @@ Table 1
 
 Background: The Next Generation Decentralized Financial System
 ==============================================================
-Introduction of Blockchain: 
+Introduction of Blockchain 
 ----------------------------
 The Blockchain, also called distributed ledger technology (DLT) is an open, distributed database that can record transactions among parties efficiently and in a verifiable and permanent way (Lansiti & Lakhani, 2017). Many studies (Nakamoto, 2009) (Schneider, et al., 2016) ( Brainard, 2018) (Lansiti & Lakhani, 2017) (Bank of International Settlements, 2017) (Payments Canada, Bank of Canada & R3, 2017) prove that blockchain is a revolutionary technology with great potential to increase the transparency, efficiency, speed and security of a transaction as well as lower transaction costs by eliminating the traditional trusted custodian. The cost of mediation increases transaction costs, limiting the minimum practical transaction size and cutting off the possibility for small casual transactions, and there is a broader cost in the loss of ability to make non-reversible payments for nonreversible services (Nakamoto, 2009).
 
@@ -387,7 +387,7 @@ Miners own a lot of digital assets because of their mining efforts, however, the
 
 A similar situation exists with crypto funds, capital and individual investors; they own a wealth of digital assets through investment and expect appreciation of their assets. Because of limited choices, they tend to put their digital assets in their private vault without fully exploiting the value of those assets. In traditional financial systems, people who own assets earn passive income by lending it out to others who really need it. However, in the word of digital assets, there is no such secure, low cost, easy to use existing solution to meet this demand. This is the issue that the DeFiner will solve, to fully unlock the potential value of digital assets. With the DeFiner lending platform, people who hold digital assets can lend it out to finance people who really need it. In this way, digital assets holders will earn passive income, meanwhile people whoever need the assets for their projects can also get the digital assets.    
 
-DeFiner Token (FIN) economy
+DeFiner Token (FIN) Economy
 ===========================
 The DeFiner token economy is designed as a simple concept: every participant’s meaningful contribution to the DeFiner platform should be recognized for the value it adds. When people are recognized for their meaningful contributions, they continue contributing the platform and the ecosystem grows. There are 4 categories of contributors in the DeFiner ecosystem:  FIN token holders, Proof of Premium (POP) Miners (the Lenders and Borrowers), the DeFiner Organization, and the Distributed Ledger Network.
 

@@ -304,7 +304,7 @@ Introduction of the DeFiner Platform
 
 ![Figure 3](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image4.png?raw=true "Figure 3")
 
-*Figure. 3.* The DeFiner Dapp architecture.
+*Figure. 3.* The DeFiner DApp architecture.
 
 ### Off-Chain Loan Agreement Matching
 The DeFiner platform provides a pre-agreement service to help users to gather information, facilitate communication, find counter parties, negotiate and reach loan agreements. This is referred as Layer 2 “Off-Chain Loan Agreement Matching” The priority for layer 2 is to ensure the effectiveness of communication and match loan supply and demand. Therefore, Layer 2 will run on a centralized server at the beginning to provide a traditional web based service and keep a low cost before reaching loan agreement. With the development of the blockchain technology, layer 2 will be moved to more decentralized network without sacrificing service level and low cost.  

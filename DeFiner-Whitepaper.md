@@ -272,7 +272,7 @@ DeFiner Business Ecosystem
 
 ![Figure 2](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure2.jpeg?raw=true "Figure 2")
     
-*Figure. 2.* The DeFiner Business Ecosystem.
+*Figure. 2.* The DeFiner business ecosystem.
 
 ### DeFiner Community
 
@@ -332,6 +332,7 @@ Phases of Product Development
 ![Figure 5](https://github.com/DeFinerOrg/whitepaper/blob/master/images/image5.jpg?raw=true "Figure 5")
 
 *Figure. 5.* The development phases of DeFiner lending platform.
+
 Generally, we categorize our product service portfolio being made available in 3 different phases. Phase 1 provides for servicing of term loans with a fixed, personal interest rate; Phase 2 will service demand loans with a floating, standard interest rate; Phase 3 will provide for term loans with a floating or fixed standard interest rate. 
 
 ### Term Loan with a Fixed Personal Interest Rate

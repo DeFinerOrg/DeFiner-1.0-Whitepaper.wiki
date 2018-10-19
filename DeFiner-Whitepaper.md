@@ -94,7 +94,7 @@ platforms](#existing-works-and-issues-with-current-decentralized-lending-platfor
 
 [4.1 Margin Trading Enabler ](#margin-trading-enabler)
 
-[4.2 Digital Assets Debit Marketplace to Finance
+[4.2 Digital Assets Debt Marketplace to Finance
 ](#digital-assets-debit-marketplace-to-finance)
 
 [4.3 Earning Passive Income with Digital Assets

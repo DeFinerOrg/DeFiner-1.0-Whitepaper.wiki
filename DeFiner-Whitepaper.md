@@ -368,7 +368,7 @@ Margin buying in the traditional financial system refers to the buying of securi
 
 Short selling in the traditional financial system refers to the selling of securities that the trader does not own, borrowing them from a broker, and using the cash as collateral (Margin (finance), 2018).   Short selling is a sophisticated strategy whereby an investor seeks to profit from a declining share price. Studies reveal that intensified short-selling activities are associated with improved price efficiency. Short-sellers trade to eliminate overpricing by selling stocks with higher contemporaneous returns following a downward trend, and their trades predict future returns (Chang, Luo, & Ren, 2014). However, there is no such prevailing decentralized solution available to let users easily deploy their short selling strategy. In the down trend of the market, investors do not have such option to hedge their systematic risks by short selling. The DeFiner platform is aiming to provide such solutions for users with their digital assets. Besides leverage buying and short selling, margin trading will also help people to take advantage of trading opportunities, diversify portfolio and “Carry trades” (Margin Trading: The Advantages , 2018).
 
-Digital Assets Debit Marketplace to Finance 
+Digital Assets Debt Marketplace to Finance 
 --------------------------------------------
 With the DeFiner lending marketplace, cryptocurrency miners, cryptocurrency capital, and individuals can use their digital assets as collateral to finance their favorite projects. 
 

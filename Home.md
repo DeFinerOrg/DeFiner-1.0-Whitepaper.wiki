@@ -1,1 +1,1 @@
-[Welcome to the DeFiner Whitepaper!](https://github.com/DeFinerOrg/whitepaper/wiki/DeFiner-White-Paper)
+[Welcome to the DeFiner Whitepaper!](https://github.com/DeFinerOrg/whitepaper/wiki/DeFiner-Whitepaper)

@@ -24,12 +24,6 @@ Contents
 >[1.4 Existing works and Issues with current Decentralized Lending
 platforms](#existing-works-and-issues-with-current-decentralized-lending-platforms)
 
->[1.4.1 Existing works of Decentralized Lending Platform
-](#existing-works-of-decentralized-lending-platform)
-
->[1.4.2 DeFiner's Competitive Advantages
-](#definers-competitive-advantages)
-
 [2 Background of The Decentralized Financial System
 ](#Background-of-The-Decentralized-Financial-System)
 
@@ -44,40 +38,9 @@ platforms](#existing-works-and-issues-with-current-decentralized-lending-platfor
 
 >[3.1 DeFiner Business Ecosystem ](#definer-business-ecosystem)
 
->[3.1.1 DeFiner Community ](#definer-community)
-
->[3.1.2 Digital Assets ](#digital-assets)
-
->[3.1.3 Blockchain Digital Identity Providers](#blockchain-digital-identity-providers)
-
->[3.1.4 Blockchain Credit Score Providers](#blockchain-credit-score-providers)
-
->[3.1.5 DApp Interface](#dapp-interface)
-
->[3.1.6 Crypto Digital Insurance Marketplace](#crypto-digital-insurance-marketplace)
-
->[3.1.7 Crypto Digital Secondary Loan Marketplace](#crypto-digital-secondary-loan-marketplace)
-
 >[3.2 Introduction of the DeFiner Platform](#introduction-of-the-definer-platform)
 
->[3.2.1 Off-Chain Loan Agreement Matching
-](#off-chain-loan-agreement-matching)
-
->[3.2.2 On-Chain Loan Agreement Settlement
-](#on-chain-loan-agreement-settlement)
-
->[3.2.3 General Loan Process ](#general-loan-process)
-
 >[3.3 Phases of Product Development ](#phases-of-product-development)
-
->[3.3.1 Term Loan with a Fixed Personal Interest Rate
-](#term-loan-with-a-fixed-personal-interest-rate)
-
->[3.3.2 Demand Loan with a Floating Standard Interest Rate
-](#demand-loan-with-a-floating-standard-interest-rate)
-
->[3.3.3 Term Loan with a Floating or Fixed Standard Interest Rate
-](#term-loan-with-a-floating-or-fixed-standard-interest-rate)
 
 [4 Applications ](#applications)
 
@@ -93,42 +56,16 @@ platforms](#existing-works-and-issues-with-current-decentralized-lending-platfor
 
 >[5.1 DeFiner Token (FIN) ](#definer-token-fin)
 
->[5.1.1 FIN Introduction ](#fin-introduction)
-
->[5.1.2 FIN token holders ](#fin-token-holders)
-
 >[5.2 Proof of Premium (POP) ](#proof-of-premium-pop)
 
 >[5.3 Rewarding Mechanism and Medium of Exchange for Other Participants
 24](#rewarding-mechanism-and-medium-of-exchange-for-other-participants)
 
->[5.3.1 Miners (Lenders and Borrowers) ](#miners-lenders-and-borrowers)
-
->[5.3.2 Blockchain, DLT Book Keeping, Transactions fees, and Gas
-](#blockchain-dlt-book-keeping-transactions-fees-and-gas)
-
->[5.3.3 DeFiner organization ](#definer-organization)
-
 >[5.4 FIN Issuance and Supply Mechanism
 ](#fin-issuance-and-supply-mechanism)
 
->[5.4.1 Pre-Mined FIN Allocation ](#pre-mined-fin-allocation)
-
->[5.4.2 Proof of Premium FIN Distribution Mechanism
-](#proof-of-premium-fin-distribution-mechanism)
-
->[5.4.3 Lock-down period and Vesting Plan
-](#lock-down-period-and-vesting-plan)
-
 >[5.5 FIN Demand Mechanism ](#fin-demand-mechanism)
 
->[5.5.1 Distribution of collected FIN: to FIN holders or to POP Pool
-](#distribution-of-collected-fin-to-fin-holders-or-to-pop-pool)
-
->[5.5.2 Voting Rights ](#voting-rights)
-
->[5.5.3 Savings and Investment Instrument
-](#savings-and-investment-instrument)
 
 [6 References ](#_Toc526004673)
 

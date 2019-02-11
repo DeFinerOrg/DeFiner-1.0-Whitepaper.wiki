@@ -1,11 +1,11 @@
-[Welcome to the DeFiner Whitepaper!](https://github.com/DeFinerOrg/whitepaper/wiki/DeFiner-Whitepaper)
-# Background: The Decentralized Financial System 
-1: Basics of First Generation Blockchains and Applications in the Financial Payment System
+## Background:Decentralized Financial System 
+[1:Basics of First Generation Blockchains and Applications in the Financial Payment System](https://github.com/DeFinerOrg/whitepaper/wiki/Background:-The-Decentralized-Financial-System#basics-of-first-generation-blockchains-and-applications-in-the-financial-payment-system)
 
-2: Basics of Second Generation Blockchains and Applications in the Financial Intermediation System
+[2: Basics of Second Generation Blockchains and Applications in the Financial Intermediation System](https://github.com/DeFinerOrg/whitepaper/wiki/Background:-The-Decentralized-Financial-System#Basics-of-Second-Generation-Blockchains-and-Applications-in-the-Financial-Intermediation-System)
 
-3: Basics of Crypto Digital Assets
+[3: Basics of Crypto Digital Assets](https://github.com/DeFinerOrg/whitepaper/wiki/Background:-The-Decentralized-Financial-System#Basics-of-Crypto-Digital-Assets)
 
 
-# DeFiner Whitepaper
+## DeFiner Whitepaper
 [DeFiner: A Next-Generation Decentralized Lending Platform](https://github.com/DeFinerOrg/whitepaper/wiki/DeFiner-Whitepaper)
+

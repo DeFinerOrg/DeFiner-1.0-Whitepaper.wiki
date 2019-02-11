@@ -1,8 +1,10 @@
 # **DeFiner: A Next-Generation Decentralized Lending Platform**
 
-Jason Wu   ( <jason.wu@DeFiner.org> )
+Jason Wu  / Sep 30th,2018
 
-[DeFiner.org](https://DeFiner.org)/ Sep 30th,2018
+( <jason.wu@DeFiner.org> ) / [LinkedIn](https://www.linkedin.com/in/jasonwudefiner/) / [Twitter](https://twitter.com/JasonWuDeFiner)
+
+[DeFiner.Org](https://DeFiner.org) / [DeFiner Twitter](https://twitter.com/DeFinerOrg)
 
 **Abstract**
 

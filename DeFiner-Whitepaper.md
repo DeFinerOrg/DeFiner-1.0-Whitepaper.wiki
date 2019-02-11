@@ -2,9 +2,9 @@
 
 Jason Wu  / Sep 30th,2018
 
-( <jason.wu@DeFiner.org> ) / [LinkedIn](https://www.linkedin.com/in/jasonwudefiner/) / [Twitter](https://twitter.com/JasonWuDeFiner)
+( <jason.wu@DeFiner.org> ) | [LinkedIn](https://www.linkedin.com/in/jasonwudefiner/) |  [Twitter](https://twitter.com/JasonWuDeFiner)
 
-[DeFiner.Org](https://DeFiner.org) / [DeFiner Twitter](https://twitter.com/DeFinerOrg)
+[DeFiner.Org](https://DeFiner.org) |  [DeFiner LinkedIn](https://www.linkedin.com/company/definerorg/) |  [DeFiner Twitter](https://twitter.com/DeFinerOrg)
 
 **Abstract**
 

@@ -14,9 +14,14 @@
 
 [2 Basics of Second Generation Blockchains and Applications in the Financial Intermediation System](#Basics-of-Second-Generation-Blockchains-and-Applications-in-the-Financial-Intermediation-System)
 
->[2.1 Smart Contract ](#smart-contract)
+>[2.1 Introduction of Smart Contract](#Introduction-of-Smart-Contract)
 
->[2.2 Decentralized Application (DApp)](#decentralized-application-dapp)
+>[2.2 Introduction of Decentralized Applications](#Introduction-of-Decentralized-Applications)
+
+>[2.3 Introduction of Crypto Digital Assets](#Introduction-of-Crypto-Digital-Assets)
+
+>[2.4 Cost of Financial intermediation System Equals to 5 Trillion USD](#Cost-of-Financial-intermediation-System-Equals-to-5-Trillion-USD)
+
 
 [3 Basics of Crypto Digital Assets](#introduction-of-digital-assets)
 
@@ -28,7 +33,7 @@
 
 ## Basics of First Generation Blockchains and Applications in the Financial Payment System
 
-### Itroduction of Blockchain 
+### Introduction of Blockchain 
 
 The Blockchain, also called distributed ledger technology (DLT) is an open, distributed database that can record transactions among parties efficiently and in a verifiable and permanent way (Lansiti & Lakhani, 2017). Many studies (Nakamoto, 2009) (Schneider, et al., 2016) ( Brainard, 2018) (Lansiti & Lakhani, 2017) (Bank of International Settlements, 2017) (Payments Canada, Bank of Canada & R3, 2017) prove that blockchain is a revolutionary technology with great potential to increase the transparency, efficiency, speed and security of a transaction as well as lower transaction costs by eliminating the traditional trusted custodian. The cost of mediation increases transaction costs, limiting the minimum practical transaction size and cutting off the possibility for small casual transactions, and there is a broader cost in the loss of ability to make non-reversible payments for nonreversible services (Nakamoto, 2009).
 
@@ -48,7 +53,7 @@ To have a blockchain based secure, decentralized, scalable payment system to bet
 ![Figure 1](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%201.%20Total%20noncash%20payments.jpg?raw=true "Figure 1")
 
 *Figure. 1.* Total noncash payments (Federal Reserve and private
-sector), 2014.
+sector), 2014
 
 In the current payment system, debit card, credit card, check and ACH services generally provide retail payment services, while the Fedwire Funds and Securities Services and the National Settlement Service (NSS) generally provide wholesale services. As showed in figure 1, measured by annual aggregate value, wire transfers, automated clearinghouse (ACH) payments, and checks were the leading payment methods in the United States. Measured by annual aggregate number, however, debit cards, credit cards, and ACH payments were the leading payment methods. The Federal Reserve’s noncash payment and settlement services are typically categorized as retail or wholesale payment services (Federal Reserve Bank, 2018).
 
@@ -77,31 +82,32 @@ Ethereum is the first widely adopted second generation blockchain that supports 
 
 While adoption of the second generation blockchain is in its infancy, there are already scalability concerns that are driving further innovation towards a potential third generation blockchain in the coming years.
 
-### Introduction of Decentralized Applications (DApp)
+### Introduction of Decentralized Applications
 
 While second generation blockchains build the ultimate abstract foundational layer for decentralized applications, they also create challenges for existing non-blockchain software and application systems. However, developers can easily write smart contracts where arbitrary rules for ownership, transaction formats and state transition functions can be included. This makes it possible to mitigate many of these challenges.
 
-![Figure 1](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%201.%20Total%20noncash%20payments.jpg?raw=true "Figure 1")
+![Figure 2](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%202%20General%20Structure%20of%20Decentralized%20Application.png)
 
-*Figure. 1.* Total noncash payments (Federal Reserve and private
-sector), 2014.
+*Figure. 2.* General Structure of Decentralized Application
 
 
 A decentralized application (Dapp, dApp or DApp) is an application that runs its backend code on a decentralized, peer-to-peer network. This contrasts with conventional applications that run back-end code on centralized servers (What is a DApp?, 2017). Typically, a key component of DApps is a utility token that is often used to reward users for providing computing power or other services (“Decentralized application,” n.d.). Similar to conventional web applications, the front-end of DApps use well known scripting languages such as HTML, CSS and JavaScript to render pages. Additionally, the front-end code and user interface of a DApp can be written in any language, thus making it function like an app making calls to its back-end. Its front-end can also be hosted on decentralized storage solutions such as Swarm (SWARM-GUIDE, 2018) or IPFS (IPFS: the Distributed Web, 2018). The key difference between a DApp and an App is that whereas an App uses API’s to connect to a database, a DApp uses a smart contract to connect and interact with a blockchain. DApps will play a crucial role in helping build a decentralized society by serving as the bridge between mainstream users and blockchain technology.
 
-### Introduction of Digital Assets
+### Introduction of Crypto Digital Assets
 
 The release of second generation blockchains with second layer DApps has greatly reduced the friction of issuing and managing digital assets. Digital assets, or commonly referred to as crypto assets, are defined as programmable assets that exist in the form of electronic data. With blockchain technology, the digitization of assets can now be decentralized, trustful, traceable, highly transparent, and free of intermediaries (NEO, 2016). The formation of digital assets may differ from traditional assets, but they both share a common purpose of effectively capturing and storing value.
 
-Generally, digital assets can be classified into 6 different categories, based on the difficulty of adoption required for the asset class to utilize blockchain technology. These categories include cryptocurrency, digitalized traditional financial assets, digitalized fiat currencies, digitalized intangible assets, digitalized tangible assets and digitalized conventional service & products. Stay tuned for an upcoming article in which I will discuss digital assets further in depth.
+Generally, digital assets can be classified into 6 different categories, based on the difficulty of adoption required for the asset class to utilize blockchain technology. These categories include cryptocurrency, digitalized traditional financial assets, digitalized fiat currencies, digitalized intangible assets, digitalized tangible assets and digitalized conventional service & products. It will be discussed further in ["Basics of Crypto Digital Assets"](#Basics-of-Crypto-Digital-Assets).
 
-### Financial intermediation = $5 Trillion (~$5,000,000,000,000)
+
+### Cost of Financial intermediation System Equals to 5 Trillion USD
 
 According to McKinsey, $5 trillion was the total annual revenue of all the global financial intermediaries in 2017. This is equivalent to about 1.9% of the total $262 trillion funds in our worldwide financial system (McKinsey, 2018). You may be thinking, “Are there superior services or solutions that significantly reduce that 1.9% figure?” The answer is yes — automation. Automation will come from adopting innovative technologies like blockchain, artificial intelligence (AI), 5G, internet of things (IoT), and quantum computing (to name a few). As discussed, the inherent qualities of blockchain — transparency, accessibility, traceability, divisibility, instant settlement, security, reliability and decentralization — make it a perfect fit to align various technologies for reshaping the conventional financial system.
 
-![Figure 3](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%201.%20Total%20noncash%20payments.jpg?raw=true "Figure 1")
+![Figure 3](https://github.com/DeFinerOrg/whitepaper/blob/master/images/Figure%203%20Global%20Market%20of%20Capital%20Management%20and%20Allocation.jpeg)
 
-*Figure. 3.* Global Market of Capital Management and Allocation.
+*Figure. 3.* Global Market of Capital Management and Allocation
+
 
 Digital assets will be the cornerstone of the future digital smart economy. As the digital revolution accelerates across emerging technologies (i.e. artificial intelligence, machine learning, IoT), the blockchain will play a critical role as a value exchange channel that removes the need for centralized human intermediaries. Digital assets hold the key to streamlining, automating, and speeding up the trade settlement process for goods & services. In the way that water will always find the shortest route to its destination, global funds will flow through the intermediation layer that best fits their purpose. It is important to recognize though, that we’re currently in the very early stages of blockchain development and like all new innovations progress takes time. There are many important challenges that must be solved, some of which include network scalability, simplifying user experience, gaining regulatory clarity, increasing social awareness and reducing extreme price volatility. However, if we stay patient and work together, these challenges will be solved through continued technology development & maturity, additional capital investments, a strong regulatory regime, and broad adoption.
 
@@ -127,6 +133,8 @@ Digitalized conventional service and products are a digital form of service and 
 
 
 ### Digital Asset is the Future of Value Storing Medium 
+
+
 We believe blockchain’s transparency, accessibility, traceability, divisibility, instant payment, low cost, security, reliability and decentralization architect make it a particularly good choice for reshaping conventional business such as financial service, retailing, and supply chain etc.
 
 Transactions that happen on blockchain can be easily monitored and traced through an open network, this level of transparency and traceability between participants will revolutionize the manufacture and retailing supply chain. High accessibility is another innovation of blockchain, which makes it a perfect technology to promote the financial inclusion and democratization as well as a borderless society. Digital assets are a programmable asset in the form of electronic data, which makes it highly divisible and instantly transferrable with low settlement costs. This will revolutionize financial services in value exchanges, clearance and settlement; capital raising and allocation; and payment systems, etc. With its distributed network architectural design, it solves the single point of failure problem and significantly increases the network security level and reliability.

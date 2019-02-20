@@ -58,8 +58,7 @@ platforms](#existing-works-and-issues-with-current-decentralized-lending-platfor
 
 >[5.2 Proof of Premium (POP) ](#proof-of-premium-pop)
 
->[5.3 Rewarding Mechanism and Medium of Exchange for Other Participants
-24](#rewarding-mechanism-and-medium-of-exchange-for-other-participants)
+>[5.3 Rewarding Mechanism and Medium of Exchange for Other Participants](#rewarding-mechanism-and-medium-of-exchange-for-other-participants)
 
 >[5.4 FIN Issuance and Supply Mechanism
 ](#fin-issuance-and-supply-mechanism)

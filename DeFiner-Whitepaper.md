@@ -279,11 +279,11 @@ DeFiner Token (FIN)
 ### FIN Introduction
 The DeFiner token FIN is both the native currency and a self-governance mechanism of the DeFiner platform. FIN, a total of 168 million tokens, allows users to access the platform to create their loan smart contract agreement.  It also represents management rights, expressed through proposals and voting rights to guide the evolution of the DeFiner platform. Management rights include voting for DeFiner platform parameter changes, protocol change and so on. Furthermore, FIN holders will share the value created by the platform and be rewarded periodically with FIN which is collected as the smart contract creation fees. 
 
-The minimum unit of FIN is DFIN, which 10^6^ DFIN equals 1 FIN and DFIN
+The minimum unit of FIN is DFIN, which 10^6 DFIN equals 1 FIN and DFIN
 cannot be subdivided. For convenience and to avoid future argument, the
 denominations will be pre-labeled:
 1: DFIN
-10^6^: FIN
+10^6: FIN
 This should be taken as an expanded version of the concept of
 \"dollars\" and \"cents\" or \"BTC\" and \"satoshi\". In the near
 future, we expect \"FIN\" to be used for ordinary platform transactions,
@@ -299,7 +299,7 @@ Table 2
 
 *Value of DeFiner FIN Token Breakdown*
 
- |      Category     |      Functionality      |        Service Charges       | Value Capture Entity |
+|      Category     |      Functionality      |        Service Charges       | Value Capture Entity |
 |:-----------------:|:-----------------------:|:----------------------------:|:--------------------:|
 | Lending/Borrowing |    Off-Chain Matching   |             None             |         None         |
 | Lending/Borrowing |   On-Chain Settlement   | Smart Contract Creation Fees |          FIN         |

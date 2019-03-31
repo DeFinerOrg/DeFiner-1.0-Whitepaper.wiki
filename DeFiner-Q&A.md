@@ -1,0 +1,132 @@
+# DeFiner Supported Loan Currency Digital Assets
+## 1.1 Stable Coins 
+
+### 1.1.1 Token Name(Symbol): USD Coin (USDC) 
+
+Token Type: ERC-20
+
+Contract: [0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48](https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48)
+
+Official Site: https://www.centre.io/
+
+Decimals:6
+
+### 1.1.2 Token Name(Symbol): TUSD
+
+Token Type: ERC-20
+
+Contract: [0x0000000000085d4780B73119b644AE5ecd22b376
+](https://etherscan.io/token/0x0000000000085d4780B73119b644AE5ecd22b376)
+
+Official Site: https://www.trusttoken.com/trueusd/ 
+
+Decimals:18
+
+### 1.1.3 Token Name(Symbol): Dai Stablecoin v1.0 (DAI)
+
+Token Type: ERC-20
+
+Contract: [0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359](https://etherscan.io/token/0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359)
+
+Official Site: https://makerdao.com/
+
+Decimals:18
+
+### 1.1.4 Token Name(Symbol): Paxos Standard (PAX) 
+
+Token Type: ERC-20
+
+Contract: [0x8e870d67f660d95d5be530380d0ec0bd388289e1](https://etherscan.io/token/0x8e870d67f660d95d5be530380d0ec0bd388289e1)
+
+Official Site: https://www.paxos.com/standard 
+
+Decimals:18
+
+
+## 1.1 Token Name(Symbol): BNB 
+
+Token Type: ERC-20
+
+Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+
+Official Site: https://www.binance.com/
+
+Decimals:18
+
+## 1.2 Token Name(Symbol): MKR 
+
+Token Type: ERC-20
+
+Contract: [0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2](https://etherscan.io/token/0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2)
+
+Official Site: https://makerdao.com/
+
+Decimals:18
+
+## 1.3 Token Name(Symbol):  BAT 
+
+Token Type: ERC-20
+
+Contract: [0x0D8775F648430679A709E98d2b0Cb6250d2887EF](https://etherscan.io/token/0x0D8775F648430679A709E98d2b0Cb6250d2887EF)
+
+Official Site: https://basicattentiontoken.org/
+
+Decimals:18
+
+
+
+## 1.5 
+Token Name(Symbol): BNB 
+
+Token Type: ERC-20
+
+Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+
+Official Site: https://www.binance.com/
+
+Decimals:18
+
+## 1.6 
+Token Name(Symbol): BNB 
+
+Token Type: ERC-20
+
+Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+
+Official Site: https://www.binance.com/
+
+Decimals:18
+
+## 1.7 
+Token Name(Symbol): BNB 
+
+Token Type: ERC-20
+
+Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+
+Official Site: https://www.binance.com/
+
+Decimals:18
+
+## 1.8 
+Token Name(Symbol): BNB 
+
+Token Type: ERC-20
+
+Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+
+Official Site: https://www.binance.com/
+
+Decimals:18
+
+## 1.9 Token Name(Symbol): BNB 
+
+Token Type: ERC-20
+
+Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+
+Official Site: https://www.binance.com/
+
+Decimals:18
+
+# DeFiner Supported Loan Collateral Digital Assets

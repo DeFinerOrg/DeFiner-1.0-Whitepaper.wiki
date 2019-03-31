@@ -42,8 +42,19 @@ Official Site: https://www.paxos.com/standard
 
 Decimals:18
 
+### 1.1.5 Token Name(Symbol): Gemini dollar (GUSD) 
 
-## 1.1 Token Name(Symbol): BNB 
+Token Type: ERC-20
+
+Contract: [0x056fd409e1d7a124bd7017459dfea2f387b6d5cd](https://etherscan.io/token/0x056fd409e1d7a124bd7017459dfea2f387b6d5cd)
+
+Official Site: https://gemini.com/dollar/  
+
+Decimals:2
+
+## 1.2 Other ERC - 20 Tokens
+
+### 1.2.1 Token Name(Symbol): BNB 
 
 Token Type: ERC-20
 
@@ -53,7 +64,7 @@ Official Site: https://www.binance.com/
 
 Decimals:18
 
-## 1.2 Token Name(Symbol): MKR 
+### 1.2.2 Token Name(Symbol): MKR 
 
 Token Type: ERC-20
 
@@ -63,7 +74,7 @@ Official Site: https://makerdao.com/
 
 Decimals:18
 
-## 1.3 Token Name(Symbol):  BAT 
+### 1.2.3 Token Name(Symbol):  BAT 
 
 Token Type: ERC-20
 
@@ -73,60 +84,122 @@ Official Site: https://basicattentiontoken.org/
 
 Decimals:18
 
-
-
-## 1.5 
-Token Name(Symbol): BNB 
+### 1.2.4 
+Token Name(Symbol): OmiseGO (OMG)
 
 Token Type: ERC-20
 
-Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+Contract: [0xd26114cd6EE289AccF82350c8d8487fedB8A0C07](https://etherscan.io/token/0xd26114cd6EE289AccF82350c8d8487fedB8A0C07)
 
-Official Site: https://www.binance.com/
+Official Site: https://omisego.network/
 
 Decimals:18
 
-## 1.6 
-Token Name(Symbol): BNB 
+### 1.2.5 Token Name(Symbol): VeChain
 
 Token Type: ERC-20
 
-Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+Contract: [0xd850942ef8811f2a866692a623011bde52a462c1](https://etherscan.io/token/0xd850942ef8811f2a866692a623011bde52a462c1)
 
-Official Site: https://www.binance.com/
+Official Site: https://www.vechain.org
 
 Decimals:18
 
-## 1.7 
-Token Name(Symbol): BNB 
+## 1.3 
+Token Name(Symbol): Wrapped Ether (WETH)
 
 Token Type: ERC-20
 
-Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+Contract: [0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2](https://etherscan.io/token/0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
 
-Official Site: https://www.binance.com/
+Official Site: https://weth.io/
 
 Decimals:18
 
-## 1.8 
-Token Name(Symbol): BNB 
+## 1.3.2 
+Token Name(Symbol): Wrapped BTC 
 
 Token Type: ERC-20
 
-Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+Contract: [0x2260fac5e5542a773aa44fbcfedf7c193bc2c599](https://etherscan.io/token/0x2260fac5e5542a773aa44fbcfedf7c193bc2c599)
 
-Official Site: https://www.binance.com/
+Official Site: https://www.wbtc.network/ 
 
-Decimals:18
-
-## 1.9 Token Name(Symbol): BNB 
-
-Token Type: ERC-20
-
-Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
-
-Official Site: https://www.binance.com/
-
-Decimals:18
+Decimals:8
 
 # DeFiner Supported Loan Collateral Digital Assets
+
+## 1.2 Other ERC - 20 Tokens
+
+### 1.2.1 Token Name(Symbol): BNB 
+
+Token Type: ERC-20
+
+Contract: [0xB8c77482e45F1F44dE1745F52C74426C631bDD52](https://etherscan.io/token/0xB8c77482e45F1F44dE1745F52C74426C631bDD52)
+
+Official Site: https://www.binance.com/
+
+Decimals:18
+
+### 1.2.2 Token Name(Symbol): MKR 
+
+Token Type: ERC-20
+
+Contract: [0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2](https://etherscan.io/token/0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2)
+
+Official Site: https://makerdao.com/
+
+Decimals:18
+
+### 1.2.3 Token Name(Symbol):  BAT 
+
+Token Type: ERC-20
+
+Contract: [0x0D8775F648430679A709E98d2b0Cb6250d2887EF](https://etherscan.io/token/0x0D8775F648430679A709E98d2b0Cb6250d2887EF)
+
+Official Site: https://basicattentiontoken.org/
+
+Decimals:18
+
+### 1.2.4 
+Token Name(Symbol): OmiseGO (OMG)
+
+Token Type: ERC-20
+
+Contract: [0xd26114cd6EE289AccF82350c8d8487fedB8A0C07](https://etherscan.io/token/0xd26114cd6EE289AccF82350c8d8487fedB8A0C07)
+
+Official Site: https://omisego.network/
+
+Decimals:18
+
+### 1.2.5 Token Name(Symbol): VeChain
+
+Token Type: ERC-20
+
+Contract: [0xd850942ef8811f2a866692a623011bde52a462c1](https://etherscan.io/token/0xd850942ef8811f2a866692a623011bde52a462c1)
+
+Official Site: https://www.vechain.org
+
+Decimals:18
+
+## 1.3 
+Token Name(Symbol): Wrapped Ether (WETH)
+
+Token Type: ERC-20
+
+Contract: [0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2](https://etherscan.io/token/0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2)
+
+Official Site: https://weth.io/
+
+Decimals:18
+
+## 1.3.2 
+Token Name(Symbol): Wrapped BTC 
+
+Token Type: ERC-20
+
+Contract: [0x2260fac5e5542a773aa44fbcfedf7c193bc2c599](https://etherscan.io/token/0x2260fac5e5542a773aa44fbcfedf7c193bc2c599)
+
+Official Site: https://www.wbtc.network/ 
+
+Decimals:8

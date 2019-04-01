@@ -124,7 +124,17 @@ Official Site: https://www.augur.net/
 
 Decimals:18
 
-### 1.2.8 Token Name(Symbol): Wrapped Ether (WETH)
+### 1.2.8 Token Name(Symbol): Crypto.com Chain (CRO)
+
+Token Type: ERC-20
+
+Contract: [0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b](https://etherscan.io/token/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b)
+
+Official Site: https://www.crypto.com/en/chain 
+
+Decimals:8
+
+### 1.2.9 Token Name(Symbol): Wrapped Ether (WETH)
 
 Token Type: ERC-20
 
@@ -134,7 +144,7 @@ Official Site: https://weth.io/
 
 Decimals:18
 
-### 1.2.9 Token Name(Symbol): Wrapped BTC 
+### 1.2.10 Token Name(Symbol): Wrapped BTC 
 
 Token Type: ERC-20
 

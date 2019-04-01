@@ -1,4 +1,4 @@
-# DeFiner Supported Loan Currency Digital Assets
+# 1: Available Lending digital assets on DeFiner platform
 ## 1.1 Stable Coins 
 
 ### 1.1.1 Token Name(Symbol): USD Coin (USDC) 
@@ -84,8 +84,7 @@ Official Site: https://basicattentiontoken.org/
 
 Decimals:18
 
-### 1.2.4 
-Token Name(Symbol): OmiseGO (OMG)
+### 1.2.4 Token Name(Symbol): OmiseGO (OMG)
 
 Token Type: ERC-20
 
@@ -105,8 +104,7 @@ Official Site: https://www.vechain.org
 
 Decimals:18
 
-## 1.3 
-Token Name(Symbol): Wrapped Ether (WETH)
+## 1.2.6 Token Name(Symbol): Wrapped Ether (WETH)
 
 Token Type: ERC-20
 
@@ -116,8 +114,7 @@ Official Site: https://weth.io/
 
 Decimals:18
 
-## 1.3.2 
-Token Name(Symbol): Wrapped BTC 
+## 1.2.7 Token Name(Symbol): Wrapped BTC 
 
 Token Type: ERC-20
 
@@ -127,7 +124,7 @@ Official Site: https://www.wbtc.network/
 
 Decimals:8
 
-# DeFiner Supported Loan Collateral Digital Assets
+# 2: Available loan collateral digital assets on DeFiner platform
 
 ## 1.2 Other ERC - 20 Tokens
 
@@ -161,8 +158,7 @@ Official Site: https://basicattentiontoken.org/
 
 Decimals:18
 
-### 1.2.4 
-Token Name(Symbol): OmiseGO (OMG)
+### 1.2.4 Token Name(Symbol): OmiseGO (OMG)
 
 Token Type: ERC-20
 
@@ -182,8 +178,7 @@ Official Site: https://www.vechain.org
 
 Decimals:18
 
-## 1.3 
-Token Name(Symbol): Wrapped Ether (WETH)
+### 1.2.6 Token Name(Symbol): Wrapped Ether (WETH)
 
 Token Type: ERC-20
 

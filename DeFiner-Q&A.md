@@ -11,7 +11,7 @@ Official Site: https://www.centre.io/
 
 Decimals:6
 
-### 1.1.2 Token Name(Symbol): TUSD
+### 1.1.2 Token Name(Symbol): Trust Token (TUSD)
 
 Token Type: ERC-20
 
@@ -146,3 +146,4 @@ Decimals:8
 
 
 ## 1.3 Ethereum 
+## 1.4 Approved ERC - 721 Tokens

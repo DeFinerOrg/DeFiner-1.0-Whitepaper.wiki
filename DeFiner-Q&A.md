@@ -104,7 +104,27 @@ Official Site: https://www.vechain.org
 
 Decimals:18
 
-### 1.2.6 Token Name(Symbol): Wrapped Ether (WETH)
+### 1.2.6 Token Name(Symbol): Zero X (ZRX)  
+
+Token Type: ERC-20
+
+Contract: [0xe41d2489571d322189246dafa5ebde1f4699f498](https://etherscan.io/token/0xe41d2489571d322189246dafa5ebde1f4699f498)
+
+Official Site: https://0x.org/ 
+
+Decimals:18
+
+### 1.2.7 Token Name(Symbol): Augur Reputation (REP) 
+
+Token Type: ERC-20
+
+Contract: [0x1985365e9f78359a9B6AD760e32412f4a445E862](https://etherscan.io/token/0x1985365e9f78359a9B6AD760e32412f4a445E862)
+
+Official Site: https://www.augur.net/
+
+Decimals:18
+
+### 1.2.8 Token Name(Symbol): Wrapped Ether (WETH)
 
 Token Type: ERC-20
 
@@ -114,7 +134,7 @@ Official Site: https://weth.io/
 
 Decimals:18
 
-### 1.2.7 Token Name(Symbol): Wrapped BTC 
+### 1.2.9 Token Name(Symbol): Wrapped BTC 
 
 Token Type: ERC-20
 
@@ -123,5 +143,6 @@ Contract: [0x2260fac5e5542a773aa44fbcfedf7c193bc2c599](https://etherscan.io/toke
 Official Site: https://www.wbtc.network/ 
 
 Decimals:8
+
 
 ## 1.3 Ethereum 

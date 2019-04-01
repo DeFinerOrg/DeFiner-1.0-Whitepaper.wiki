@@ -11,7 +11,7 @@ Official Site: https://www.centre.io/
 
 Decimals:6
 
-### 1.1.2 Token Name(Symbol): Trust Token (TUSD)
+### 1.1.2 Token Name(Symbol): True USD (TUSD)
 
 Token Type: ERC-20
 
@@ -54,7 +54,7 @@ Decimals:2
 
 ## 1.2 Other ERC - 20 Tokens
 
-### 1.2.1 Token Name(Symbol): BNB 
+### 1.2.1 Token Name(Symbol): Binance Coni (BNB) 
 
 Token Type: ERC-20
 
@@ -64,7 +64,7 @@ Official Site: https://www.binance.com/
 
 Decimals:18
 
-### 1.2.2 Token Name(Symbol): MKR 
+### 1.2.2 Token Name(Symbol): Maker (MKR) 
 
 Token Type: ERC-20
 
@@ -74,7 +74,7 @@ Official Site: https://makerdao.com/
 
 Decimals:18
 
-### 1.2.3 Token Name(Symbol):  BAT 
+### 1.2.3 Token Name(Symbol):  Basic Attention Token (BAT) 
 
 Token Type: ERC-20
 
@@ -94,7 +94,7 @@ Official Site: https://omisego.network/
 
 Decimals:18
 
-### 1.2.5 Token Name(Symbol): VeChain
+### 1.2.5 Token Name(Symbol): VeChain (VET)
 
 Token Type: ERC-20
 

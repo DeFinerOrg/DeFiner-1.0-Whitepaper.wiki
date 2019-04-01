@@ -1,4 +1,4 @@
-# 1: Available digital assets on DeFiner platform for lending, borrowing and using as collateral
+# 1: Available digital assets on DeFiner platform for lending, borrowing and using as collateral:
 ## 1.1 Stable Coins 
 
 ### 1.1.1 Token Name(Symbol): USD Coin (USDC) 

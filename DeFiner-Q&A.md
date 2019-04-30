@@ -54,7 +54,7 @@ Decimals:2
 
 ## 1.2 Other ERC - 20 Tokens
 
-### 1.2.1 Token Name(Symbol): Binance Coni (BNB) 
+### 1.2.1 Token Name(Symbol): Binance Coin (BNB) 
 
 Token Type: ERC-20
 
@@ -94,17 +94,17 @@ Official Site: https://omisego.network/
 
 Decimals:18
 
-### 1.2.5 Token Name(Symbol): VeChain (VET)
+### 1.2.5 Token Name(Symbol): Golem (GNT)
 
 Token Type: ERC-20
 
-Contract: [0xd850942ef8811f2a866692a623011bde52a462c1](https://etherscan.io/token/0xd850942ef8811f2a866692a623011bde52a462c1)
+Contract: [0xa74476443119A942dE498590Fe1f2454d7D4aC0d](https://etherscan.io/token/0xa74476443119A942dE498590Fe1f2454d7D4aC0d)
 
-Official Site: https://www.vechain.org
+Official Site: https://golem.network/
 
 Decimals:18
 
-### 1.2.6 Token Name(Symbol): Zero X (ZRX)  
+### 1.2.6 Token Name(Symbol): 0X (ZRX)  
 
 Token Type: ERC-20
 

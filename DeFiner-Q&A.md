@@ -114,7 +114,7 @@ Official Site: https://0x.org/
 
 Decimals:18
 
-### 1.2.7 Token Name(Symbol): Augur Reputation (REP) 
+### 1.2.7 Token Name(Symbol): Augur (REP) 
 
 Token Type: ERC-20
 

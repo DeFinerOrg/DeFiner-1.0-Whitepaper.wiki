@@ -1,1 +1,1 @@
-All copyrights reserved DeFiner Ltd. 2018
+All copyrights reserved DeFiner Inc. 2019

@@ -157,3 +157,15 @@ Decimals:8
 
 ## 1.3 Ethereum 
 ## 1.4 Approved ERC - 721 Tokens
+
+# 2 New User Instruction
+## 2.1 Preparation
+### 2.1.1 Digital wallets set up
+In order to interact with DeFiner, users need to set up digital wallets such as Metamask(https://metamask.io/ ), Coinbase Wallet (https://wallet.coinbase.com/) etc.
+
+### 2.1.2 DeFiner account set up
+create account then Sign In
+
+
+Make sure you are in Main Ethereum Network
+

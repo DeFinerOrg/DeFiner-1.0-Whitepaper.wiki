@@ -164,8 +164,66 @@ Decimals:8
 In order to interact with DeFiner, users need to set up digital wallets such as Metamask(https://metamask.io/ ), Coinbase Wallet (https://wallet.coinbase.com/) etc.
 
 ### 2.1.2 DeFiner account set up
-create account then Sign In
-https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Sign%20in.png
+Follow the instruction to [create account](https://app.definer.org/pages/account/login) Then [Sign In](https://app.definer.org/pages/account/login).
 
-Make sure you are in Main Ethereum Network
+
+![alt text](https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Sign%20in.png)
+
+
+Once you are set up with Metamask and DeFiner account, you are ready to use DeFiner. now go to https://app.DeFiner.org to sign in
+
+
+* Connect your Metamask account with DeFiner by clicking the connect icon on the marketplace
+![](https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Connect%20Metamask.PNG)
+
+* Make sure you are in Main Ethereum Network
+
+![](https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Metamask.png)
+
+# 2.2 Take a loan as a borrower
+
+Now that you are in the DeFiner platform. Assuming you are a borrower,there are 2 ways that you can get a loan. 
+
+* First is to borrow through the Borrow marketplace to shop for a loan that suit you. Then take the loan offer or counter the loan offer to the lender. 
+ 
+* Second way is if you didn’t see a loan that fits your requirement, don’t hesitate to create one by yourself! Click on “+Create Loan" under Borrow page
+
+![](https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Connect%20Metamask.PNG)
+
+Then
+
+![Fill out the loan request form](https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Loan%20Request.png)
+
+
+Loan Nickname: This is the field created for you to easily identify your loan (ex: 07-01-19- Borrow Request) 
+
+
+Loan Currency: The type of currency that you want to borrow 
+
+
+Loan Amount: The amount of loan that you need to borrow
+
+
+Loan Term: Number of days you are planning to return your loan 
+
+
+Installments: Number of time that you are planning to pay back 
+
+
+Asking APR: The interest rate that you are willing to pay 
+
+
+Loan Collateral: the type of loan that you want to pay your collateral in 
+
+
+* Review your loan request. If everything looks good, hit “Submit”
+
+
+![](https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Loan%20Request%20Review.png)
+
+You will be able to see the loan you created in you own Portfolio Page
+![](https://github.com/DeFinerOrg/Whitepaper/blob/master/images/Portfolio.png)
+
+Congratulations, you have already created a loan request at DeFiner platform. The next step is your loan is listed on the marketplace waiting for lenders to fill the loan.
+
 

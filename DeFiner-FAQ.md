@@ -11,7 +11,7 @@ Official Site: https://makerdao.com/
 
 Decimals:18
 
-### 1.1.2 Token Name(Symbol): USD Coin (USDC) 
+### 1.1.2 Token Name(Symbol): USD Coinbase (USDC) 
 
 Token Type: ERC-20
 

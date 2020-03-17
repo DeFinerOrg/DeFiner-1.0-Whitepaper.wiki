@@ -1,7 +1,17 @@
 # 1: Available digital assets on DeFiner platform for lending, borrowing and using as collateral:
 ## 1.1 Stable Coins 
 
-### 1.1.1 Token Name(Symbol): Dai Stablecoin v1.0 (DAI)
+### 1.1.1 Token Name(Symbol): Dai Stablecoin v2.0 (DAI)
+
+Token Type: ERC-20
+
+Contract: [0x6b175474e89094c44da98b954eedeac495271d0f](https://etherscan.io/token/0x6b175474e89094c44da98b954eedeac495271d0f)
+
+Official Site: https://makerdao.com/
+
+Decimals:18
+
+### 1.1.2 Token Name(Symbol): Dai Stablecoin v1.0 (SAI)
 
 Token Type: ERC-20
 
@@ -11,7 +21,7 @@ Official Site: https://makerdao.com/
 
 Decimals:18
 
-### 1.1.2 Token Name(Symbol): USD Coinbase (USDC) 
+### 1.1.3 Token Name(Symbol): USD Coinbase (USDC) 
 
 Token Type: ERC-20
 
@@ -21,7 +31,7 @@ Official Site: https://www.centre.io/
 
 Decimals:6
 
-### 1.1.3 Token Name(Symbol): Tether USD (USDT)
+### 1.1.4 Token Name(Symbol): Tether USD (USDT)
 
 Token Type: ERC-20
 
@@ -31,7 +41,7 @@ Official Site: https://tether.to
 
 Decimals:6
 
-### 1.1.4 Token Name(Symbol): True USD (TUSD)
+### 1.1.5 Token Name(Symbol): True USD (TUSD)
 
 Token Type: ERC-20
 
@@ -44,7 +54,7 @@ Decimals:18
 
 
 
-### 1.1.5 Token Name(Symbol): Paxos Standard (PAX) 
+### 1.1.6 Token Name(Symbol): Paxos Standard (PAX) 
 
 Token Type: ERC-20
 
@@ -54,7 +64,7 @@ Official Site: https://www.paxos.com/standard
 
 Decimals:18
 
-### 1.1.6 Token Name(Symbol): Gemini dollar (GUSD) 
+### 1.1.7 Token Name(Symbol): Gemini dollar (GUSD) 
 
 Token Type: ERC-20
 

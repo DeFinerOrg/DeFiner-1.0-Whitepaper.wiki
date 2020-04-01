@@ -74,6 +74,17 @@ Official Site: https://gemini.com/dollar/
 
 Decimals:2
 
+### 1.1.8 Token Name(Symbol): Huobi dollar (HUSD) 
+
+Token Type: ERC-20
+
+Contract: [0xdf574c24545e5ffecb9a659c229253d4111d87e1](https://etherscan.io/token/0xdf574c24545e5ffecb9a659c229253d4111d87e1)
+
+Official Site: https://gemini.com/dollar/  
+
+Decimals:8
+
+
 ## 1.2 Other ERC - 20 Tokens
 
 ### 1.2.1 Token Name(Symbol): Binance Coin (BNB) 

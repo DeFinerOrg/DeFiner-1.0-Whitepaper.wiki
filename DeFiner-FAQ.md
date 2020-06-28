@@ -11,17 +11,7 @@ Official Site: https://makerdao.com/
 
 Decimals:18
 
-### 1.1.2 Token Name(Symbol): Dai Stablecoin v1.0 (SAI)
-
-Token Type: ERC-20
-
-Contract: [0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359](https://etherscan.io/token/0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359)
-
-Official Site: https://makerdao.com/
-
-Decimals:18
-
-### 1.1.3 Token Name(Symbol): USD Coinbase (USDC) 
+### 1.1.2 Token Name(Symbol): USD Coinbase (USDC) 
 
 Token Type: ERC-20
 
@@ -31,7 +21,7 @@ Official Site: https://www.centre.io/
 
 Decimals:6
 
-### 1.1.4 Token Name(Symbol): Tether USD (USDT)
+### 1.1.3 Token Name(Symbol): Tether USD (USDT)
 
 Token Type: ERC-20
 
@@ -41,7 +31,7 @@ Official Site: https://tether.to
 
 Decimals:6
 
-### 1.1.5 Token Name(Symbol): True USD (TUSD)
+### 1.1.4 Token Name(Symbol): True USD (TUSD)
 
 Token Type: ERC-20
 
@@ -54,7 +44,7 @@ Decimals:18
 
 
 
-### 1.1.6 Token Name(Symbol): Paxos Standard (PAX) 
+### 1.1.5 Token Name(Symbol): Paxos Standard (PAX) 
 
 Token Type: ERC-20
 
@@ -64,7 +54,7 @@ Official Site: https://www.paxos.com/standard
 
 Decimals:18
 
-### 1.1.7 Token Name(Symbol): Gemini dollar (GUSD) 
+### 1.1.6 Token Name(Symbol): Gemini dollar (GUSD) 
 
 Token Type: ERC-20
 
@@ -74,7 +64,7 @@ Official Site: https://gemini.com/dollar/
 
 Decimals:2
 
-### 1.1.8 Token Name(Symbol): Huobi dollar (HUSD) 
+### 1.1.7 Token Name(Symbol): Huobi dollar (HUSD) 
 
 Token Type: ERC-20
 
@@ -186,6 +176,16 @@ Contract: [0x2260fac5e5542a773aa44fbcfedf7c193bc2c599](https://etherscan.io/toke
 Official Site: https://www.wbtc.network/ 
 
 Decimals:8
+
+### 1.2.10 Token Name(Symbol): Chainlink
+
+Token Type: ERC-20
+
+Contract: [0x514910771af9ca656af840dff83e8264ecf986ca](https://etherscan.io/token/0x514910771af9ca656af840dff83e8264ecf986ca)
+
+Official Site: https://chain.link/ 
+
+Decimals:18
 
 
 ## 1.3 Ethereum 

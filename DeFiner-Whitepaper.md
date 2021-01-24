@@ -365,7 +365,7 @@ The supply growth model reduces the risk of excessive wealth concentration in Bi
 
 This chart shows the number of FINs that will exist in the near future. The Year is a forecast and may be slightly off.
 
-### Projected Bitcoins Long Term
+### Projected FINs Long Term
 
 Because the number of FINs created each time when a new block of Ethereum blockchain created - the block reward - is halved based on a fixed interval of blocks, and the time it takes on average to discover a block can vary based on Ethereum mining power and the network difficulty, the exact time when the block reward is halved can vary as well. Consequently, the time the last FIN will be created will also vary, and is subject to speculation based on assumptions.
 
